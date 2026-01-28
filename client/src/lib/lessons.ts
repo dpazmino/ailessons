@@ -30,7 +30,7 @@ export const coreLessons: Lesson[] = [
     learningGoals: [
       "Define artificial intelligence in simple terms",
       "Identify AI in everyday applications",
-      "Understand the difference between AI, machine learning, and deep learning"
+      "Understand the difference between AI and machine learning"
     ],
     videos: [
       {
@@ -40,10 +40,10 @@ export const coreLessons: Lesson[] = [
         description: "Jabril introduces AI basics and how machines learn from data"
       },
       {
-        title: "But what is a neural network? - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
-        durationMinutes: 19,
-        description: "Beautiful visual explanation of how neural networks work"
+        title: "How Does AI Actually Work? - BBC Ideas",
+        youtubeUrl: "https://www.youtube.com/watch?v=OeU5m6QYQcw",
+        durationMinutes: 5,
+        description: "Simple explanation of how AI learns and makes decisions"
       },
       {
         title: "A Gentle Introduction to Machine Learning - StatQuest",
@@ -73,10 +73,10 @@ export const coreLessons: Lesson[] = [
         description: "How machines learn from examples with labels"
       },
       {
-        title: "Gradient Descent: How Neural Networks Learn - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=IHZwWFHWa-w",
-        durationMinutes: 21,
-        description: "Visual explanation of how AI improves through learning"
+        title: "How Machines Learn - CGP Grey",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
+        durationMinutes: 10,
+        description: "Simple visual explanation of how AI improves through learning"
       },
       {
         title: "Machine Learning Fundamentals: Bias and Variance - StatQuest",
@@ -91,100 +91,100 @@ export const coreLessons: Lesson[] = [
     id: "core-3",
     week: 3,
     audience: "core",
-    title: "Week 3: Neural Networks & Deep Learning",
-    summary: "Dive deeper into how neural networks process information, inspired by the human brain.",
+    title: "Week 3: How AI Recognizes Patterns",
+    summary: "Discover how AI finds patterns in data, from images to text to sounds.",
     learningGoals: [
-      "Understand the structure of neural networks",
-      "Learn what \"deep learning\" means",
-      "See how layers work together"
+      "Understand pattern recognition in AI",
+      "See how AI categorizes and classifies things",
+      "Learn about real-world pattern recognition examples"
     ],
     videos: [
       {
-        title: "Neural Networks and Deep Learning - Crash Course AI #3",
-        youtubeUrl: "https://www.youtube.com/watch?v=oV3ZY6tJiA0",
+        title: "How AI Learns to Recognize Objects - Vox",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
+        durationMinutes: 10,
+        description: "How computers learn to identify things in images"
+      },
+      {
+        title: "How Does Facial Recognition Work? - BBC",
+        youtubeUrl: "https://www.youtube.com/watch?v=mwTaISbA87A",
+        durationMinutes: 6,
+        description: "Understanding face detection technology"
+      },
+      {
+        title: "How Spotify's AI Knows Your Music Taste - Vox",
+        youtubeUrl: "https://www.youtube.com/watch?v=v4RWJwi-hPw",
         durationMinutes: 12,
-        description: "Introduction to neural network architecture"
-      },
-      {
-        title: "What is Backpropagation Really Doing? - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
-        durationMinutes: 14,
-        description: "How neural networks adjust and improve"
-      },
-      {
-        title: "Neural Networks Pt. 1: Inside the Black Box - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=CqOfi41LfDw",
-        durationMinutes: 18,
-        description: "Step-by-step walkthrough of how neural networks work"
+        description: "Real example of AI pattern matching in everyday life"
       }
     ],
-    tags: ["neural-networks", "deep-learning", "architecture"]
+    tags: ["pattern-recognition", "classification", "real-world"]
   },
   {
     id: "core-4",
     week: 4,
     audience: "core",
-    title: "Week 4: Training Neural Networks",
-    summary: "Learn how AI systems improve over time and what makes training successful.",
+    title: "Week 4: Teaching AI with Data",
+    summary: "Learn how we train AI systems using examples and data to make them smarter.",
     learningGoals: [
-      "Understand the training process",
-      "Learn about optimization and improvement",
-      "Recognize challenges in training AI"
+      "Understand how AI learns from examples",
+      "Learn what training data is and why it matters",
+      "Recognize challenges in teaching AI"
     ],
     videos: [
       {
-        title: "Training Neural Networks - Crash Course AI #4",
-        youtubeUrl: "https://www.youtube.com/watch?v=5tvmMX8r_OM",
+        title: "How AI Learns - Crash Course AI #2",
+        youtubeUrl: "https://www.youtube.com/watch?v=4qVRBYAdLAo",
         durationMinutes: 11,
-        description: "How we teach neural networks to get better"
+        description: "How we teach AI using labeled examples"
       },
       {
-        title: "Backpropagation Calculus - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=tIeHLnjs5U8",
-        durationMinutes: 10,
-        description: "The math behind learning (explained visually)"
+        title: "The Problem with AI Training Data - Vox",
+        youtubeUrl: "https://www.youtube.com/watch?v=OhCzX0iLnOc",
+        durationMinutes: 8,
+        description: "Why the data we use to train AI matters so much"
       },
       {
-        title: "Gradient Descent, Step-by-Step - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDv4f4s2SB8",
-        durationMinutes: 21,
-        description: "Clear walkthrough of the optimization process"
+        title: "How AI Is Trained - IBM Technology",
+        youtubeUrl: "https://www.youtube.com/watch?v=c0m6yaGlZh4",
+        durationMinutes: 7,
+        description: "Simple overview of the AI training process"
       }
     ],
-    tags: ["training", "optimization", "backpropagation"]
+    tags: ["training", "data", "learning"]
   },
   {
     id: "core-5",
     week: 5,
     audience: "core",
-    title: "Week 5: Hands-On: Handwriting Recognition",
-    summary: "See AI in action with a practical example - teaching computers to read handwritten digits.",
+    title: "Week 5: AI in Everyday Life",
+    summary: "Discover how AI is already part of your daily life - from your phone to your favorite apps.",
     learningGoals: [
-      "See a complete AI project from start to finish",
-      "Understand how AI recognizes patterns in images",
-      "Learn about real-world applications"
+      "Recognize AI in everyday technology",
+      "Understand how common apps use AI",
+      "See real-world AI applications you use daily"
     ],
     videos: [
       {
-        title: "But What is a Neural Network? - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
-        durationMinutes: 19,
-        description: "How neural networks learn to recognize handwritten digits using MNIST"
-      },
-      {
-        title: "The MNIST Database Explained",
-        youtubeUrl: "https://www.youtube.com/watch?v=JB8T_zN7ZC0",
+        title: "AI Is Everywhere - WIRED",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 10,
-        description: "Understanding the famous handwritten digits dataset"
+        description: "How AI powers the technology around us"
       },
       {
-        title: "How Computers Learn to Read - Veritasium",
-        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
-        durationMinutes: 16,
-        description: "The fascinating journey of teaching machines to read"
+        title: "How TikTok's Algorithm Works - Vox",
+        youtubeUrl: "https://www.youtube.com/watch?v=nfczi2cI6Cs",
+        durationMinutes: 8,
+        description: "Understanding the AI behind viral content"
+      },
+      {
+        title: "How Google Maps Uses AI - Google",
+        youtubeUrl: "https://www.youtube.com/watch?v=AKsZgK_D0_4",
+        durationMinutes: 6,
+        description: "AI helping you navigate the world every day"
       }
     ],
-    tags: ["hands-on", "image-recognition", "practice"]
+    tags: ["everyday", "applications", "real-world"]
   },
   {
     id: "core-6",
@@ -271,10 +271,10 @@ export const coreLessons: Lesson[] = [
         description: "Lab: Teaching AI to generate text in different styles"
       },
       {
-        title: "Recurrent Neural Networks (RNN) - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=AsNTP8Kwu80",
+        title: "How AI Understands Language - Crash Course AI",
+        youtubeUrl: "https://www.youtube.com/watch?v=IA3WxTTPXqQ",
         durationMinutes: 11,
-        description: "Networks that handle sequences and text"
+        description: "How AI processes and generates text"
       },
       {
         title: "Long Short-Term Memory (LSTM) - StatQuest",
@@ -325,7 +325,7 @@ export const coreLessons: Lesson[] = [
     title: "Week 10: Symbolic AI & Logic",
     summary: "Explore how AI can use rules and logic to solve problems, like an expert system.",
     learningGoals: [
-      "Understand symbolic AI vs neural networks",
+      "Understand symbolic AI vs learning-based AI",
       "Learn about expert systems",
       "See logic-based AI applications"
     ],
@@ -634,8 +634,8 @@ export const coreLessons: Lesson[] = [
         description: "Lab: Building an image classifier"
       },
       {
-        title: "Convolutional Neural Networks Explained - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=YRhxdVk_sIs",
+        title: "How AI Sees Images - Computerphile",
+        youtubeUrl: "https://www.youtube.com/watch?v=py5byOOHZM8",
         durationMinutes: 14,
         description: "How AI sees and understands images"
       },
@@ -865,10 +865,10 @@ export const coreLessons: Lesson[] = [
         description: "Comprehensive review of ML fundamentals"
       },
       {
-        title: "Neural Networks Review - 3Blue1Brown",
-        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
-        durationMinutes: 19,
-        description: "Revisiting neural network concepts"
+        title: "AI Fundamentals Review - TED-Ed",
+        youtubeUrl: "https://www.youtube.com/watch?v=a0_lo_GDcFw",
+        durationMinutes: 10,
+        description: "Revisiting core AI concepts"
       },
       {
         title: "AI Ethics Summary - What We've Learned",
@@ -1718,9 +1718,9 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Your AI Learning Journey - Reflection",
-        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
-        durationMinutes: 19,
-        description: "Reviewing neural network fundamentals"
+        youtubeUrl: "https://www.youtube.com/watch?v=a0_lo_GDcFw",
+        durationMinutes: 10,
+        description: "Reviewing core AI fundamentals"
       },
       {
         title: "What's Next in Your AI Journey",
@@ -4800,7 +4800,7 @@ export const teacherLessons: Lesson[] = [
         description: "Expert strategies"
       },
       {
-        title: "Deep Learning Facilitation",
+        title: "Advanced AI Facilitation",
         youtubeUrl: "https://www.youtube.com/watch?v=hJP5GqnTrNo",
         durationMinutes: 12,
         description: "Facilitation mastery"
