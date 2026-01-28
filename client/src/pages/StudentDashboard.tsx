@@ -1,14 +1,27 @@
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ChevronRight, Crown, BookOpen, GraduationCap, Play, Clock, Sparkles } from "lucide-react";
+import { ChevronRight, Crown, BookOpen, GraduationCap, Play, Clock, Sparkles, Trophy, Flame, Star, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { coreLessons, studentLessons } from "@/lib/lessons";
 
+const calculateLevel = (xp: number) => Math.floor(xp / 500) + 1;
+const xpToNextLevel = (xp: number) => 500 - (xp % 500);
+
 export default function StudentDashboard() {
-  const currentWeek = 1;
+  const [stats, setStats] = useState({
+    totalXp: 0,
+    level: 1,
+    currentStreak: 0,
+    longestStreak: 0,
+    videosCompleted: 0,
+    lessonsCompleted: 0,
+  });
+  
+  const currentWeek = Math.max(1, stats.lessonsCompleted + 1);
   const totalWeeks = 52;
-  const progressPercent = (currentWeek / totalWeeks) * 100;
+  const progressPercent = (stats.lessonsCompleted / totalWeeks) * 100;
   
   const currentLesson = coreLessons.find(l => l.week === currentWeek);
   const upcomingLessons = coreLessons.slice(currentWeek, currentWeek + 3);
@@ -29,12 +42,22 @@ export default function StudentDashboard() {
             </div>
 
             <div className="flex items-center gap-6">
-              <div className="hidden md:block">
-                <div className="flex items-center justify-between text-xs mb-1">
-                  <span className="text-muted-foreground">Course Progress</span>
-                  <span className="font-mono text-primary">Week {currentWeek} / {totalWeeks}</span>
+              <div className="hidden md:flex items-center gap-4">
+                <div className="flex items-center gap-2 bg-amber-100 dark:bg-amber-900/30 px-3 py-1.5 rounded-full">
+                  <Zap className="h-4 w-4 text-amber-500" />
+                  <span className="font-bold text-amber-700 dark:text-amber-400" data-testid="text-xp">{stats.totalXp} XP</span>
                 </div>
-                <Progress value={progressPercent} className="w-40 h-2" />
+                <div className="flex items-center gap-2 bg-orange-100 dark:bg-orange-900/30 px-3 py-1.5 rounded-full">
+                  <Flame className="h-4 w-4 text-orange-500" />
+                  <span className="font-bold text-orange-700 dark:text-orange-400" data-testid="text-streak">{stats.currentStreak} day streak</span>
+                </div>
+              </div>
+              <div className="hidden lg:block">
+                <div className="flex items-center justify-between text-xs mb-1">
+                  <span className="text-muted-foreground">Level {stats.level}</span>
+                  <span className="font-mono text-primary">{xpToNextLevel(stats.totalXp)} XP to next</span>
+                </div>
+                <Progress value={(stats.totalXp % 500) / 5} className="w-32 h-2" />
               </div>
             </div>
           </div>
@@ -43,6 +66,25 @@ export default function StudentDashboard() {
 
       <main className="container mx-auto px-4 py-8 space-y-12">
         
+        {/* Gamification Stats Bar - Mobile */}
+        <div className="md:hidden grid grid-cols-3 gap-3">
+          <div className="glass-card rounded-xl p-3 text-center">
+            <Zap className="h-5 w-5 text-amber-500 mx-auto mb-1" />
+            <div className="font-bold text-foreground" data-testid="text-xp-mobile">{stats.totalXp}</div>
+            <div className="text-xs text-muted-foreground">XP</div>
+          </div>
+          <div className="glass-card rounded-xl p-3 text-center">
+            <Star className="h-5 w-5 text-purple-500 mx-auto mb-1" />
+            <div className="font-bold text-foreground" data-testid="text-level-mobile">{stats.level}</div>
+            <div className="text-xs text-muted-foreground">Level</div>
+          </div>
+          <div className="glass-card rounded-xl p-3 text-center">
+            <Flame className="h-5 w-5 text-orange-500 mx-auto mb-1" />
+            <div className="font-bold text-foreground" data-testid="text-streak-mobile">{stats.currentStreak}</div>
+            <div className="text-xs text-muted-foreground">Day Streak</div>
+          </div>
+        </div>
+
         <section>
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
@@ -77,6 +119,10 @@ export default function StudentDashboard() {
                   <Clock className="h-4 w-4" />
                   <span>{currentLesson?.videos.reduce((sum, v) => sum + v.durationMinutes, 0) || 38} min total</span>
                 </div>
+                <div className="flex items-center gap-2 text-sm text-amber-600">
+                  <Trophy className="h-4 w-4" />
+                  <span>+175 XP</span>
+                </div>
               </div>
               <Link href={`/lesson?audience=student&week=${currentWeek}`}>
                 <Button className="bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-start-lesson">
@@ -92,6 +138,35 @@ export default function StudentDashboard() {
               <Link href="/teacher">
                 <Button variant="secondary" className="w-full" data-testid="button-teacher-portal">Access Teacher Portal</Button>
               </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* Progress Overview */}
+        <section>
+          <h3 className="text-2xl font-bold text-foreground mb-6">Your Progress</h3>
+          <div className="glass-card rounded-2xl p-6">
+            <div className="grid md:grid-cols-4 gap-6">
+              <div className="text-center">
+                <div className="text-3xl font-bold text-primary" data-testid="text-lessons-completed">{stats.lessonsCompleted}</div>
+                <div className="text-sm text-muted-foreground">Lessons Completed</div>
+                <Progress value={progressPercent} className="mt-2 h-2" />
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-amber-500" data-testid="text-videos-completed">{stats.videosCompleted}</div>
+                <div className="text-sm text-muted-foreground">Videos Watched</div>
+                <Progress value={(stats.videosCompleted / 156) * 100} className="mt-2 h-2" />
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-purple-500" data-testid="text-total-xp">{stats.totalXp}</div>
+                <div className="text-sm text-muted-foreground">Total XP Earned</div>
+                <Progress value={Math.min(100, (stats.totalXp / 9100) * 100)} className="mt-2 h-2" />
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-orange-500" data-testid="text-longest-streak">{stats.longestStreak}</div>
+                <div className="text-sm text-muted-foreground">Longest Streak</div>
+                <Progress value={Math.min(100, (stats.longestStreak / 30) * 100)} className="mt-2 h-2" />
+              </div>
             </div>
           </div>
         </section>
@@ -120,6 +195,9 @@ export default function StudentDashboard() {
                     </span>
                     <span className="flex items-center gap-1">
                       <Clock className="h-3 w-3" /> {lesson.videos.reduce((sum, v) => sum + v.durationMinutes, 0)} min
+                    </span>
+                    <span className="flex items-center gap-1 text-amber-600">
+                      <Zap className="h-3 w-3" /> +175 XP
                     </span>
                   </div>
                 </div>

@@ -1,10 +1,10 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { useLocation } from "wouter";
-import { coreLessons, studentLessons, teacherLessons, Lesson, Video } from "@/lib/lessons";
+import { coreLessons, studentLessons, teacherLessons, Lesson } from "@/lib/lessons";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { ArrowLeft, ExternalLink, Clock } from "lucide-react";
+import { ArrowLeft, ExternalLink, Clock, Check, Zap } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 function getLessonsForAudience(audience: "student" | "teacher") {
@@ -25,7 +25,6 @@ function getEmbedUrl(youtubeUrl: string): string | null {
     const u = new URL(youtubeUrl);
     const v = u.searchParams.get("v");
     if (v) return `https://www.youtube.com/embed/${v}`;
-    // youtu.be/<id>
     if (u.hostname.includes("youtu.be")) {
       const id = u.pathname.replace("/", "");
       return id ? `https://www.youtube.com/embed/${id}` : null;
@@ -43,6 +42,9 @@ export default function LessonPage() {
     return parseQuery(q);
   }, [location]);
 
+  const [completedVideos, setCompletedVideos] = useState<Set<number>>(new Set());
+  const [xpEarned, setXpEarned] = useState(0);
+
   const lessons = useMemo(() => getLessonsForAudience(audience), [audience]);
   const lesson = useMemo<Lesson | undefined>(() => lessons.find(l => l.week === week && (l.audience === "core" || l.audience === audience)), [lessons, week, audience]);
 
@@ -53,6 +55,27 @@ export default function LessonPage() {
     if (!lesson) return 0;
     return lesson.videos.reduce((sum, video) => sum + (video.durationMinutes || 0), 0);
   }, [lesson]);
+
+  const handleMarkComplete = (videoIndex: number) => {
+    if (completedVideos.has(videoIndex)) return;
+    
+    const newCompleted = new Set(completedVideos);
+    newCompleted.add(videoIndex);
+    setCompletedVideos(newCompleted);
+    
+    // Award XP for video completion
+    const videoXp = 25;
+    let totalXpGained = videoXp;
+    
+    // Bonus XP if all 3 videos are complete
+    if (newCompleted.size === 3) {
+      totalXpGained += 100; // Lesson completion bonus
+    }
+    
+    setXpEarned(prev => prev + totalXpGained);
+  };
+
+  const allComplete = completedVideos.size === 3;
 
   return (
     <div className="min-h-screen">
@@ -76,23 +99,31 @@ export default function LessonPage() {
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
-            <Button
-              variant="outline"
-              className="border-black/10"
-              onClick={() => setLocation(`/lesson?audience=${audience}&week=${prevWeek}`)}
-              data-testid="button-prev-week"
-            >
-              Prev
-            </Button>
-            <Button
-              variant="outline"
-              className="border-black/10"
-              onClick={() => setLocation(`/lesson?audience=${audience}&week=${nextWeek}`)}
-              data-testid="button-next-week"
-            >
-              Next
-            </Button>
+          <div className="flex items-center gap-4">
+            {xpEarned > 0 && (
+              <div className="flex items-center gap-2 bg-amber-100 dark:bg-amber-900/30 px-3 py-1.5 rounded-full">
+                <Zap className="h-4 w-4 text-amber-500" />
+                <span className="font-bold text-amber-700 dark:text-amber-400" data-testid="text-session-xp">+{xpEarned} XP</span>
+              </div>
+            )}
+            <div className="flex items-center gap-2">
+              <Button
+                variant="outline"
+                className="border-black/10"
+                onClick={() => setLocation(`/lesson?audience=${audience}&week=${prevWeek}`)}
+                data-testid="button-prev-week"
+              >
+                Prev
+              </Button>
+              <Button
+                variant="outline"
+                className="border-black/10"
+                onClick={() => setLocation(`/lesson?audience=${audience}&week=${nextWeek}`)}
+                data-testid="button-next-week"
+              >
+                Next
+              </Button>
+            </div>
           </div>
         </div>
       </header>
@@ -108,16 +139,29 @@ export default function LessonPage() {
                 <p className="text-muted-foreground mt-2" data-testid="text-lesson-summary">
                   {lesson?.summary}
                 </p>
-                <div className="flex items-center gap-2 mt-3">
-                  <Clock className="h-4 w-4 text-muted-foreground" />
-                  <span className="text-sm text-muted-foreground" data-testid="text-total-duration">
-                    {totalDuration} minutes total • {lesson?.videos.length || 0} videos
+                <div className="flex items-center gap-4 mt-3">
+                  <span className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Clock className="h-4 w-4" />
+                    <span data-testid="text-total-duration">
+                      {totalDuration} minutes total • {lesson?.videos.length || 0} videos
+                    </span>
+                  </span>
+                  <span className="flex items-center gap-2 text-sm text-amber-600">
+                    <Zap className="h-4 w-4" />
+                    <span>+175 XP possible</span>
                   </span>
                 </div>
               </div>
-              <Badge className={cn("border-black/10", audience === "teacher" ? "bg-black text-white" : "bg-accent text-black")} data-testid="badge-audience">
-                {audience}
-              </Badge>
+              <div className="flex flex-col items-end gap-2">
+                <Badge className={cn("border-black/10", audience === "teacher" ? "bg-black text-white" : "bg-accent text-black")} data-testid="badge-audience">
+                  {audience}
+                </Badge>
+                {allComplete && (
+                  <Badge className="bg-green-100 text-green-700 border-green-200" data-testid="badge-complete">
+                    <Check className="h-3 w-3 mr-1" /> Complete
+                  </Badge>
+                )}
+              </div>
             </div>
 
             <Separator className="my-6" />
@@ -132,21 +176,48 @@ export default function LessonPage() {
             </div>
           </div>
 
+          {/* Progress indicator */}
+          <div className="glass-card rounded-xl p-4">
+            <div className="flex items-center justify-between">
+              <span className="text-sm font-medium text-foreground">Progress: {completedVideos.size} / 3 videos</span>
+              <div className="flex gap-2">
+                {[0, 1, 2].map(idx => (
+                  <div 
+                    key={idx}
+                    className={cn(
+                      "w-8 h-2 rounded-full transition-colors",
+                      completedVideos.has(idx) ? "bg-green-500" : "bg-muted"
+                    )}
+                    data-testid={`progress-indicator-${idx}`}
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+
           {/* Video cards */}
           <div className="space-y-4" data-testid="videos-container">
             {(lesson?.videos || []).map((video, idx) => {
               const embedUrl = getEmbedUrl(video.youtubeUrl);
+              const isComplete = completedVideos.has(idx);
               return (
-                <div key={idx} className="glass-card rounded-2xl p-6" data-testid={`video-card-${idx}`}>
+                <div key={idx} className={cn("glass-card rounded-2xl p-6", isComplete && "border-green-200 bg-green-50/30")} data-testid={`video-card-${idx}`}>
                   <div className="flex items-start justify-between gap-3 mb-4">
                     <div>
                       <div className="flex items-center gap-2 mb-1">
-                        <span className="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded-full" data-testid={`video-number-${idx}`}>
-                          Video {idx + 1}
+                        <span className={cn(
+                          "text-xs font-semibold px-2 py-1 rounded-full",
+                          isComplete ? "bg-green-100 text-green-700" : "bg-primary/10 text-primary"
+                        )} data-testid={`video-number-${idx}`}>
+                          {isComplete ? <><Check className="h-3 w-3 inline mr-1" /> Complete</> : `Video ${idx + 1}`}
                         </span>
                         <span className="text-xs text-muted-foreground flex items-center gap-1">
                           <Clock className="h-3 w-3" />
                           {video.durationMinutes} min
+                        </span>
+                        <span className="text-xs text-amber-600 flex items-center gap-1">
+                          <Zap className="h-3 w-3" />
+                          +25 XP
                         </span>
                       </div>
                       <h3 className="text-lg font-semibold text-foreground" data-testid={`video-title-${idx}`}>
@@ -158,18 +229,20 @@ export default function LessonPage() {
                         </p>
                       )}
                     </div>
-                    <a
-                      href={video.youtubeUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-sm underline text-foreground/80 hover:text-foreground whitespace-nowrap"
-                      data-testid={`link-youtube-${idx}`}
-                    >
-                      Open <ExternalLink className="inline h-3 w-3 ml-1" />
-                    </a>
+                    <div className="flex flex-col gap-2 items-end">
+                      <a
+                        href={video.youtubeUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-sm underline text-foreground/80 hover:text-foreground whitespace-nowrap"
+                        data-testid={`link-youtube-${idx}`}
+                      >
+                        Open <ExternalLink className="inline h-3 w-3 ml-1" />
+                      </a>
+                    </div>
                   </div>
 
-                  <div className="rounded-xl overflow-hidden border border-black/10 bg-white" data-testid={`video-embed-${idx}`}>
+                  <div className="rounded-xl overflow-hidden border border-black/10 bg-white mb-4" data-testid={`video-embed-${idx}`}>
                     {embedUrl ? (
                       <iframe
                         className="w-full aspect-video"
@@ -184,10 +257,46 @@ export default function LessonPage() {
                       </div>
                     )}
                   </div>
+
+                  <Button
+                    onClick={() => handleMarkComplete(idx)}
+                    disabled={isComplete}
+                    className={cn(
+                      "w-full",
+                      isComplete 
+                        ? "bg-green-100 text-green-700 hover:bg-green-100 cursor-default" 
+                        : "bg-primary text-primary-foreground hover:bg-primary/90"
+                    )}
+                    data-testid={`button-mark-complete-${idx}`}
+                  >
+                    {isComplete ? (
+                      <><Check className="mr-2 h-4 w-4" /> Video Complete!</>
+                    ) : (
+                      <><Check className="mr-2 h-4 w-4" /> Mark as Complete (+25 XP)</>
+                    )}
+                  </Button>
                 </div>
               );
             })}
           </div>
+
+          {/* Lesson completion celebration */}
+          {allComplete && (
+            <div className="glass-card rounded-2xl p-6 bg-gradient-to-br from-green-50 to-amber-50 border-green-200">
+              <div className="text-center">
+                <div className="text-4xl mb-3">🎉</div>
+                <h3 className="text-xl font-bold text-foreground mb-2">Week {week} Complete!</h3>
+                <p className="text-muted-foreground mb-4">You've earned +175 XP total for completing all 3 videos.</p>
+                <Button
+                  onClick={() => setLocation(`/lesson?audience=${audience}&week=${nextWeek}`)}
+                  className="bg-primary text-primary-foreground"
+                  data-testid="button-continue-next-week"
+                >
+                  Continue to Week {nextWeek}
+                </Button>
+              </div>
+            </div>
+          )}
         </section>
 
         <aside className="space-y-6">
@@ -214,6 +323,25 @@ export default function LessonPage() {
               {(lesson?.tags || []).map((t) => (
                 <span key={t} className="text-xs rounded-full border border-black/10 bg-white px-2.5 py-1" data-testid={`tag-${t}`}>{t}</span>
               ))}
+            </div>
+          </div>
+
+          <div className="glass-card rounded-2xl p-6">
+            <div className="text-sm font-semibold text-foreground mb-3">XP Rewards</div>
+            <div className="space-y-2 text-sm text-muted-foreground">
+              <div className="flex items-center justify-between">
+                <span>Per video</span>
+                <span className="text-amber-600 font-medium">+25 XP</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <span>Lesson completion bonus</span>
+                <span className="text-amber-600 font-medium">+100 XP</span>
+              </div>
+              <Separator className="my-2" />
+              <div className="flex items-center justify-between font-medium">
+                <span className="text-foreground">Total per week</span>
+                <span className="text-amber-600">+175 XP</span>
+              </div>
             </div>
           </div>
         </aside>
