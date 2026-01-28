@@ -369,6 +369,24 @@ export default function LessonPage() {
               </div>
             </div>
           )}
+
+          {/* Mobile Week Navigation */}
+          <div className="lg:hidden glass-card rounded-2xl p-4">
+            <div className="text-sm font-semibold text-foreground mb-3">Jump to Week</div>
+            <div className="grid grid-cols-6 sm:grid-cols-8 gap-2" data-testid="grid-week-picker-mobile">
+              {Array.from({ length: 52 }, (_, i) => i + 1).map(w => (
+                <Button
+                  key={w}
+                  variant={w === week ? "default" : "outline"}
+                  className={cn("h-10 text-sm", w === week ? "bg-primary text-primary-foreground" : "border-black/10")}
+                  onClick={() => setLocation(`/lesson?audience=${audience}&week=${w}`)}
+                  data-testid={`button-week-mobile-${w}`}
+                >
+                  {w}
+                </Button>
+              ))}
+            </div>
+          </div>
         </section>
 
         <aside className="space-y-6">
