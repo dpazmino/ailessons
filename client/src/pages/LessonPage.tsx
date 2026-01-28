@@ -100,7 +100,13 @@ export default function LessonPage() {
   }, [lessonKey]);
 
   const lessons = useMemo(() => getLessonsForAudience(audience), [audience]);
-  const lesson = useMemo<Lesson | undefined>(() => lessons.find(l => l.week === week && (l.audience === "core" || l.audience === audience)), [lessons, week, audience]);
+  const lesson = useMemo<Lesson | undefined>(() => {
+    // First try to find audience-specific lesson (teacher or student)
+    const specificLesson = lessons.find(l => l.week === week && l.audience === audience);
+    if (specificLesson) return specificLesson;
+    // Fall back to core lesson
+    return lessons.find(l => l.week === week && l.audience === "core");
+  }, [lessons, week, audience]);
 
   const prevWeek = Math.max(1, week - 1);
   const nextWeek = Math.min(52, week + 1);
