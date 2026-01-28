@@ -371,38 +371,48 @@ export default function LessonPage() {
           )}
 
           {/* Mobile Week Navigation */}
-          <div className="lg:hidden glass-card rounded-2xl p-4">
+          <div className="lg:hidden glass-card rounded-2xl p-4 relative z-10">
             <div className="text-sm font-semibold text-foreground mb-3">Jump to Week</div>
             <div className="grid grid-cols-6 sm:grid-cols-8 gap-2" data-testid="grid-week-picker-mobile">
               {Array.from({ length: 52 }, (_, i) => i + 1).map(w => (
-                <Button
+                <button
                   key={w}
-                  variant={w === week ? "default" : "outline"}
-                  className={cn("h-10 text-sm", w === week ? "bg-primary text-primary-foreground" : "border-black/10")}
+                  type="button"
+                  className={cn(
+                    "h-10 text-sm font-medium rounded-md border cursor-pointer relative z-20",
+                    w === week 
+                      ? "bg-primary text-primary-foreground border-primary" 
+                      : "bg-white text-foreground border-black/10 hover:bg-muted active:bg-muted/80"
+                  )}
                   onClick={() => setLocation(`/lesson?audience=${audience}&week=${w}`)}
                   data-testid={`button-week-mobile-${w}`}
                 >
                   {w}
-                </Button>
+                </button>
               ))}
             </div>
           </div>
         </section>
 
-        <aside className="space-y-6">
-          <div className="glass-card rounded-2xl p-6">
+        <aside className="hidden lg:block space-y-6">
+          <div className="glass-card rounded-2xl p-6 relative z-10">
             <div className="text-sm font-semibold text-foreground mb-3" data-testid="text-week-picker-title">Jump to week</div>
             <div className="grid grid-cols-4 gap-2" data-testid="grid-week-picker">
               {Array.from({ length: 52 }, (_, i) => i + 1).map(w => (
-                <Button
+                <button
                   key={w}
-                  variant={w === week ? "default" : "outline"}
-                  className={cn("h-9", w === week ? "bg-primary text-primary-foreground" : "border-black/10")}
+                  type="button"
+                  className={cn(
+                    "h-9 text-sm font-medium rounded-md border cursor-pointer relative z-20",
+                    w === week 
+                      ? "bg-primary text-primary-foreground border-primary" 
+                      : "bg-white text-foreground border-black/10 hover:bg-muted active:bg-muted/80"
+                  )}
                   onClick={() => setLocation(`/lesson?audience=${audience}&week=${w}`)}
                   data-testid={`button-week-${w}`}
                 >
                   {w}
-                </Button>
+                </button>
               ))}
             </div>
           </div>
