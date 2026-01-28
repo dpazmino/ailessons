@@ -1,10 +1,10 @@
 import { useMemo } from "react";
 import { useLocation } from "wouter";
-import { coreLessons, studentLessons, teacherLessons, Lesson } from "@/lib/lessons";
+import { coreLessons, studentLessons, teacherLessons, Lesson, Video } from "@/lib/lessons";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { ArrowLeft, ExternalLink } from "lucide-react";
+import { ArrowLeft, ExternalLink, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 function getLessonsForAudience(audience: "student" | "teacher") {
@@ -20,6 +20,22 @@ function parseQuery(search: string) {
   return { audience, week: Number.isFinite(week) ? week : 1 };
 }
 
+function getEmbedUrl(youtubeUrl: string): string | null {
+  try {
+    const u = new URL(youtubeUrl);
+    const v = u.searchParams.get("v");
+    if (v) return `https://www.youtube.com/embed/${v}`;
+    // youtu.be/<id>
+    if (u.hostname.includes("youtu.be")) {
+      const id = u.pathname.replace("/", "");
+      return id ? `https://www.youtube.com/embed/${id}` : null;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 export default function LessonPage() {
   const [location, setLocation] = useLocation();
   const { audience, week } = useMemo(() => {
@@ -33,22 +49,10 @@ export default function LessonPage() {
   const prevWeek = Math.max(1, week - 1);
   const nextWeek = Math.min(52, week + 1);
 
-  const embedUrl = useMemo(() => {
-    if (!lesson?.youtubeUrl) return null;
-    try {
-      const u = new URL(lesson.youtubeUrl);
-      const v = u.searchParams.get("v");
-      if (v) return `https://www.youtube.com/embed/${v}`;
-      // youtu.be/<id>
-      if (u.hostname.includes("youtu.be")) {
-        const id = u.pathname.replace("/", "");
-        return id ? `https://www.youtube.com/embed/${id}` : null;
-      }
-      return null;
-    } catch {
-      return null;
-    }
-  }, [lesson?.youtubeUrl]);
+  const totalDuration = useMemo(() => {
+    if (!lesson) return 0;
+    return lesson.videos.reduce((sum, video) => sum + (video.durationMinutes || 0), 0);
+  }, [lesson]);
 
   return (
     <div className="min-h-screen">
@@ -94,63 +98,95 @@ export default function LessonPage() {
       </header>
 
       <main className="container mx-auto px-4 py-8 grid lg:grid-cols-[1.3fr_0.7fr] gap-8">
-        <section className="glass-card rounded-2xl p-6">
-          <div className="flex items-start justify-between gap-4">
-            <div>
-              <h2 className="text-2xl font-display font-bold text-foreground" data-testid="text-lesson-heading">
-                {lesson?.title}
-              </h2>
-              <p className="text-muted-foreground mt-2" data-testid="text-lesson-summary">
-                {lesson?.summary}
-              </p>
-            </div>
-            <Badge className={cn("border-black/10", audience === "teacher" ? "bg-black text-white" : "bg-accent text-black")} data-testid="badge-audience">
-              {audience}
-            </Badge>
-          </div>
-
-          <Separator className="my-6" />
-
-          <div className="space-y-3">
-            <div className="text-sm font-semibold text-foreground" data-testid="text-learning-goals-title">Learning goals</div>
-            <ul className="list-disc pl-5 text-sm text-foreground/90 space-y-1" data-testid="list-learning-goals">
-              {(lesson?.learningGoals || []).map((g, idx) => (
-                <li key={idx} data-testid={`item-learning-goal-${idx}`}>{g}</li>
-              ))}
-            </ul>
-          </div>
-
-          <Separator className="my-6" />
-
-          <div className="space-y-3">
-            <div className="flex items-center justify-between gap-3">
-              <div className="text-sm font-semibold text-foreground" data-testid="text-video-title">YouTube lesson video</div>
-              <a
-                href={lesson?.youtubeUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="text-sm underline text-foreground/80 hover:text-foreground"
-                data-testid="link-youtube"
-              >
-                Open on YouTube <ExternalLink className="inline h-4 w-4 ml-1" />
-              </a>
-            </div>
-
-            <div className="rounded-xl overflow-hidden border border-black/10 bg-white" data-testid="video-embed">
-              {embedUrl ? (
-                <iframe
-                  className="w-full aspect-video"
-                  src={embedUrl}
-                  title="YouTube video"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
-              ) : (
-                <div className="p-6 text-sm text-muted-foreground">
-                  Paste a valid YouTube link for this lesson to show the embed here.
+        <section className="space-y-6">
+          <div className="glass-card rounded-2xl p-6">
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <h2 className="text-2xl font-display font-bold text-foreground" data-testid="text-lesson-heading">
+                  {lesson?.title}
+                </h2>
+                <p className="text-muted-foreground mt-2" data-testid="text-lesson-summary">
+                  {lesson?.summary}
+                </p>
+                <div className="flex items-center gap-2 mt-3">
+                  <Clock className="h-4 w-4 text-muted-foreground" />
+                  <span className="text-sm text-muted-foreground" data-testid="text-total-duration">
+                    {totalDuration} minutes total • {lesson?.videos.length || 0} videos
+                  </span>
                 </div>
-              )}
+              </div>
+              <Badge className={cn("border-black/10", audience === "teacher" ? "bg-black text-white" : "bg-accent text-black")} data-testid="badge-audience">
+                {audience}
+              </Badge>
             </div>
+
+            <Separator className="my-6" />
+
+            <div className="space-y-3">
+              <div className="text-sm font-semibold text-foreground" data-testid="text-learning-goals-title">Learning goals</div>
+              <ul className="list-disc pl-5 text-sm text-foreground/90 space-y-1" data-testid="list-learning-goals">
+                {(lesson?.learningGoals || []).map((g, idx) => (
+                  <li key={idx} data-testid={`item-learning-goal-${idx}`}>{g}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Video cards */}
+          <div className="space-y-4" data-testid="videos-container">
+            {(lesson?.videos || []).map((video, idx) => {
+              const embedUrl = getEmbedUrl(video.youtubeUrl);
+              return (
+                <div key={idx} className="glass-card rounded-2xl p-6" data-testid={`video-card-${idx}`}>
+                  <div className="flex items-start justify-between gap-3 mb-4">
+                    <div>
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded-full" data-testid={`video-number-${idx}`}>
+                          Video {idx + 1}
+                        </span>
+                        <span className="text-xs text-muted-foreground flex items-center gap-1">
+                          <Clock className="h-3 w-3" />
+                          {video.durationMinutes} min
+                        </span>
+                      </div>
+                      <h3 className="text-lg font-semibold text-foreground" data-testid={`video-title-${idx}`}>
+                        {video.title}
+                      </h3>
+                      {video.description && (
+                        <p className="text-sm text-muted-foreground mt-1" data-testid={`video-description-${idx}`}>
+                          {video.description}
+                        </p>
+                      )}
+                    </div>
+                    <a
+                      href={video.youtubeUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-sm underline text-foreground/80 hover:text-foreground whitespace-nowrap"
+                      data-testid={`link-youtube-${idx}`}
+                    >
+                      Open <ExternalLink className="inline h-3 w-3 ml-1" />
+                    </a>
+                  </div>
+
+                  <div className="rounded-xl overflow-hidden border border-black/10 bg-white" data-testid={`video-embed-${idx}`}>
+                    {embedUrl ? (
+                      <iframe
+                        className="w-full aspect-video"
+                        src={embedUrl}
+                        title={video.title}
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      />
+                    ) : (
+                      <div className="p-6 text-sm text-muted-foreground">
+                        Video embed unavailable. Click "Open" to watch on YouTube.
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </section>
 
