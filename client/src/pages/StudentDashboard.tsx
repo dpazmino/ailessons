@@ -9,17 +9,67 @@ import { coreLessons, studentLessons } from "@/lib/lessons";
 const calculateLevel = (xp: number) => Math.floor(xp / 500) + 1;
 const xpToNextLevel = (xp: number) => 500 - (xp % 500);
 
-export default function StudentDashboard() {
-  const [stats, setStats] = useState({
+interface LocalProgress {
+  completedVideos: Record<string, number[]>;
+  totalXp: number;
+  lessonsCompleted: number;
+  videosCompleted: number;
+  currentStreak: number;
+  longestStreak: number;
+  lastActivityDate: string | null;
+}
+
+function getLocalProgress(): LocalProgress {
+  try {
+    const saved = localStorage.getItem("ai_education_progress");
+    if (saved) return JSON.parse(saved);
+  } catch {}
+  return {
+    completedVideos: {},
     totalXp: 0,
-    level: 1,
+    lessonsCompleted: 0,
+    videosCompleted: 0,
     currentStreak: 0,
     longestStreak: 0,
-    videosCompleted: 0,
-    lessonsCompleted: 0,
+    lastActivityDate: null,
+  };
+}
+
+export default function StudentDashboard() {
+  const [stats, setStats] = useState(() => {
+    const progress = getLocalProgress();
+    return {
+      totalXp: progress.totalXp,
+      level: calculateLevel(progress.totalXp),
+      currentStreak: progress.currentStreak,
+      longestStreak: progress.longestStreak,
+      videosCompleted: progress.videosCompleted,
+      lessonsCompleted: progress.lessonsCompleted,
+    };
   });
+
+  useEffect(() => {
+    const handleStorageChange = () => {
+      const progress = getLocalProgress();
+      setStats({
+        totalXp: progress.totalXp,
+        level: calculateLevel(progress.totalXp),
+        currentStreak: progress.currentStreak,
+        longestStreak: progress.longestStreak,
+        videosCompleted: progress.videosCompleted,
+        lessonsCompleted: progress.lessonsCompleted,
+      });
+    };
+    
+    window.addEventListener("storage", handleStorageChange);
+    window.addEventListener("progress_updated", handleStorageChange);
+    return () => {
+      window.removeEventListener("storage", handleStorageChange);
+      window.removeEventListener("progress_updated", handleStorageChange);
+    };
+  }, []);
   
-  const currentWeek = Math.max(1, stats.lessonsCompleted + 1);
+  const currentWeek = Math.min(52, Math.max(1, stats.lessonsCompleted + 1));
   const totalWeeks = 52;
   const progressPercent = (stats.lessonsCompleted / totalWeeks) * 100;
   

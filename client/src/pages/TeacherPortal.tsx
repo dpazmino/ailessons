@@ -1,60 +1,30 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { useForm } from "react-hook-form";
-import { zodResolver } from "@hookform/resolvers/zod";
-import * as z from "zod";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import {
-  Form,
-  FormControl,
-  FormDescription,
-  FormField,
-  FormItem,
-  FormLabel,
-  FormMessage,
-} from "@/components/ui/form";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
-import { useToast } from "@/hooks/use-toast";
-import { skills } from "@/lib/mockData";
-import { ArrowLeft, Save, Plus, BookOpen } from "lucide-react";
+import { Progress } from "@/components/ui/progress";
+import { ArrowLeft, BookOpen, Users, GraduationCap, Play, Clock, Search, Crown, Zap, TrendingUp } from "lucide-react";
 import { Link } from "wouter";
-
-const formSchema = z.object({
-  title: z.string().min(2, "Title is required"),
-  description: z.string().min(10, "Description must be at least 10 characters"),
-  xp: z.coerce.number().min(10, "XP must be at least 10"),
-  skillId: z.string().min(1, "Please associate with a skill"),
-  type: z.enum(["quest", "lesson"]),
-});
+import { coreLessons, teacherLessons } from "@/lib/lessons";
 
 export default function TeacherPortal() {
-  const { toast } = useToast();
+  const [searchQuery, setSearchQuery] = useState("");
+  const [selectedTrack, setSelectedTrack] = useState<"core" | "teacher">("teacher");
   
-  const form = useForm<z.infer<typeof formSchema>>({
-    resolver: zodResolver(formSchema),
-    defaultValues: {
-      title: "",
-      description: "",
-      xp: 100,
-      skillId: "",
-      type: "lesson",
-    },
-  });
+  const lessons = selectedTrack === "core" ? coreLessons : teacherLessons;
+  const filteredLessons = lessons.filter(lesson => 
+    lesson.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+    lesson.summary.toLowerCase().includes(searchQuery.toLowerCase())
+  );
 
-  function onSubmit(values: z.infer<typeof formSchema>) {
-    toast({
-      title: "Content Created!",
-      description: `Successfully added "${values.title}" to the curriculum.`,
-    });
-    form.reset();
-  }
+  // Mock class progress data
+  const classStats = {
+    totalStudents: 24,
+    activeStudents: 18,
+    averageProgress: 35,
+    topPerformer: "Jordan M.",
+    weeklyActiveRate: 75,
+  };
 
   return (
     <div className="min-h-screen bg-background pb-20">
@@ -62,142 +32,213 @@ export default function TeacherPortal() {
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/">
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" data-testid="button-back">
                 <ArrowLeft className="h-5 w-5" />
               </Button>
             </Link>
-            <h1 className="text-xl font-bold text-foreground">Teacher Portal</h1>
+            <div>
+              <h1 className="text-xl font-bold text-foreground">Teacher Portal</h1>
+              <div className="text-xs text-muted-foreground">AI Education Hub • Better Youth</div>
+            </div>
           </div>
           <div className="flex items-center gap-2">
-            <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse" />
-            <span className="text-sm text-muted-foreground">Admin Mode Active</span>
+            <div className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+            <span className="text-sm text-muted-foreground">Teacher Mode</span>
           </div>
         </div>
       </header>
 
-      <main className="container mx-auto px-4 py-12 max-w-2xl">
+      <main className="container mx-auto px-4 py-8 space-y-8">
+        
+        {/* Welcome Section */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="glass-card rounded-2xl p-8"
+          className="glass-card rounded-2xl p-6 bg-gradient-to-br from-primary/10 to-secondary/5"
         >
-          <div className="flex items-center gap-4 mb-8">
-            <div className="h-12 w-12 rounded-xl bg-primary/20 flex items-center justify-center text-primary border border-primary/50">
-                <BookOpen className="h-6 w-6" />
-            </div>
+          <div className="flex items-start justify-between">
             <div>
-                <h2 className="text-2xl font-bold text-foreground">Add Curriculum</h2>
-                <p className="text-muted-foreground">Create new lessons or quests for the skill tree.</p>
+              <h2 className="text-2xl font-bold text-foreground mb-2" data-testid="text-teacher-welcome">Welcome, Educator</h2>
+              <p className="text-muted-foreground max-w-xl">
+                Access teacher-specific AI pedagogy lessons, classroom policy resources, and track your students' progress through the year-long curriculum.
+              </p>
+            </div>
+            <Crown className="h-12 w-12 text-primary opacity-50" />
+          </div>
+        </motion.div>
+
+        {/* Class Progress Overview */}
+        <section>
+          <h3 className="text-xl font-bold text-foreground mb-4">Class Overview</h3>
+          <div className="grid md:grid-cols-5 gap-4">
+            <div className="glass-card rounded-xl p-4 text-center" data-testid="stat-total-students">
+              <Users className="h-6 w-6 text-primary mx-auto mb-2" />
+              <div className="text-2xl font-bold text-foreground">{classStats.totalStudents}</div>
+              <div className="text-xs text-muted-foreground">Total Students</div>
+            </div>
+            <div className="glass-card rounded-xl p-4 text-center" data-testid="stat-active-students">
+              <TrendingUp className="h-6 w-6 text-green-500 mx-auto mb-2" />
+              <div className="text-2xl font-bold text-foreground">{classStats.activeStudents}</div>
+              <div className="text-xs text-muted-foreground">Active This Week</div>
+            </div>
+            <div className="glass-card rounded-xl p-4 text-center" data-testid="stat-average-progress">
+              <GraduationCap className="h-6 w-6 text-blue-500 mx-auto mb-2" />
+              <div className="text-2xl font-bold text-foreground">{classStats.averageProgress}%</div>
+              <div className="text-xs text-muted-foreground">Average Progress</div>
+            </div>
+            <div className="glass-card rounded-xl p-4 text-center" data-testid="stat-weekly-rate">
+              <Zap className="h-6 w-6 text-amber-500 mx-auto mb-2" />
+              <div className="text-2xl font-bold text-foreground">{classStats.weeklyActiveRate}%</div>
+              <div className="text-xs text-muted-foreground">Weekly Active Rate</div>
+            </div>
+            <div className="glass-card rounded-xl p-4 text-center" data-testid="stat-top-performer">
+              <Crown className="h-6 w-6 text-purple-500 mx-auto mb-2" />
+              <div className="text-lg font-bold text-foreground">{classStats.topPerformer}</div>
+              <div className="text-xs text-muted-foreground">Top Performer</div>
+            </div>
+          </div>
+        </section>
+
+        {/* Student Progress Lookup */}
+        <section className="glass-card rounded-2xl p-6">
+          <h3 className="text-lg font-bold text-foreground mb-4">Student Progress Lookup</h3>
+          <p className="text-sm text-muted-foreground mb-4">
+            Use the REST API to query student progress: <code className="bg-muted px-2 py-1 rounded text-xs">GET /api/students/:id/progress</code>
+          </p>
+          <div className="flex gap-2">
+            <Input 
+              placeholder="Enter student ID..." 
+              className="max-w-xs"
+              data-testid="input-student-id"
+            />
+            <Button variant="outline" data-testid="button-lookup-student">
+              <Search className="h-4 w-4 mr-2" /> Lookup
+            </Button>
+          </div>
+        </section>
+
+        {/* Track Selector */}
+        <section>
+          <div className="flex items-center justify-between mb-4">
+            <h3 className="text-xl font-bold text-foreground">Your Curriculum</h3>
+            <div className="flex gap-2">
+              <Button 
+                variant={selectedTrack === "teacher" ? "default" : "outline"}
+                onClick={() => setSelectedTrack("teacher")}
+                className={selectedTrack === "teacher" ? "bg-primary" : ""}
+                data-testid="button-teacher-track"
+              >
+                <BookOpen className="h-4 w-4 mr-2" /> Teacher Track
+              </Button>
+              <Button 
+                variant={selectedTrack === "core" ? "default" : "outline"}
+                onClick={() => setSelectedTrack("core")}
+                className={selectedTrack === "core" ? "bg-primary" : ""}
+                data-testid="button-core-track"
+              >
+                <GraduationCap className="h-4 w-4 mr-2" /> Core Track
+              </Button>
             </div>
           </div>
 
-          <Form {...form}>
-            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-              
-              <div className="grid grid-cols-2 gap-4">
-                  <FormField
-                    control={form.control}
-                    name="type"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Content Type</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
-                          <FormControl>
-                            <SelectTrigger>
-                              <SelectValue placeholder="Select type" />
-                            </SelectTrigger>
-                          </FormControl>
-                          <SelectContent>
-                            <SelectItem value="lesson">New Lesson</SelectItem>
-                            <SelectItem value="quest">Side Quest</SelectItem>
-                          </SelectContent>
-                        </Select>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
+          {/* Search */}
+          <div className="relative mb-4">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+            <Input
+              placeholder="Search lessons..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="pl-10"
+              data-testid="input-search-lessons"
+            />
+          </div>
 
-                  <FormField
-                    control={form.control}
-                    name="skillId"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Associated Skill Node</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
-                          <FormControl>
-                            <SelectTrigger>
-                              <SelectValue placeholder="Select skill" />
-                            </SelectTrigger>
-                          </FormControl>
-                          <SelectContent>
-                            {skills.map((skill) => (
-                              <SelectItem key={skill.id} value={skill.id}>
-                                {skill.title}
-                              </SelectItem>
-                            ))}
-                          </SelectContent>
-                        </Select>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-              </div>
+          {/* Lessons Grid */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filteredLessons.slice(0, 12).map((lesson) => (
+              <Link key={lesson.id} href={`/lesson?audience=teacher&week=${lesson.week}`}>
+                <div className="glass-card rounded-xl p-5 hover:shadow-lg transition-shadow cursor-pointer h-full" data-testid={`card-lesson-${lesson.week}`}>
+                  <div className="flex items-center gap-2 mb-2">
+                    <span className="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded-full">
+                      Week {lesson.week}
+                    </span>
+                    <span className="text-xs text-muted-foreground bg-muted px-2 py-1 rounded-full">
+                      {lesson.audience === "core" ? "Core" : "Teacher"}
+                    </span>
+                  </div>
+                  <h4 className="font-bold text-foreground mb-2 line-clamp-2" data-testid={`text-lesson-title-${lesson.week}`}>
+                    {lesson.title.replace(`Week ${lesson.week}: `, '')}
+                  </h4>
+                  <p className="text-sm text-muted-foreground mb-3 line-clamp-2">{lesson.summary}</p>
+                  <div className="flex items-center gap-3 text-xs text-muted-foreground">
+                    <span className="flex items-center gap-1">
+                      <Play className="h-3 w-3" /> {lesson.videos.length} videos
+                    </span>
+                    <span className="flex items-center gap-1">
+                      <Clock className="h-3 w-3" /> {lesson.videos.reduce((sum, v) => sum + v.durationMinutes, 0)} min
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
 
-              <FormField
-                control={form.control}
-                name="title"
-                render={({ field }) => (
-                  <FormItem>
-                    <FormLabel>Title</FormLabel>
-                    <FormControl>
-                      <Input placeholder="e.g. Advanced Character Rigging" {...field} />
-                    </FormControl>
-                    <FormMessage />
-                  </FormItem>
-                )}
-              />
-
-              <FormField
-                control={form.control}
-                name="description"
-                render={({ field }) => (
-                  <FormItem>
-                    <FormLabel>Description & Instructions</FormLabel>
-                    <FormControl>
-                      <Textarea 
-                        placeholder="Describe the lesson content or quest objectives..." 
-                        className="min-h-[120px]"
-                        {...field} 
-                      />
-                    </FormControl>
-                    <FormMessage />
-                  </FormItem>
-                )}
-              />
-
-              <FormField
-                control={form.control}
-                name="xp"
-                render={({ field }) => (
-                  <FormItem>
-                    <FormLabel>XP Reward</FormLabel>
-                    <FormControl>
-                      <Input type="number" {...field} />
-                    </FormControl>
-                    <FormDescription>
-                      Amount of XP student earns upon completion.
-                    </FormDescription>
-                    <FormMessage />
-                  </FormItem>
-                )}
-              />
-
-              <Button type="submit" className="w-full h-12 text-lg font-bold bg-primary hover:bg-primary/90 text-primary-foreground">
-                <Save className="mr-2 h-5 w-5" /> Publish Content
+          {filteredLessons.length > 12 && (
+            <div className="text-center mt-6">
+              <Button variant="outline" data-testid="button-show-more">
+                View All {filteredLessons.length} Lessons
               </Button>
-            </form>
-          </Form>
-        </motion.div>
+            </div>
+          )}
+        </section>
+
+        {/* Teacher Resources */}
+        <section>
+          <h3 className="text-xl font-bold text-foreground mb-4">Teacher Resources</h3>
+          <div className="grid md:grid-cols-3 gap-4">
+            <div className="glass-card rounded-xl p-5" data-testid="card-resource-pedagogy">
+              <div className="text-3xl mb-3">📚</div>
+              <h4 className="font-bold text-foreground mb-2">AI Pedagogy</h4>
+              <p className="text-sm text-muted-foreground">Learn effective methods for teaching AI concepts to young learners.</p>
+            </div>
+            <div className="glass-card rounded-xl p-5" data-testid="card-resource-policy">
+              <div className="text-3xl mb-3">📋</div>
+              <h4 className="font-bold text-foreground mb-2">Classroom Policies</h4>
+              <p className="text-sm text-muted-foreground">Guidelines for AI tool usage, academic integrity, and safety.</p>
+            </div>
+            <div className="glass-card rounded-xl p-5" data-testid="card-resource-activities">
+              <div className="text-3xl mb-3">🎯</div>
+              <h4 className="font-bold text-foreground mb-2">Discussion Activities</h4>
+              <p className="text-sm text-muted-foreground">Engaging activities and discussion prompts for each lesson.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* About Section */}
+        <section className="glass-card rounded-2xl p-8">
+          <div className="text-center max-w-2xl mx-auto">
+            <h3 className="text-2xl font-bold text-foreground mb-4">About the Teacher Track</h3>
+            <p className="text-muted-foreground mb-6">
+              The 52-week teacher track focuses on AI pedagogy and classroom policy. Learn how to effectively teach AI concepts, 
+              address ethical questions, and create inclusive learning environments for foster and system-impacted youth.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <div className="text-center">
+                <div className="text-3xl font-bold text-primary">52</div>
+                <div className="text-sm text-muted-foreground">Weeks</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-primary">156</div>
+                <div className="text-sm text-muted-foreground">Videos</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-primary">2</div>
+                <div className="text-sm text-muted-foreground">Tracks</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
       </main>
     </div>
   );

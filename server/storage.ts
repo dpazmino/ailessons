@@ -103,7 +103,7 @@ export class DatabaseStorage implements IStorage {
       
       if (allComplete && !progress.completedAt) {
         updates.completedAt = new Date();
-        newXp += XP_PER_VIDEO;
+        newXp += XP_PER_LESSON;
       }
       
       updates.xpEarned = newXp;
@@ -161,8 +161,8 @@ export class DatabaseStorage implements IStorage {
     const progressList = await this.getUserProgress(userId);
     const achievementsList = await this.getAchievements(userId);
     
-    const totalLessons = 52 * 3;
-    const totalVideos = totalLessons * 3;
+    const totalLessons = 52;
+    const totalVideos = 156;
     
     let videosWatched = 0;
     let lessonsCompleted = 0;

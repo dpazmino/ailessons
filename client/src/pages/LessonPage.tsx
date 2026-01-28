@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, useEffect } from "react";
 import { useLocation } from "wouter";
 import { coreLessons, studentLessons, teacherLessons, Lesson } from "@/lib/lessons";
 import { Button } from "@/components/ui/button";
@@ -6,6 +6,37 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { ArrowLeft, ExternalLink, Clock, Check, Zap } from "lucide-react";
 import { cn } from "@/lib/utils";
+
+interface LocalProgress {
+  completedVideos: Record<string, number[]>;
+  totalXp: number;
+  lessonsCompleted: number;
+  videosCompleted: number;
+  currentStreak: number;
+  longestStreak: number;
+  lastActivityDate: string | null;
+}
+
+function getLocalProgress(): LocalProgress {
+  try {
+    const saved = localStorage.getItem("ai_education_progress");
+    if (saved) return JSON.parse(saved);
+  } catch {}
+  return {
+    completedVideos: {},
+    totalXp: 0,
+    lessonsCompleted: 0,
+    videosCompleted: 0,
+    currentStreak: 0,
+    longestStreak: 0,
+    lastActivityDate: null,
+  };
+}
+
+function saveLocalProgress(progress: LocalProgress) {
+  localStorage.setItem("ai_education_progress", JSON.stringify(progress));
+  window.dispatchEvent(new CustomEvent("progress_updated"));
+}
 
 function getLessonsForAudience(audience: "student" | "teacher") {
   return audience === "student"
@@ -42,8 +73,21 @@ export default function LessonPage() {
     return parseQuery(q);
   }, [location]);
 
-  const [completedVideos, setCompletedVideos] = useState<Set<number>>(new Set());
+  const lessonKey = `${audience}-week-${week}`;
+  
+  const [completedVideos, setCompletedVideos] = useState<Set<number>>(() => {
+    const progress = getLocalProgress();
+    const saved = progress.completedVideos[lessonKey] || [];
+    return new Set(saved);
+  });
   const [xpEarned, setXpEarned] = useState(0);
+
+  useEffect(() => {
+    const progress = getLocalProgress();
+    const saved = progress.completedVideos[lessonKey] || [];
+    setCompletedVideos(new Set(saved));
+    setXpEarned(0);
+  }, [lessonKey]);
 
   const lessons = useMemo(() => getLessonsForAudience(audience), [audience]);
   const lesson = useMemo<Lesson | undefined>(() => lessons.find(l => l.week === week && (l.audience === "core" || l.audience === audience)), [lessons, week, audience]);
@@ -63,16 +107,44 @@ export default function LessonPage() {
     newCompleted.add(videoIndex);
     setCompletedVideos(newCompleted);
     
-    // Award XP for video completion
     const videoXp = 25;
     let totalXpGained = videoXp;
+    const isLessonComplete = newCompleted.size === 3;
     
-    // Bonus XP if all 3 videos are complete
-    if (newCompleted.size === 3) {
-      totalXpGained += 100; // Lesson completion bonus
+    if (isLessonComplete) {
+      totalXpGained += 100;
     }
     
     setXpEarned(prev => prev + totalXpGained);
+    
+    const progress = getLocalProgress();
+    progress.completedVideos[lessonKey] = Array.from(newCompleted);
+    progress.totalXp += totalXpGained;
+    progress.videosCompleted += 1;
+    
+    if (isLessonComplete) {
+      progress.lessonsCompleted += 1;
+    }
+    
+    const today = new Date().toISOString().split('T')[0];
+    if (progress.lastActivityDate !== today) {
+      if (progress.lastActivityDate) {
+        const lastDate = new Date(progress.lastActivityDate);
+        const todayDate = new Date(today);
+        const diffDays = Math.floor((todayDate.getTime() - lastDate.getTime()) / (1000 * 60 * 60 * 24));
+        if (diffDays === 1) {
+          progress.currentStreak += 1;
+        } else if (diffDays > 1) {
+          progress.currentStreak = 1;
+        }
+      } else {
+        progress.currentStreak = 1;
+      }
+      progress.longestStreak = Math.max(progress.longestStreak, progress.currentStreak);
+      progress.lastActivityDate = today;
+    }
+    
+    saveLocalProgress(progress);
   };
 
   const allComplete = completedVideos.size === 3;
