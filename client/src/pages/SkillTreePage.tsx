@@ -23,7 +23,7 @@ export default function SkillTreePage() {
       <div className="absolute top-0 left-0 right-0 p-6 z-50 flex justify-between items-start pointer-events-none">
         <div className="pointer-events-auto">
             <Link href="/">
-                <Button variant="outline" className="backdrop-blur-md bg-black/40 border-white/10 text-white">
+                <Button variant="outline" className="backdrop-blur-md bg-white/70 border-black/10 text-foreground">
                     <ArrowLeft className="mr-2 h-4 w-4" /> Dashboard
                 </Button>
             </Link>
@@ -39,7 +39,7 @@ export default function SkillTreePage() {
         <div className="relative min-w-[1000px] min-h-[800px] flex items-center justify-center">
             
             {/* Connecting Lines (SVG Layer) */}
-            <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-40 z-0">
+            <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-25 z-0 text-black/50">
                 <defs>
                     <linearGradient id="line-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
                         <stop offset="0%" stopColor="var(--color-primary)" stopOpacity="0.2" />

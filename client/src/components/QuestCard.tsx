@@ -38,7 +38,7 @@ export function QuestCard({ quest }: { quest: Quest }) {
 
       <div className="flex items-center justify-between">
         <div className="text-xs font-medium text-muted-foreground">
-            Difficulty: <span className={quest.difficulty === "Hard" ? "text-destructive" : "text-white"}>{quest.difficulty}</span>
+            Difficulty: <span className={quest.difficulty === "Hard" ? "text-destructive" : "text-foreground"}>{quest.difficulty}</span>
         </div>
         <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90 border-0">
           Accept Quest <ArrowRight className="ml-2 h-4 w-4" />

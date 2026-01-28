@@ -60,7 +60,7 @@ export default function StudentDashboard() {
             </motion.div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div className="glass-card rounded-2xl p-6 relative overflow-hidden group">
+                <div className="glass-card rounded-2xl p-6 relative overflow-hidden group" data-testid="card-resume-learning">
                     <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
                         <BookOpen className="h-32 w-32" />
                     </div>
@@ -74,15 +74,15 @@ export default function StudentDashboard() {
                             <div className="font-bold text-foreground">Unity Basics: Physics</div>
                         </div>
                     </div>
-                    <Link href="/skill-tree">
-                        <Button className="w-full bg-white text-black hover:bg-white/90">Continue Lesson</Button>
+                    <Link href="/lesson?audience=student&week=1">
+                        <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-continue-lesson">Continue Lesson</Button>
                     </Link>
                 </div>
 
                 <div className="glass-card rounded-2xl p-6 col-span-1 md:col-span-1 lg:col-span-2">
                      <div className="flex items-center justify-between mb-6">
                         <h3 className="text-xl font-bold text-foreground">Active Quests</h3>
-                        <Button variant="ghost" className="text-muted-foreground hover:text-white">View All</Button>
+                        <Button variant="ghost" className="text-muted-foreground hover:text-foreground">View All</Button>
                     </div>
                     <div className="grid md:grid-cols-2 gap-4">
                         {activeQuests.slice(0, 2).map(quest => (
@@ -98,7 +98,7 @@ export default function StudentDashboard() {
             <div className="flex items-center justify-between mb-6">
                 <h3 className="text-2xl font-bold text-foreground">Your Skill Tree</h3>
                 <Link href="/skill-tree">
-                    <Button variant="outline" className="border-white/10 hover:bg-white/5 text-white">
+                    <Button variant="outline" className="border-black/10 hover:bg-black/5 text-foreground">
                         Full Map <ChevronRight className="ml-2 h-4 w-4" />
                     </Button>
                 </Link>
@@ -107,9 +107,9 @@ export default function StudentDashboard() {
             <div className="glass-card rounded-2xl p-8 flex items-center justify-center gap-8 md:gap-16 overflow-hidden relative min-h-[300px]">
                  {/* Connection Lines (Fake for preview) */}
                  <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-30">
-                    <line x1="50%" y1="50%" x2="30%" y2="50%" stroke="currentColor" strokeWidth="2" className="text-white" />
-                    <line x1="50%" y1="50%" x2="70%" y2="30%" stroke="currentColor" strokeWidth="2" className="text-white" />
-                    <line x1="50%" y1="50%" x2="70%" y2="70%" stroke="currentColor" strokeWidth="2" className="text-white" />
+                    <line x1="50%" y1="50%" x2="30%" y2="50%" stroke="currentColor" strokeWidth="2" className="text-black/30" />
+                    <line x1="50%" y1="50%" x2="70%" y2="30%" stroke="currentColor" strokeWidth="2" className="text-black/30" />
+                    <line x1="50%" y1="50%" x2="70%" y2="70%" stroke="currentColor" strokeWidth="2" className="text-black/30" />
                  </svg>
 
                  {/* Just showing a few nodes for preview */}
@@ -133,7 +133,7 @@ export default function StudentDashboard() {
                  </h3>
                  <div className="space-y-4">
                     {leaderboard.map((user, index) => (
-                        <div key={user.id} className="flex items-center justify-between p-3 rounded-xl hover:bg-white/5 transition-colors">
+                        <div key={user.id} className="flex items-center justify-between p-3 rounded-xl hover:bg-black/5 transition-colors">
                             <div className="flex items-center gap-4">
                                 <div className={cn(
                                     "flex items-center justify-center w-8 h-8 font-bold rounded-full",
@@ -143,7 +143,7 @@ export default function StudentDashboard() {
                                 )}>
                                     {index + 1}
                                 </div>
-                                <img src={user.avatar} className="w-10 h-10 rounded-full border border-white/10" />
+                                <img src={user.avatar} className="w-10 h-10 rounded-full border border-black/10" />
                                 <span className="font-bold text-foreground">{user.name}</span>
                             </div>
                             <div className="font-mono text-primary font-bold">{user.xp} XP</div>

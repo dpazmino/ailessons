@@ -7,12 +7,14 @@ import NotFound from "@/pages/not-found";
 import StudentDashboard from "@/pages/StudentDashboard";
 import SkillTreePage from "@/pages/SkillTreePage";
 import TeacherPortal from "@/pages/TeacherPortal";
+import LessonPage from "@/pages/LessonPage";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={StudentDashboard} />
       <Route path="/skill-tree" component={SkillTreePage} />
+      <Route path="/lesson" component={LessonPage} />
       <Route path="/teacher" component={TeacherPortal} />
       <Route component={NotFound} />
     </Switch>
