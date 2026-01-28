@@ -1760,10 +1760,10 @@ export const studentLessons: Lesson[] = [
         description: "Introduction to AI art creation"
       },
       {
-        title: "DALL-E, Midjourney, Stable Diffusion - Comparison",
-        youtubeUrl: "https://www.youtube.com/watch?v=dGU5JL7rfTg",
-        durationMinutes: 12,
-        description: "Comparing the top AI art tools"
+        title: "How AI Creates Art - Explained Simply",
+        youtubeUrl: "https://www.youtube.com/watch?v=SVcsDDABEkM",
+        durationMinutes: 10,
+        description: "Understanding how AI generates images"
       },
       {
         title: "Your First AI Artwork - Step by Step",
