@@ -4,7 +4,7 @@ import { coreLessons, studentLessons, teacherLessons, Lesson } from "@/lib/lesso
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { ArrowLeft, ExternalLink, Clock, Check, Zap } from "lucide-react";
+import { ArrowLeft, ExternalLink, Clock, Check, Zap, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface LocalProgress {
@@ -51,19 +51,22 @@ function parseQuery(search: string) {
   return { audience, week: Number.isFinite(week) ? week : 1 };
 }
 
-function getEmbedUrl(youtubeUrl: string): string | null {
+function getVideoId(youtubeUrl: string): string | null {
   try {
     const u = new URL(youtubeUrl);
     const v = u.searchParams.get("v");
-    if (v) return `https://www.youtube-nocookie.com/embed/${v}`;
+    if (v) return v;
     if (u.hostname.includes("youtu.be")) {
-      const id = u.pathname.replace("/", "");
-      return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
+      return u.pathname.replace("/", "") || null;
     }
     return null;
   } catch {
     return null;
   }
+}
+
+function getThumbnailUrl(videoId: string): string {
+  return `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
 }
 
 export default function LessonPage() {
@@ -277,7 +280,8 @@ export default function LessonPage() {
           {/* Video cards */}
           <div className="space-y-4" data-testid="videos-container">
             {(lesson?.videos || []).map((video, idx) => {
-              const embedUrl = getEmbedUrl(video.youtubeUrl);
+              const videoId = getVideoId(video.youtubeUrl);
+              const thumbnailUrl = videoId ? getThumbnailUrl(videoId) : null;
               const isComplete = completedVideos.has(idx);
               return (
                 <div key={idx} className={cn("glass-card rounded-2xl p-6", isComplete && "border-green-200 bg-green-50/30")} data-testid={`video-card-${idx}`}>
@@ -308,34 +312,43 @@ export default function LessonPage() {
                         </p>
                       )}
                     </div>
-                    <div className="flex flex-col gap-2 items-end">
-                      <a
-                        href={video.youtubeUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-sm underline text-foreground/80 hover:text-foreground whitespace-nowrap"
-                        data-testid={`link-youtube-${idx}`}
-                      >
-                        Open <ExternalLink className="inline h-3 w-3 ml-1" />
-                      </a>
-                    </div>
                   </div>
 
-                  <div className="rounded-xl overflow-hidden border border-black/10 bg-white mb-4" data-testid={`video-embed-${idx}`}>
-                    {embedUrl ? (
-                      <iframe
-                        className="w-full aspect-video"
-                        src={embedUrl}
-                        title={video.title}
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
-                      />
+                  <a
+                    href={video.youtubeUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block rounded-xl overflow-hidden border border-black/10 bg-black mb-4 relative group cursor-pointer"
+                    data-testid={`video-thumbnail-${idx}`}
+                  >
+                    {thumbnailUrl ? (
+                      <>
+                        <img
+                          src={thumbnailUrl}
+                          alt={video.title}
+                          className="w-full aspect-video object-cover group-hover:opacity-80 transition-opacity"
+                          onError={(e) => {
+                            const fallback = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+                            if (e.currentTarget.src !== fallback) {
+                              e.currentTarget.src = fallback;
+                            }
+                          }}
+                        />
+                        <div className="absolute inset-0 flex items-center justify-center">
+                          <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                            <Play className="h-8 w-8 text-white ml-1" fill="white" />
+                          </div>
+                        </div>
+                        <div className="absolute bottom-3 right-3 bg-black/80 text-white text-xs px-2 py-1 rounded">
+                          Watch on YouTube
+                        </div>
+                      </>
                     ) : (
-                      <div className="p-6 text-sm text-muted-foreground">
-                        Video embed unavailable. Click "Open" to watch on YouTube.
+                      <div className="p-6 text-sm text-white flex items-center justify-center aspect-video">
+                        Click to watch on YouTube
                       </div>
                     )}
-                  </div>
+                  </a>
 
                   <Button
                     onClick={() => handleMarkComplete(idx)}
