@@ -1787,9 +1787,9 @@ export const studentLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "Art Prompt Engineering Masterclass",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
-        durationMinutes: 20,
+        title: "How to Write Better AI Art Prompts",
+        youtubeUrl: "https://www.youtube.com/watch?v=T-ffA5EFsVE",
+        durationMinutes: 15,
         description: "Writing prompts that work"
       },
       {
