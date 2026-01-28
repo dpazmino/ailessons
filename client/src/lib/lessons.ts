@@ -166,10 +166,10 @@ export const coreLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "How to Make an AI Read Your Handwriting - Crash Course AI #5",
-        youtubeUrl: "https://www.youtube.com/watch?v=OZU1xjzI9TM",
-        durationMinutes: 12,
-        description: "Lab: Building a handwriting recognition system"
+        title: "But What is a Neural Network? - 3Blue1Brown",
+        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
+        durationMinutes: 19,
+        description: "How neural networks learn to recognize handwritten digits using MNIST"
       },
       {
         title: "The MNIST Database Explained",
