@@ -3486,10 +3486,10 @@ export const teacherLessons: Lesson[] = [
         description: "Approaches for diverse learners"
       },
       {
-        title: "Setting Up Your AI Classroom",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
-        durationMinutes: 10,
-        description: "Practical classroom setup"
+        title: "Getting Started with AI in Education - Google",
+        youtubeUrl: "https://www.youtube.com/watch?v=T6L0aaOiNVk",
+        durationMinutes: 8,
+        description: "Practical classroom setup for AI teaching"
       }
     ],
     tags: ["introduction", "pedagogy", "setup"]
