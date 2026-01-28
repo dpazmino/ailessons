@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { GraduationCap, BookOpen, ChevronRight, Sparkles } from "lucide-react";
+import { GraduationCap, BookOpen, ChevronRight, Sparkles, Loader2 } from "lucide-react";
 import { createUser, AVATAR_ICONS } from "@/lib/user";
 import { cn } from "@/lib/utils";
 
@@ -14,16 +14,28 @@ export default function OnboardingPage() {
   const [name, setName] = useState("");
   const [role, setRole] = useState<"student" | "teacher" | null>(null);
   const [selectedIcon, setSelectedIcon] = useState<string>("sparkles");
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleComplete = () => {
+  const handleComplete = async () => {
     if (!name.trim() || !role) return;
     
-    createUser(name.trim(), role, selectedIcon);
+    setIsLoading(true);
+    setError(null);
     
-    if (role === "teacher") {
-      setLocation("/teacher");
-    } else {
-      setLocation("/");
+    try {
+      await createUser(name.trim(), role, selectedIcon);
+      
+      if (role === "teacher") {
+        setLocation("/teacher");
+      } else {
+        setLocation("/");
+      }
+    } catch (err) {
+      console.error("Error during signup:", err);
+      setError("Something went wrong. Please try again.");
+    } finally {
+      setIsLoading(false);
     }
   };
 
@@ -181,6 +193,11 @@ export default function OnboardingPage() {
                 ))}
               </div>
             </div>
+            {error && (
+              <div className="text-sm text-red-600 bg-red-50 rounded-lg p-3 text-center" data-testid="text-error">
+                {error}
+              </div>
+            )}
             <div className="flex gap-3">
               <Button
                 variant="outline"
@@ -192,17 +209,22 @@ export default function OnboardingPage() {
               </Button>
               <Button
                 onClick={handleComplete}
+                disabled={isLoading}
                 className="flex-1 bg-primary"
                 data-testid="button-start-learning"
               >
-                Start Learning
+                {isLoading ? (
+                  <><Loader2 className="mr-2 h-4 w-4 animate-spin" /> Creating...</>
+                ) : (
+                  "Start Learning"
+                )}
               </Button>
             </div>
           </motion.div>
         )}
 
         <p className="text-xs text-center text-muted-foreground mt-8">
-          No password required. Your progress is saved locally.
+          No password required. Your account is saved so you can return anytime.
         </p>
       </motion.div>
     </div>

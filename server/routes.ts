@@ -43,20 +43,34 @@ export async function registerRoutes(
     }
   });
   
-  // Create user (for demo/testing)
+  // Create/register user (no password required)
   app.post("/api/users", async (req, res) => {
     try {
       const schema = z.object({
-        username: z.string().min(3),
-        password: z.string().min(6),
+        name: z.string().min(2),
         role: z.enum(["student", "teacher"]).default("student"),
-        displayName: z.string().optional(),
+        icon: z.string().optional(),
       });
       
       const data = schema.parse(req.body);
-      const user = await storage.createUser(data);
-      const { password, ...safeUser } = user;
-      res.status(201).json(safeUser);
+      
+      // Generate a unique username from name + random suffix
+      const username = `${data.name.toLowerCase().replace(/\s+/g, '_')}_${Date.now().toString(36)}`;
+      
+      const user = await storage.createUser({
+        username,
+        displayName: data.name,
+        role: data.role,
+        avatarIcon: data.icon,
+      });
+      
+      res.status(201).json({
+        id: user.id,
+        name: user.displayName,
+        role: user.role,
+        icon: user.avatarIcon,
+        createdAt: user.createdAt,
+      });
     } catch (error) {
       if (error instanceof z.ZodError) {
         return res.status(400).json({ error: "Invalid data", details: error.errors });

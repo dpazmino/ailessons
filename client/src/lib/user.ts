@@ -38,14 +38,27 @@ export function saveUser(user: UserProfile): void {
   window.dispatchEvent(new CustomEvent("user_updated"));
 }
 
-export function createUser(name: string, role: "student" | "teacher", icon: string): UserProfile {
+export async function createUser(name: string, role: "student" | "teacher", icon: string): Promise<UserProfile> {
+  const response = await fetch("/api/users", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name, role, icon }),
+  });
+  
+  if (!response.ok) {
+    const errorData = await response.json().catch(() => ({}));
+    throw new Error(errorData.error || "Failed to create account");
+  }
+  
+  const data = await response.json();
   const user: UserProfile = {
-    id: crypto.randomUUID(),
-    name,
-    role,
-    icon,
-    createdAt: new Date().toISOString(),
+    id: data.id,
+    name: data.name,
+    role: data.role,
+    icon: data.icon || icon,
+    createdAt: data.createdAt || new Date().toISOString(),
   };
+  
   saveUser(user);
   return user;
 }

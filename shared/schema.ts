@@ -6,9 +6,10 @@ import { z } from "zod";
 export const users = pgTable("users", {
   id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
   username: text("username").notNull().unique(),
-  password: text("password").notNull(),
+  password: text("password"),
   role: text("role").notNull().default("student"),
   displayName: text("display_name"),
+  avatarIcon: text("avatar_icon"),
   avatarUrl: text("avatar_url"),
   level: integer("level").notNull().default(1),
   totalXp: integer("total_xp").notNull().default(0),
@@ -43,6 +44,7 @@ export const insertUserSchema = createInsertSchema(users).pick({
   password: true,
   role: true,
   displayName: true,
+  avatarIcon: true,
 });
 
 export const insertProgressSchema = createInsertSchema(lessonProgress).pick({
