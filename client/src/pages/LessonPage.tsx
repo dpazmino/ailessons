@@ -69,9 +69,16 @@ function getEmbedUrl(youtubeUrl: string): string | null {
 export default function LessonPage() {
   const [location, setLocation] = useLocation();
   const { audience, week } = useMemo(() => {
-    const q = location.split("?")[1] || "";
+    const q = window.location.search || location.split("?")[1] || "";
     return parseQuery(q);
   }, [location]);
+
+  const navigateToWeek = (w: number) => {
+    const newUrl = `/lesson?audience=${audience}&week=${w}`;
+    window.history.pushState({}, '', newUrl);
+    setLocation(newUrl);
+    window.location.href = newUrl;
+  };
 
   const lessonKey = `${audience}-week-${week}`;
   
@@ -182,7 +189,7 @@ export default function LessonPage() {
               <Button
                 variant="outline"
                 className="border-black/10"
-                onClick={() => setLocation(`/lesson?audience=${audience}&week=${prevWeek}`)}
+                onClick={() => navigateToWeek(prevWeek)}
                 data-testid="button-prev-week"
               >
                 Prev
@@ -190,7 +197,7 @@ export default function LessonPage() {
               <Button
                 variant="outline"
                 className="border-black/10"
-                onClick={() => setLocation(`/lesson?audience=${audience}&week=${nextWeek}`)}
+                onClick={() => navigateToWeek(nextWeek)}
                 data-testid="button-next-week"
               >
                 Next
@@ -360,7 +367,7 @@ export default function LessonPage() {
                 <h3 className="text-xl font-bold text-foreground mb-2">Week {week} Complete!</h3>
                 <p className="text-muted-foreground mb-4">You've earned +175 XP total for completing all 3 videos.</p>
                 <Button
-                  onClick={() => setLocation(`/lesson?audience=${audience}&week=${nextWeek}`)}
+                  onClick={() => navigateToWeek(nextWeek)}
                   className="bg-primary text-primary-foreground"
                   data-testid="button-continue-next-week"
                 >
@@ -384,7 +391,7 @@ export default function LessonPage() {
                       ? "bg-primary text-primary-foreground border-primary" 
                       : "bg-white text-foreground border-black/10 hover:bg-muted active:bg-muted/80"
                   )}
-                  onClick={() => setLocation(`/lesson?audience=${audience}&week=${w}`)}
+                  onClick={() => navigateToWeek(w)}
                   data-testid={`button-week-mobile-${w}`}
                 >
                   {w}
@@ -408,7 +415,7 @@ export default function LessonPage() {
                       ? "bg-primary text-primary-foreground border-primary" 
                       : "bg-white text-foreground border-black/10 hover:bg-muted active:bg-muted/80"
                   )}
-                  onClick={() => setLocation(`/lesson?audience=${audience}&week=${w}`)}
+                  onClick={() => navigateToWeek(w)}
                   data-testid={`button-week-${w}`}
                 >
                   {w}
