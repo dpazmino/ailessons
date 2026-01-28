@@ -1766,9 +1766,9 @@ export const studentLessons: Lesson[] = [
         description: "Understanding how AI generates images"
       },
       {
-        title: "Your First AI Artwork - Step by Step",
-        youtubeUrl: "https://www.youtube.com/watch?v=qlLsGR3SDGo",
-        durationMinutes: 18,
+        title: "AI Art Tutorial for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
+        durationMinutes: 20,
         description: "Create your first AI image"
       }
     ],
