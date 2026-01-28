@@ -54,57 +54,58 @@
   --color-sidebar-border: hsl(var(--sidebar-border));
   --color-sidebar-ring: hsl(var(--sidebar-ring));
 
-  --font-sans: "Inter", sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Open Sans", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
 }
 
-/* Dark Mode (Default for Cyberpunk) */
+/* Better Youth-inspired: clean, warm, high-contrast */
 :root {
-  --background: 222 47% 11%; /* Deep Navy */
-  --foreground: 210 40% 98%;
+  --background: 0 0% 99%;
+  --foreground: 222 22% 10%;
 
-  --card: 222 47% 13%; /* Slightly Lighter Navy */
-  --card-foreground: 210 40% 98%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 22% 10%;
 
-  --popover: 222 47% 11%;
-  --popover-foreground: 210 40% 98%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 22% 10%;
 
-  --primary: 263 70% 50%; /* Electric Purple */
-  --primary-foreground: 210 40% 98%;
+  /* Brand-ish accents (approx): bold black + warm highlight */
+  --primary: 222 22% 10%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 180 100% 35%; /* Cyan */
-  --secondary-foreground: 222 47% 11%;
+  --secondary: 36 90% 55%;
+  --secondary-foreground: 222 22% 10%;
 
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20% 65%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 215 16% 40%;
 
-  --accent: 326 100% 60%; /* Hot Pink */
-  --accent-foreground: 210 40% 98%;
+  --accent: 36 90% 55%;
+  --accent-foreground: 222 22% 10%;
 
-  --destructive: 0 62% 30%;
-  --destructive-foreground: 210 40% 98%;
+  --destructive: 0 72% 45%;
+  --destructive-foreground: 0 0% 100%;
 
-  --border: 217 33% 20%;
-  --input: 217 33% 17%;
-  --ring: 263 70% 50%;
+  --border: 210 18% 90%;
+  --input: 210 18% 90%;
+  --ring: 222 22% 10%;
 
-  --radius: 0.75rem;
+  --radius: 0.9rem;
 
-  --chart-1: 263 70% 50%;
-  --chart-2: 180 100% 35%;
-  --chart-3: 326 100% 60%;
-  --chart-4: 280 65% 60%;
-  --chart-5: 340 75% 55%;
+  --chart-1: 222 22% 10%;
+  --chart-2: 36 90% 55%;
+  --chart-3: 210 18% 55%;
+  --chart-4: 15 80% 55%;
+  --chart-5: 196 65% 45%;
 
-  --sidebar: 222 47% 10%;
-  --sidebar-foreground: 210 40% 98%;
-  --sidebar-primary: 263 70% 50%;
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 222 22% 10%;
+  --sidebar-primary: 222 22% 10%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 217 33% 17%;
-  --sidebar-accent-foreground: 210 40% 98%;
-  --sidebar-border: 217 33% 20%;
-  --sidebar-ring: 263 70% 50%;
+  --sidebar-accent: 210 20% 96%;
+  --sidebar-accent-foreground: 222 22% 10%;
+  --sidebar-border: 210 18% 90%;
+  --sidebar-ring: 222 22% 10%;
 }
 
 @layer base {
@@ -113,9 +114,9 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    background-image: url('/src/assets/bg-grid.png');
-    background-size: cover;
-    background-position: center;
+    background-image: url('/src/assets/bg-paper.jpg');
+    background-repeat: repeat;
+    background-size: 900px auto;
     background-attachment: fixed;
   }
   h1, h2, h3, h4, h5, h6 {
@@ -125,12 +126,6 @@
 
 @layer utilities {
   .glass-card {
-    @apply bg-card/80 backdrop-blur-md border border-white/10 shadow-xl;
-  }
-  .neon-text {
-    text-shadow: 0 0 10px var(--color-primary), 0 0 20px var(--color-primary);
-  }
-  .neon-border {
-    box-shadow: 0 0 10px var(--color-primary);
+    @apply bg-white/85 backdrop-blur-[2px] border border-black/10 shadow-[0_18px_60px_rgba(0,0,0,0.08)];
   }
 }

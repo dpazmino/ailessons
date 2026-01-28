@@ -17,7 +17,7 @@ export default function SkillTreePage() {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden flex flex-col">
       {/* Background Grid - already in body but reinforcing z-index */}
-      <div className="absolute inset-0 bg-[url('/src/assets/bg-grid.png')] opacity-50 pointer-events-none z-0" />
+      <div className="absolute inset-0 bg-[url('/src/assets/bg-paper.jpg')] opacity-70 pointer-events-none z-0" />
       
       {/* HUD Overlay */}
       <div className="absolute top-0 left-0 right-0 p-6 z-50 flex justify-between items-start pointer-events-none">

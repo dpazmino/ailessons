@@ -59,7 +59,7 @@ export default function TeacherPortal() {
 
   return (
     <div className="min-h-screen bg-background pb-20">
-      <header className="border-b border-white/5 bg-background/80 backdrop-blur-xl sticky top-0 z-50">
+      <header className="border-b border-black/10 bg-background/80 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/">

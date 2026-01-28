@@ -15,7 +15,7 @@ export default function StudentDashboard() {
   return (
     <div className="min-h-screen pb-20">
       {/* Header / Stats Bar */}
-      <header className="sticky top-0 z-50 border-b border-white/5 bg-background/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-black/10 bg-background/80 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
