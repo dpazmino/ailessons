@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ChevronRight, Crown, BookOpen, GraduationCap, Play, Clock, Sparkles, Trophy, Flame, Star, Zap } from "lucide-react";
+import { ChevronRight, Crown, BookOpen, GraduationCap, Play, Clock, Sparkles, Trophy, Flame, Star, Zap, LogOut } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { coreLessons, studentLessons } from "@/lib/lessons";
+import { getCurrentUser, logout, AVATAR_ICONS } from "@/lib/user";
 
 const calculateLevel = (xp: number) => Math.floor(xp / 500) + 1;
 const xpToNextLevel = (xp: number) => 500 - (xp % 500);
@@ -36,6 +37,9 @@ function getLocalProgress(): LocalProgress {
 }
 
 export default function StudentDashboard() {
+  const user = getCurrentUser();
+  const userIcon = AVATAR_ICONS.find(i => i.id === user?.icon)?.emoji || "✨";
+  
   const [stats, setStats] = useState(() => {
     const progress = getLocalProgress();
     return {
@@ -82,11 +86,13 @@ export default function StudentDashboard() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
-              <div className="h-12 w-12 rounded-full overflow-hidden border-2 border-primary bg-primary/10 flex items-center justify-center">
-                <Sparkles className="h-6 w-6 text-primary" />
+              <div className="h-12 w-12 rounded-full overflow-hidden border-2 border-primary bg-primary/10 flex items-center justify-center text-2xl">
+                {userIcon}
               </div>
               <div>
-                <h1 className="text-lg font-bold leading-none text-foreground">AI Education Hub</h1>
+                <h1 className="text-lg font-bold leading-none text-foreground" data-testid="text-user-name">
+                  {user?.name ? `Hi, ${user.name}!` : "AI Education Hub"}
+                </h1>
                 <div className="text-xs text-muted-foreground mt-1">Better Youth • Year-Long Curriculum</div>
               </div>
             </div>
@@ -109,6 +115,15 @@ export default function StudentDashboard() {
                 </div>
                 <Progress value={(stats.totalXp % 500) / 5} className="w-32 h-2" />
               </div>
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={() => { logout(); window.location.href = "/onboarding"; }}
+                title="Sign out"
+                data-testid="button-logout"
+              >
+                <LogOut className="h-5 w-5 text-muted-foreground" />
+              </Button>
             </div>
           </div>
         </div>

@@ -3,11 +3,15 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
-import { ArrowLeft, BookOpen, Users, GraduationCap, Play, Clock, Search, Crown, Zap, TrendingUp } from "lucide-react";
+import { ArrowLeft, BookOpen, Users, GraduationCap, Play, Clock, Search, Crown, Zap, TrendingUp, LogOut } from "lucide-react";
 import { Link } from "wouter";
 import { coreLessons, teacherLessons } from "@/lib/lessons";
+import { getCurrentUser, logout, AVATAR_ICONS } from "@/lib/user";
 
 export default function TeacherPortal() {
+  const user = getCurrentUser();
+  const userIcon = AVATAR_ICONS.find(i => i.id === user?.icon)?.emoji || "📚";
+  
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedTrack, setSelectedTrack] = useState<"core" | "teacher">("teacher");
   
@@ -31,19 +35,30 @@ export default function TeacherPortal() {
       <header className="border-b border-black/10 bg-background/80 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <Link href="/">
-              <Button variant="ghost" size="icon" data-testid="button-back">
-                <ArrowLeft className="h-5 w-5" />
-              </Button>
-            </Link>
+            <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center text-xl border-2 border-primary">
+              {userIcon}
+            </div>
             <div>
-              <h1 className="text-xl font-bold text-foreground">Teacher Portal</h1>
+              <h1 className="text-xl font-bold text-foreground" data-testid="text-teacher-name">
+                {user?.name ? `Hi, ${user.name}!` : "Teacher Portal"}
+              </h1>
               <div className="text-xs text-muted-foreground">AI Education Hub • Better Youth</div>
             </div>
           </div>
-          <div className="flex items-center gap-2">
-            <div className="h-2 w-2 rounded-full bg-primary animate-pulse" />
-            <span className="text-sm text-muted-foreground">Teacher Mode</span>
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2">
+              <div className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+              <span className="text-sm text-muted-foreground">Teacher Mode</span>
+            </div>
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={() => { logout(); window.location.href = "/onboarding"; }}
+              title="Sign out"
+              data-testid="button-logout"
+            >
+              <LogOut className="h-5 w-5 text-muted-foreground" />
+            </Button>
           </div>
         </div>
       </header>
