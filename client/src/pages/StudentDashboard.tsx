@@ -23,7 +23,7 @@ export default function StudentDashboard() {
                     <img src={mockStudent.avatar} alt="Avatar" className="h-full w-full object-cover" />
                 </div>
                 <div>
-                    <h1 className="text-lg font-bold leading-none text-white">{mockStudent.name}</h1>
+                    <h1 className="text-lg font-bold leading-none text-foreground">{mockStudent.name}</h1>
                     <div className="text-xs text-muted-foreground mt-1">Level {mockStudent.level} Creative</div>
                 </div>
             </div>
@@ -55,7 +55,7 @@ export default function StudentDashboard() {
                 animate={{ opacity: 1, y: 0 }}
                 className="mb-8"
             >
-                <h2 className="text-4xl font-display font-bold text-white mb-2">Ready to Level Up?</h2>
+                <h2 className="text-4xl font-display font-bold text-foreground mb-2">Ready to Level Up?</h2>
                 <p className="text-muted-foreground text-lg">Your creative journey continues. Choose your path for today.</p>
             </motion.div>
 
@@ -64,14 +64,14 @@ export default function StudentDashboard() {
                     <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
                         <BookOpen className="h-32 w-32" />
                     </div>
-                    <h3 className="text-xl font-bold text-white mb-4">Resume Learning</h3>
+                    <h3 className="text-xl font-bold text-foreground mb-4">Resume Learning</h3>
                     <div className="flex items-center gap-4 mb-6">
                         <div className="h-16 w-16 bg-accent/20 rounded-xl flex items-center justify-center border border-accent/50 text-accent">
                             <GraduationCap className="h-8 w-8" />
                         </div>
                         <div>
                             <div className="text-sm text-accent font-bold uppercase tracking-wider mb-1">In Progress</div>
-                            <div className="font-bold text-white">Unity Basics: Physics</div>
+                            <div className="font-bold text-foreground">Unity Basics: Physics</div>
                         </div>
                     </div>
                     <Link href="/skill-tree">
@@ -81,7 +81,7 @@ export default function StudentDashboard() {
 
                 <div className="glass-card rounded-2xl p-6 col-span-1 md:col-span-1 lg:col-span-2">
                      <div className="flex items-center justify-between mb-6">
-                        <h3 className="text-xl font-bold text-white">Active Quests</h3>
+                        <h3 className="text-xl font-bold text-foreground">Active Quests</h3>
                         <Button variant="ghost" className="text-muted-foreground hover:text-white">View All</Button>
                     </div>
                     <div className="grid md:grid-cols-2 gap-4">
@@ -96,7 +96,7 @@ export default function StudentDashboard() {
         {/* Skill Tree Preview */}
         <section>
             <div className="flex items-center justify-between mb-6">
-                <h3 className="text-2xl font-bold text-white">Your Skill Tree</h3>
+                <h3 className="text-2xl font-bold text-foreground">Your Skill Tree</h3>
                 <Link href="/skill-tree">
                     <Button variant="outline" className="border-white/10 hover:bg-white/5 text-white">
                         Full Map <ChevronRight className="ml-2 h-4 w-4" />
@@ -128,7 +128,7 @@ export default function StudentDashboard() {
         {/* Leaderboard */}
         <section className="grid md:grid-cols-3 gap-8">
             <div className="md:col-span-2 glass-card rounded-2xl p-6">
-                 <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                 <h3 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
                     <Trophy className="text-yellow-500" /> Leaderboard
                  </h3>
                  <div className="space-y-4">
@@ -144,7 +144,7 @@ export default function StudentDashboard() {
                                     {index + 1}
                                 </div>
                                 <img src={user.avatar} className="w-10 h-10 rounded-full border border-white/10" />
-                                <span className="font-bold text-white">{user.name}</span>
+                                <span className="font-bold text-foreground">{user.name}</span>
                             </div>
                             <div className="font-mono text-primary font-bold">{user.xp} XP</div>
                         </div>
@@ -155,7 +155,7 @@ export default function StudentDashboard() {
             {/* CTA for Teachers */}
             <div className="glass-card rounded-2xl p-6 flex flex-col items-center justify-center text-center bg-gradient-to-br from-primary/20 to-secondary/10 border-primary/20">
                 <Crown className="h-12 w-12 text-primary mb-4" />
-                <h3 className="text-xl font-bold text-white mb-2">Are you a Mentor?</h3>
+                <h3 className="text-xl font-bold text-foreground mb-2">Are you a Mentor?</h3>
                 <p className="text-muted-foreground mb-6 text-sm">Add new quests and manage curriculum for your students.</p>
                 <Link href="/teacher">
                     <Button variant="secondary" className="w-full">Access Teacher Portal</Button>

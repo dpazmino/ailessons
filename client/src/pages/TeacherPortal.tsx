@@ -67,7 +67,7 @@ export default function TeacherPortal() {
                 <ArrowLeft className="h-5 w-5" />
               </Button>
             </Link>
-            <h1 className="text-xl font-bold text-white">Teacher Portal</h1>
+            <h1 className="text-xl font-bold text-foreground">Teacher Portal</h1>
           </div>
           <div className="flex items-center gap-2">
             <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse" />
@@ -87,7 +87,7 @@ export default function TeacherPortal() {
                 <BookOpen className="h-6 w-6" />
             </div>
             <div>
-                <h2 className="text-2xl font-bold text-white">Add Curriculum</h2>
+                <h2 className="text-2xl font-bold text-foreground">Add Curriculum</h2>
                 <p className="text-muted-foreground">Create new lessons or quests for the skill tree.</p>
             </div>
           </div>
@@ -193,7 +193,7 @@ export default function TeacherPortal() {
                 )}
               />
 
-              <Button type="submit" className="w-full h-12 text-lg font-bold bg-primary hover:bg-primary/90">
+              <Button type="submit" className="w-full h-12 text-lg font-bold bg-primary hover:bg-primary/90 text-primary-foreground">
                 <Save className="mr-2 h-5 w-5" /> Publish Content
               </Button>
             </form>

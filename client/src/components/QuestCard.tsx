@@ -17,7 +17,7 @@ export function QuestCard({ quest }: { quest: Quest }) {
           <span className="inline-flex items-center rounded-full border border-secondary/30 bg-secondary/10 px-2.5 py-0.5 text-xs font-medium text-secondary mb-2">
             {quest.category === "daily" ? "Daily Quest" : "Weekly Challenge"}
           </span>
-          <h3 className="text-lg font-bold text-white group-hover:text-primary transition-colors">
+          <h3 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors">
             {quest.title}
           </h3>
         </div>
@@ -40,7 +40,7 @@ export function QuestCard({ quest }: { quest: Quest }) {
         <div className="text-xs font-medium text-muted-foreground">
             Difficulty: <span className={quest.difficulty === "Hard" ? "text-destructive" : "text-white"}>{quest.difficulty}</span>
         </div>
-        <Button size="sm" className="bg-white/10 text-white hover:bg-primary hover:text-white border-0">
+        <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90 border-0">
           Accept Quest <ArrowRight className="ml-2 h-4 w-4" />
         </Button>
       </div>

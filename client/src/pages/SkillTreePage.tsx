@@ -92,9 +92,9 @@ export default function SkillTreePage() {
             </div>
 
             {/* Path Labels */}
-            <div className="absolute top-[20%] left-[25%] text-accent font-display text-2xl font-bold opacity-20 -rotate-12">GRAPHIC DESIGN</div>
-            <div className="absolute top-[45%] right-[10%] text-secondary font-display text-2xl font-bold opacity-20">VIDEO PROD</div>
-            <div className="absolute bottom-[20%] left-[60%] text-primary font-display text-2xl font-bold opacity-20 rotate-12">GAME DEV</div>
+            <div className="absolute top-[20%] left-[25%] text-accent font-display text-2xl font-bold opacity-30 -rotate-12">GRAPHIC DESIGN</div>
+            <div className="absolute top-[45%] right-[10%] text-secondary font-display text-2xl font-bold opacity-30">VIDEO PROD</div>
+            <div className="absolute bottom-[20%] left-[60%] text-primary font-display text-2xl font-bold opacity-30 rotate-12">GAME DEV</div>
 
         </div>
       </div>

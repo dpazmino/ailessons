@@ -45,7 +45,7 @@ export function SkillNode({ skill, onClick, x = 0, y = 0 }: SkillNodeProps) {
 
       <Icon className={cn("h-8 w-8 mb-2", skill.status === "locked" && "opacity-20")} />
       
-      <span className="text-[10px] font-bold uppercase tracking-wider text-center px-1 leading-tight">
+      <span className="text-[10px] font-bold uppercase tracking-wider text-center px-1 leading-tight text-foreground">
         {skill.title}
       </span>
       
