@@ -55,10 +55,10 @@ function getEmbedUrl(youtubeUrl: string): string | null {
   try {
     const u = new URL(youtubeUrl);
     const v = u.searchParams.get("v");
-    if (v) return `https://www.youtube.com/embed/${v}`;
+    if (v) return `https://www.youtube-nocookie.com/embed/${v}`;
     if (u.hostname.includes("youtu.be")) {
       const id = u.pathname.replace("/", "");
-      return id ? `https://www.youtube.com/embed/${id}` : null;
+      return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
     }
     return null;
   } catch {
