@@ -45,6 +45,7 @@ function getLocalProgress(): LocalProgress {
 export default function StudentDashboard() {
   const user = getCurrentUser();
   const userIcon = AVATAR_ICONS.find(i => i.id === user?.icon)?.emoji || "✨";
+  const [selectedTrack, setSelectedTrack] = useState<"core" | "student">("core");
   
   const [stats, setStats] = useState(() => {
     const progress = getLocalProgress();
@@ -83,8 +84,9 @@ export default function StudentDashboard() {
   const totalWeeks = 52;
   const progressPercent = (stats.lessonsCompleted / totalWeeks) * 100;
   
-  const currentLesson = coreLessons.find(l => l.week === currentWeek);
-  const upcomingLessons = coreLessons.slice(currentWeek, currentWeek + 3);
+  const lessons = selectedTrack === "core" ? coreLessons : studentLessons;
+  const currentLesson = lessons.find(l => l.week === currentWeek);
+  const upcomingLessons = lessons.slice(currentWeek, currentWeek + 3);
 
   return (
     <div className="min-h-screen pb-20">
@@ -164,6 +166,28 @@ export default function StudentDashboard() {
           >
             <h2 className="text-4xl font-display font-bold text-foreground mb-2" data-testid="text-welcome">Welcome to Your AI Journey</h2>
             <p className="text-muted-foreground text-lg">52 weeks of beginner-friendly AI education. 3 videos per week. Let's learn together.</p>
+            
+            {/* Track Selector */}
+            <div className="flex gap-3 mt-6" data-testid="track-selector">
+              <Button
+                variant={selectedTrack === "core" ? "default" : "outline"}
+                onClick={() => setSelectedTrack("core")}
+                className="flex items-center gap-2"
+                data-testid="button-track-core"
+              >
+                <BookOpen className="h-4 w-4" />
+                Core AI Fundamentals
+              </Button>
+              <Button
+                variant={selectedTrack === "student" ? "default" : "outline"}
+                onClick={() => setSelectedTrack("student")}
+                className="flex items-center gap-2"
+                data-testid="button-track-student"
+              >
+                <Sparkles className="h-4 w-4" />
+                AI for Art & Film
+              </Button>
+            </div>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -195,7 +219,7 @@ export default function StudentDashboard() {
                   <span>+175 XP</span>
                 </div>
               </div>
-              <Link href={`/lesson?audience=student&week=${currentWeek}`}>
+              <Link href={`/lesson?audience=${selectedTrack}&week=${currentWeek}`}>
                 <Button className="bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-start-lesson">
                   <GraduationCap className="mr-2 h-4 w-4" /> Start This Week's Lessons
                 </Button>
@@ -245,7 +269,7 @@ export default function StudentDashboard() {
         <section>
           <div className="flex items-center justify-between mb-6">
             <h3 className="text-2xl font-bold text-foreground">Upcoming Weeks</h3>
-            <Link href="/lesson?audience=student&week=1">
+            <Link href={`/lesson?audience=${selectedTrack}&week=1`}>
               <Button variant="outline" className="border-black/10 hover:bg-black/5 text-foreground">
                 View All 52 Weeks <ChevronRight className="ml-2 h-4 w-4" />
               </Button>
@@ -254,7 +278,7 @@ export default function StudentDashboard() {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {upcomingLessons.map((lesson) => (
-              <Link key={lesson.id} href={`/lesson?audience=student&week=${lesson.week}`}>
+              <Link key={lesson.id} href={`/lesson?audience=${selectedTrack}&week=${lesson.week}`}>
                 <div className="glass-card rounded-xl p-5 hover:shadow-lg transition-shadow cursor-pointer" data-testid={`card-lesson-${lesson.week}`}>
                   <div className="flex items-center gap-2 mb-2">
                     <span className="text-xs font-semibold text-muted-foreground bg-muted px-2 py-1 rounded-full">Week {lesson.week}</span>
