@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { ArrowLeft, ExternalLink, Clock, Check, Zap, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { getCurrentUser } from "@/lib/user";
 
 interface LocalProgress {
   completedVideos: Record<string, number[]>;
@@ -17,9 +18,15 @@ interface LocalProgress {
   lastActivityDate: string | null;
 }
 
+function getProgressKey(): string {
+  const user = getCurrentUser();
+  const odssfddb = user?.id || "guest";
+  return `ai_education_progress_${odssfddb}`;
+}
+
 function getLocalProgress(): LocalProgress {
   try {
-    const saved = localStorage.getItem("ai_education_progress");
+    const saved = localStorage.getItem(getProgressKey());
     if (saved) return JSON.parse(saved);
   } catch {}
   return {
@@ -34,7 +41,7 @@ function getLocalProgress(): LocalProgress {
 }
 
 function saveLocalProgress(progress: LocalProgress) {
-  localStorage.setItem("ai_education_progress", JSON.stringify(progress));
+  localStorage.setItem(getProgressKey(), JSON.stringify(progress));
   window.dispatchEvent(new CustomEvent("progress_updated"));
 }
 

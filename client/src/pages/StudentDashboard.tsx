@@ -20,9 +20,15 @@ interface LocalProgress {
   lastActivityDate: string | null;
 }
 
+function getProgressKey(): string {
+  const user = getCurrentUser();
+  const odssfddb = user?.id || "guest";
+  return `ai_education_progress_${odssfddb}`;
+}
+
 function getLocalProgress(): LocalProgress {
   try {
-    const saved = localStorage.getItem("ai_education_progress");
+    const saved = localStorage.getItem(getProgressKey());
     if (saved) return JSON.parse(saved);
   } catch {}
   return {
