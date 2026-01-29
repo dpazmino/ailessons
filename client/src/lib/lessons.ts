@@ -1006,13 +1006,8 @@ export const coreLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=HeQX2HjkcNo",
         durationMinutes: 15,
         description: "Exploring the nature of creativity"
-      },
-      {
-        title: "Human vs AI Art: Can You Tell the Difference?",
-        youtubeUrl: "https://www.youtube.com/watch?v=0QI3xgXuB-Q",
-        durationMinutes: 10,
-        description: "Testing perception of AI creativity"
-      }],
+      }
+    ],
     tags: ["creativity", "art", "philosophy"]
   },
   {
