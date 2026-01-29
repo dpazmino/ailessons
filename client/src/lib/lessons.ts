@@ -1236,27 +1236,7 @@ export const coreLessons: Lesson[] = [
     id: "core-42",
     week: 42,
     audience: "core",
-    title: "Week 42: Building Your AI Portfolio",
-    summary: "Learn how to showcase your AI skills and projects effectively.",
-    learningGoals: [
-      "Create an AI portfolio",
-      "Showcase projects effectively",
-      "Present AI skills to others"
-    ],
-    videos: [
-      {
-        title: "How to Build an AI Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=8VdFf3egwfg",
-        durationMinutes: 14,
-        description: "Creating a compelling portfolio"
-      }],
-    tags: ["portfolio", "careers", "presentation"]
-  },
-  {
-    id: "core-43",
-    week: 43,
-    audience: "core",
-    title: "Week 43: AI Ethics Case Studies",
+    title: "Week 42: AI Ethics Case Studies",
     summary: "Analyze real-world AI ethics cases and learn from past mistakes.",
     learningGoals: [
       "Analyze AI ethics cases",
@@ -1273,10 +1253,10 @@ export const coreLessons: Lesson[] = [
     tags: ["ethics", "case-studies", "lessons"]
   },
   {
-    id: "core-44",
-    week: 44,
+    id: "core-43",
+    week: 43,
     audience: "core",
-    title: "Week 44: Final Project Planning",
+    title: "Week 43: Final Project Planning",
     summary: "Plan your capstone project that demonstrates everything you've learned.",
     learningGoals: [
       "Plan a comprehensive AI project",
@@ -1289,10 +1269,10 @@ export const coreLessons: Lesson[] = [
     tags: ["projects", "capstone", "planning"]
   },
   {
-    id: "core-45",
-    week: 45,
+    id: "core-44",
+    week: 44,
     audience: "core",
-    title: "Week 45: Year in Review & Next Steps",
+    title: "Week 44: Year in Review & Next Steps",
     summary: "Celebrate your learning journey and plan your continued growth in AI.",
     learningGoals: [
       "Review the year's learning",
@@ -2136,9 +2116,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-50",
-    week: 43,
+    week: 42,
     audience: "student",
-    title: "Week 43: Capstone Project Execution",
+    title: "Week 42: Capstone Project Execution",
     summary: "Execute and complete your capstone project.",
     learningGoals: [
       "Execute your vision",
@@ -2152,9 +2132,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-51",
-    week: 44,
+    week: 43,
     audience: "student",
-    title: "Week 44: Capstone Presentation",
+    title: "Week 43: Capstone Presentation",
     summary: "Present your capstone project and receive feedback.",
     learningGoals: [
       "Present your work effectively",
@@ -2168,9 +2148,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-52",
-    week: 45,
+    week: 44,
     audience: "student",
-    title: "Week 45: Your Creative Future",
+    title: "Week 44: Your Creative Future",
     summary: "Reflect on your journey and plan your creative future.",
     learningGoals: [
       "Reflect on your growth",
@@ -2977,9 +2957,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-50",
-    week: 43,
+    week: 42,
     audience: "teacher",
-    title: "Week 43: Planning Next Year",
+    title: "Week 42: Planning Next Year",
     summary: "Apply lessons learned to plan next year's AI curriculum.",
     learningGoals: [
       "Apply lessons learned",
@@ -2993,9 +2973,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-51",
-    week: 44,
+    week: 43,
     audience: "teacher",
-    title: "Week 44: Student Transitions",
+    title: "Week 43: Student Transitions",
     summary: "Prepare students for continued AI learning beyond your class.",
     learningGoals: [
       "Support student transitions",
@@ -3009,9 +2989,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-52",
-    week: 45,
+    week: 44,
     audience: "teacher",
-    title: "Week 45: Your AI Teaching Journey",
+    title: "Week 44: Your AI Teaching Journey",
     summary: "Reflect on your growth as an AI educator and plan ahead.",
     learningGoals: [
       "Celebrate your growth",
