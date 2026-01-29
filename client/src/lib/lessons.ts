@@ -1293,23 +1293,7 @@ export const studentLessons: Lesson[] = [
     id: "student-2",
     week: 2,
     audience: "student",
-    title: "Week 2: Prompt Writing for Visual Art",
-    summary: "Master the art of writing prompts that generate stunning visuals.",
-    learningGoals: [
-      "Write effective art prompts",
-      "Understand prompt structure",
-      "Control style and composition"
-    ],
-    videos: [
-      
-    ],
-    tags: ["prompts", "techniques", "art"]
-  },
-  {
-    id: "student-3",
-    week: 3,
-    audience: "student",
-    title: "Week 3: Digital Illustration with AI",
+    title: "Week 2: Digital Illustration with AI",
     summary: "Use AI to enhance and create digital illustrations and concept art.",
     learningGoals: [
       "Create concept art with AI",
@@ -1326,10 +1310,10 @@ export const studentLessons: Lesson[] = [
     tags: ["illustration", "concept-art", "workflow"]
   },
   {
-    id: "student-4",
-    week: 4,
+    id: "student-3",
+    week: 3,
     audience: "student",
-    title: "Week 4: Character Design with AI",
+    title: "Week 3: Character Design with AI",
     summary: "Learn to create compelling characters using AI tools and techniques.",
     learningGoals: [
       "Design original characters",
@@ -1346,10 +1330,10 @@ export const studentLessons: Lesson[] = [
     tags: ["character-design", "consistency", "art"]
   },
   {
-    id: "student-5",
-    week: 5,
+    id: "student-4",
+    week: 4,
     audience: "student",
-    title: "Week 5: Environment and Background Design",
+    title: "Week 4: Environment and Background Design",
     summary: "Create stunning environments and backgrounds for your creative projects.",
     learningGoals: [
       "Generate detailed environments",
@@ -1362,8 +1346,8 @@ export const studentLessons: Lesson[] = [
     tags: ["environments", "backgrounds", "world-building"]
   },
   {
-    id: "student-6",
-    week: 6,
+    id: "student-5",
+    week: 5,
     audience: "student",
     title: "Week 6: Introduction to AI Video Tools",
     summary: "Discover AI-powered video creation and editing tools.",
@@ -1383,8 +1367,8 @@ export const studentLessons: Lesson[] = [
     tags: ["video", "ai-tools", "introduction"]
   },
   {
-    id: "student-7",
-    week: 6,
+    id: "student-6",
+    week: 5,
     audience: "student",
     title: "Week 6: AI Video Editing Basics",
     summary: "Learn to use AI tools for faster, more creative video editing.",
@@ -1399,8 +1383,8 @@ export const studentLessons: Lesson[] = [
     tags: ["video-editing", "ai-tools", "production"]
   },
   {
-    id: "student-8",
-    week: 7,
+    id: "student-7",
+    week: 6,
     audience: "student",
     title: "Week 7: Storytelling and AI",
     summary: "Use AI to develop stories, scripts, and narrative structures.",
@@ -1419,8 +1403,8 @@ export const studentLessons: Lesson[] = [
     tags: ["storytelling", "writing", "narrative"]
   },
   {
-    id: "student-9",
-    week: 7,
+    id: "student-8",
+    week: 6,
     audience: "student",
     title: "Week 7: Screenwriting with AI Assistance",
     summary: "Learn to write screenplays with AI as your creative collaborator.",
@@ -1445,8 +1429,8 @@ export const studentLessons: Lesson[] = [
     tags: ["screenwriting", "dialogue", "film"]
   },
   {
-    id: "student-10",
-    week: 7,
+    id: "student-9",
+    week: 6,
     audience: "student",
     title: "Week 7: Storyboarding with AI",
     summary: "Create visual storyboards using AI image generation.",
@@ -1461,8 +1445,8 @@ export const studentLessons: Lesson[] = [
     tags: ["storyboarding", "pre-production", "visual-planning"]
   },
   {
-    id: "student-11",
-    week: 8,
+    id: "student-10",
+    week: 7,
     audience: "student",
     title: "Week 8: AI Music and Sound Design",
     summary: "Explore AI tools for creating music and sound effects.",
@@ -1477,8 +1461,8 @@ export const studentLessons: Lesson[] = [
     tags: ["music", "sound-design", "audio"]
   },
   {
-    id: "student-12",
-    week: 9,
+    id: "student-11",
+    week: 8,
     audience: "student",
     title: "Week 9: Voice and Dialogue with AI",
     summary: "Use AI for voice generation, dubbing, and dialogue enhancement.",
@@ -1493,8 +1477,8 @@ export const studentLessons: Lesson[] = [
     tags: ["voice", "dialogue", "audio"]
   },
   {
-    id: "student-13",
-    week: 10,
+    id: "student-12",
+    week: 9,
     audience: "student",
     title: "Week 10: Animation Fundamentals with AI",
     summary: "Learn animation basics and how AI can assist the process.",
@@ -1513,8 +1497,8 @@ export const studentLessons: Lesson[] = [
     tags: ["animation", "fundamentals", "motion"]
   },
   {
-    id: "student-14",
-    week: 11,
+    id: "student-13",
+    week: 10,
     audience: "student",
     title: "Week 11: Image-to-Video Techniques",
     summary: "Transform static images into dynamic video content with AI.",
@@ -1529,8 +1513,8 @@ export const studentLessons: Lesson[] = [
     tags: ["image-to-video", "animation", "motion"]
   },
   {
-    id: "student-15",
-    week: 12,
+    id: "student-14",
+    week: 11,
     audience: "student",
     title: "Week 12: VFX and Visual Effects with AI",
     summary: "Learn to create visual effects using AI-powered tools.",
@@ -1545,8 +1529,8 @@ export const studentLessons: Lesson[] = [
     tags: ["vfx", "effects", "compositing"]
   },
   {
-    id: "student-16",
-    week: 13,
+    id: "student-15",
+    week: 12,
     audience: "student",
     title: "Week 13: Color Grading and Look Development",
     summary: "Create stunning visual styles with AI-assisted color grading.",
@@ -1561,8 +1545,8 @@ export const studentLessons: Lesson[] = [
     tags: ["color-grading", "visual-style", "post-production"]
   },
   {
-    id: "student-17",
-    week: 13,
+    id: "student-16",
+    week: 12,
     audience: "student",
     title: "Week 13: Typography and Title Design",
     summary: "Create compelling titles and text graphics with AI assistance.",
@@ -1577,8 +1561,8 @@ export const studentLessons: Lesson[] = [
     tags: ["typography", "titles", "motion-graphics"]
   },
   {
-    id: "student-18",
-    week: 14,
+    id: "student-17",
+    week: 13,
     audience: "student",
     title: "Week 14: Documentary Storytelling with AI",
     summary: "Use AI tools to enhance documentary filmmaking.",
@@ -1593,8 +1577,8 @@ export const studentLessons: Lesson[] = [
     tags: ["documentary", "research", "archival"]
   },
   {
-    id: "student-19",
-    week: 15,
+    id: "student-18",
+    week: 14,
     audience: "student",
     title: "Week 15: Social Media Content Creation",
     summary: "Create engaging short-form content for social platforms using AI.",
@@ -1609,8 +1593,8 @@ export const studentLessons: Lesson[] = [
     tags: ["social-media", "short-form", "content"]
   },
   {
-    id: "student-20",
-    week: 16,
+    id: "student-19",
+    week: 15,
     audience: "student",
     title: "Week 16: Music Videos and Visualizers",
     summary: "Create compelling music videos and audio visualizations.",
@@ -1625,8 +1609,8 @@ export const studentLessons: Lesson[] = [
     tags: ["music-video", "visualizers", "audio-visual"]
   },
   {
-    id: "student-21",
-    week: 17,
+    id: "student-20",
+    week: 16,
     audience: "student",
     title: "Week 17: Game Art and Asset Creation",
     summary: "Create game-ready art and assets using AI tools.",
@@ -1641,8 +1625,8 @@ export const studentLessons: Lesson[] = [
     tags: ["game-art", "assets", "game-dev"]
   },
   {
-    id: "student-22",
-    week: 18,
+    id: "student-21",
+    week: 17,
     audience: "student",
     title: "Week 18: Photo Manipulation and Compositing",
     summary: "Master advanced photo editing techniques with AI assistance.",
@@ -1657,8 +1641,8 @@ export const studentLessons: Lesson[] = [
     tags: ["photo-editing", "compositing", "manipulation"]
   },
   {
-    id: "student-23",
-    week: 19,
+    id: "student-22",
+    week: 18,
     audience: "student",
     title: "Week 19: 3D Visualization with AI",
     summary: "Explore AI tools for 3D modeling and visualization.",
@@ -1673,8 +1657,8 @@ export const studentLessons: Lesson[] = [
     tags: ["3d", "visualization", "modeling"]
   },
   {
-    id: "student-24",
-    week: 20,
+    id: "student-23",
+    week: 19,
     audience: "student",
     title: "Week 20: Poster and Cover Design",
     summary: "Create compelling posters and cover art for your projects.",
@@ -1689,8 +1673,8 @@ export const studentLessons: Lesson[] = [
     tags: ["poster-design", "marketing", "covers"]
   },
   {
-    id: "student-25",
-    week: 21,
+    id: "student-24",
+    week: 20,
     audience: "student",
     title: "Week 21: Fashion and Costume Design",
     summary: "Use AI to design costumes and fashion for productions.",
@@ -1705,8 +1689,8 @@ export const studentLessons: Lesson[] = [
     tags: ["fashion", "costume-design", "character"]
   },
   {
-    id: "student-26",
-    week: 21,
+    id: "student-25",
+    week: 20,
     audience: "student",
     title: "Week 21: Midpoint Portfolio Review",
     summary: "Review your creative work and build your portfolio.",
@@ -1721,8 +1705,8 @@ export const studentLessons: Lesson[] = [
     tags: ["portfolio", "review", "presentation"]
   },
   {
-    id: "student-27",
-    week: 22,
+    id: "student-26",
+    week: 21,
     audience: "student",
     title: "Week 22: Advanced Prompt Engineering for Art",
     summary: "Master advanced techniques for controlling AI art output.",
@@ -1737,8 +1721,8 @@ export const studentLessons: Lesson[] = [
     tags: ["advanced-prompts", "techniques", "control"]
   },
   {
-    id: "student-28",
-    week: 23,
+    id: "student-27",
+    week: 22,
     audience: "student",
     title: "Week 23: AI Photography Enhancement",
     summary: "Enhance and transform photographs using AI tools.",
@@ -1753,8 +1737,8 @@ export const studentLessons: Lesson[] = [
     tags: ["photography", "enhancement", "restoration"]
   },
   {
-    id: "student-29",
-    week: 24,
+    id: "student-28",
+    week: 23,
     audience: "student",
     title: "Week 24: Collaborative AI Workflows",
     summary: "Learn to work with others using AI creative tools.",
@@ -1769,8 +1753,8 @@ export const studentLessons: Lesson[] = [
     tags: ["collaboration", "workflow", "teamwork"]
   },
   {
-    id: "student-30",
-    week: 25,
+    id: "student-29",
+    week: 24,
     audience: "student",
     title: "Week 25: Experimental and Abstract Art",
     summary: "Push boundaries with experimental AI art techniques.",
@@ -1785,8 +1769,8 @@ export const studentLessons: Lesson[] = [
     tags: ["experimental", "abstract", "style"]
   },
   {
-    id: "student-31",
-    week: 26,
+    id: "student-30",
+    week: 25,
     audience: "student",
     title: "Week 26: Comic and Graphic Novel Creation",
     summary: "Create comics and graphic novels using AI assistance.",
@@ -1801,8 +1785,8 @@ export const studentLessons: Lesson[] = [
     tags: ["comics", "graphic-novel", "sequential-art"]
   },
   {
-    id: "student-32",
-    week: 27,
+    id: "student-31",
+    week: 26,
     audience: "student",
     title: "Week 27: AI for Live Performance",
     summary: "Use AI visuals for live events and performances.",
@@ -1817,8 +1801,8 @@ export const studentLessons: Lesson[] = [
     tags: ["live-performance", "events", "real-time"]
   },
   {
-    id: "student-33",
-    week: 28,
+    id: "student-32",
+    week: 27,
     audience: "student",
     title: "Week 28: Product and Commercial Art",
     summary: "Create commercial artwork and product visuals with AI.",
@@ -1833,8 +1817,8 @@ export const studentLessons: Lesson[] = [
     tags: ["commercial", "product", "branding"]
   },
   {
-    id: "student-34",
-    week: 29,
+    id: "student-33",
+    week: 28,
     audience: "student",
     title: "Week 29: Architecture and Interior Visualization",
     summary: "Visualize spaces and architecture using AI tools.",
@@ -1849,8 +1833,8 @@ export const studentLessons: Lesson[] = [
     tags: ["architecture", "interior", "visualization"]
   },
   {
-    id: "student-35",
-    week: 30,
+    id: "student-34",
+    week: 29,
     audience: "student",
     title: "Week 30: Sci-Fi and Fantasy Art",
     summary: "Create stunning science fiction and fantasy artwork.",
@@ -1865,8 +1849,8 @@ export const studentLessons: Lesson[] = [
     tags: ["sci-fi", "fantasy", "genre-art"]
   },
   {
-    id: "student-36",
-    week: 31,
+    id: "student-35",
+    week: 30,
     audience: "student",
     title: "Week 31: Horror and Dark Art",
     summary: "Explore AI tools for creating horror and atmospheric dark art.",
@@ -1881,8 +1865,8 @@ export const studentLessons: Lesson[] = [
     tags: ["horror", "dark-art", "atmosphere"]
   },
   {
-    id: "student-37",
-    week: 32,
+    id: "student-36",
+    week: 31,
     audience: "student",
     title: "Week 32: Children's Book Illustration",
     summary: "Create charming illustrations for children's content.",
@@ -1897,8 +1881,8 @@ export const studentLessons: Lesson[] = [
     tags: ["childrens-books", "illustration", "storytelling"]
   },
   {
-    id: "student-38",
-    week: 33,
+    id: "student-37",
+    week: 32,
     audience: "student",
     title: "Week 33: Editorial and Publication Design",
     summary: "Create artwork for magazines, books, and publications.",
@@ -1913,8 +1897,8 @@ export const studentLessons: Lesson[] = [
     tags: ["editorial", "publication", "magazine"]
   },
   {
-    id: "student-39",
-    week: 34,
+    id: "student-38",
+    week: 33,
     audience: "student",
     title: "Week 34: AI Art Ethics and Attribution",
     summary: "Navigate the ethical landscape of AI art creation.",
@@ -1929,8 +1913,8 @@ export const studentLessons: Lesson[] = [
     tags: ["ethics", "copyright", "attribution"]
   },
   {
-    id: "student-40",
-    week: 35,
+    id: "student-39",
+    week: 34,
     audience: "student",
     title: "Week 35: Building a Creative Business",
     summary: "Learn to monetize your AI art skills and build a creative career.",
@@ -1945,8 +1929,8 @@ export const studentLessons: Lesson[] = [
     tags: ["business", "career", "monetization"]
   },
   {
-    id: "student-41",
-    week: 36,
+    id: "student-40",
+    week: 35,
     audience: "student",
     title: "Week 36: Short Film Pre-Production",
     summary: "Plan and prepare for your short film project.",
@@ -1961,8 +1945,8 @@ export const studentLessons: Lesson[] = [
     tags: ["short-film", "pre-production", "planning"]
   },
   {
-    id: "student-42",
-    week: 37,
+    id: "student-41",
+    week: 36,
     audience: "student",
     title: "Week 37: Production and Filming",
     summary: "Execute your film production with AI assistance.",
@@ -1977,8 +1961,8 @@ export const studentLessons: Lesson[] = [
     tags: ["production", "filming", "execution"]
   },
   {
-    id: "student-43",
-    week: 38,
+    id: "student-42",
+    week: 37,
     audience: "student",
     title: "Week 38: Post-Production Workflow",
     summary: "Complete your film in post-production with AI tools.",
@@ -1993,8 +1977,8 @@ export const studentLessons: Lesson[] = [
     tags: ["post-production", "editing", "finishing"]
   },
   {
-    id: "student-44",
-    week: 38,
+    id: "student-43",
+    week: 37,
     audience: "student",
     title: "Week 38: Film Festival Submission",
     summary: "Prepare and submit your work to film festivals.",
@@ -2009,8 +1993,8 @@ export const studentLessons: Lesson[] = [
     tags: ["festivals", "submission", "marketing"]
   },
   {
-    id: "student-45",
-    week: 39,
+    id: "student-44",
+    week: 38,
     audience: "student",
     title: "Week 39: Online Distribution and Platforms",
     summary: "Share your work online and build an audience.",
@@ -2025,8 +2009,8 @@ export const studentLessons: Lesson[] = [
     tags: ["distribution", "online", "audience"]
   },
   {
-    id: "student-46",
-    week: 39,
+    id: "student-45",
+    week: 38,
     audience: "student",
     title: "Week 39: Critique and Feedback",
     summary: "Learn to give and receive constructive creative feedback.",
@@ -2041,8 +2025,8 @@ export const studentLessons: Lesson[] = [
     tags: ["critique", "feedback", "improvement"]
   },
   {
-    id: "student-47",
-    week: 40,
+    id: "student-46",
+    week: 39,
     audience: "student",
     title: "Week 40: Trends in AI Art and Film",
     summary: "Stay current with emerging trends in AI creative tools.",
@@ -2057,8 +2041,8 @@ export const studentLessons: Lesson[] = [
     tags: ["trends", "future", "innovation"]
   },
   {
-    id: "student-48",
-    week: 41,
+    id: "student-47",
+    week: 40,
     audience: "student",
     title: "Week 41: Professional Portfolio Development",
     summary: "Build a professional portfolio that showcases your best work.",
@@ -2073,8 +2057,8 @@ export const studentLessons: Lesson[] = [
     tags: ["portfolio", "professional", "career"]
   },
   {
-    id: "student-49",
-    week: 42,
+    id: "student-48",
+    week: 41,
     audience: "student",
     title: "Week 42: Capstone Project Planning",
     summary: "Plan your final capstone creative project.",
@@ -2089,8 +2073,8 @@ export const studentLessons: Lesson[] = [
     tags: ["capstone", "planning", "project"]
   },
   {
-    id: "student-50",
-    week: 42,
+    id: "student-49",
+    week: 41,
     audience: "student",
     title: "Week 42: Capstone Project Execution",
     summary: "Execute and complete your capstone project.",
@@ -2105,8 +2089,8 @@ export const studentLessons: Lesson[] = [
     tags: ["capstone", "execution", "completion"]
   },
   {
-    id: "student-51",
-    week: 42,
+    id: "student-50",
+    week: 41,
     audience: "student",
     title: "Week 42: Capstone Presentation",
     summary: "Present your capstone project and receive feedback.",
@@ -2121,8 +2105,8 @@ export const studentLessons: Lesson[] = [
     tags: ["presentation", "capstone", "showcase"]
   },
   {
-    id: "student-52",
-    week: 43,
+    id: "student-51",
+    week: 42,
     audience: "student",
     title: "Week 43: Your Creative Future",
     summary: "Reflect on your journey and plan your creative future.",
