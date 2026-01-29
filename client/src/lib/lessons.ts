@@ -1201,12 +1201,6 @@ export const coreLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=mEsleV16qdo",
         durationMinutes: 12,
         description: "Curated list of learning resources"
-      },
-      {
-        title: "How to Stay Updated on AI News",
-        youtubeUrl: "https://www.youtube.com/watch?v=sPiWg5jSoZI",
-        durationMinutes: 10,
-        description: "Following AI developments"
       }
     ],
     tags: ["community", "resources", "learning"]
