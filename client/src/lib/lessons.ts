@@ -1362,7 +1362,12 @@ export const studentLessons: Lesson[] = [
       "Enhance footage with AI"
     ],
     videos: [
-      
+      {
+        title: "Video Editing for Beginners - Complete Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=w0Of5xjRWjI",
+        durationMinutes: 20,
+        description: "Learn video editing fundamentals"
+      }
     ],
     tags: ["video-editing", "ai-tools", "production"]
   },
@@ -1424,7 +1429,12 @@ export const studentLessons: Lesson[] = [
       "Plan visual sequences"
     ],
     videos: [
-      
+      {
+        title: "How to Storyboard for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=RQsvhq28sOI",
+        durationMinutes: 12,
+        description: "Storyboarding basics explained"
+      }
     ],
     tags: ["storyboarding", "pre-production", "visual-planning"]
   },
@@ -1440,7 +1450,12 @@ export const studentLessons: Lesson[] = [
       "Understand audio AI tools"
     ],
     videos: [
-      
+      {
+        title: "AI Music Generation Explained",
+        youtubeUrl: "https://www.youtube.com/watch?v=SGUCcjHTmGY",
+        durationMinutes: 15,
+        description: "How AI creates music"
+      }
     ],
     tags: ["music", "sound-design", "audio"]
   },
@@ -1456,7 +1471,12 @@ export const studentLessons: Lesson[] = [
       "Enhance audio recordings"
     ],
     videos: [
-      
+      {
+        title: "AI Voice Generation - Complete Tutorial",
+        youtubeUrl: "https://www.youtube.com/watch?v=0sR1rU3gLzQ",
+        durationMinutes: 18,
+        description: "Create AI voices for your projects"
+      }
     ],
     tags: ["voice", "dialogue", "audio"]
   },
@@ -1492,7 +1512,12 @@ export const studentLessons: Lesson[] = [
       "Build video sequences from images"
     ],
     videos: [
-      
+      {
+        title: "Animate Your Art with AI",
+        youtubeUrl: "https://www.youtube.com/watch?v=8NfZsHzF-9c",
+        durationMinutes: 14,
+        description: "Turn images into video"
+      }
     ],
     tags: ["image-to-video", "animation", "motion"]
   },
@@ -1508,7 +1533,12 @@ export const studentLessons: Lesson[] = [
       "Composite effects into footage"
     ],
     videos: [
-      
+      {
+        title: "VFX Basics for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=tq_KOmXyVDo",
+        durationMinutes: 16,
+        description: "Visual effects fundamentals"
+      }
     ],
     tags: ["vfx", "effects", "compositing"]
   },
@@ -1524,7 +1554,12 @@ export const studentLessons: Lesson[] = [
       "Develop consistent visual styles"
     ],
     videos: [
-      
+      {
+        title: "Color Grading for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=mCV0n4jYfOI",
+        durationMinutes: 15,
+        description: "Understand color grading basics"
+      }
     ],
     tags: ["color-grading", "visual-style", "post-production"]
   },
@@ -1540,7 +1575,12 @@ export const studentLessons: Lesson[] = [
       "Create motion graphics"
     ],
     videos: [
-      
+      {
+        title: "Typography Design Basics",
+        youtubeUrl: "https://www.youtube.com/watch?v=QrNi9FmdlxY",
+        durationMinutes: 12,
+        description: "Typography fundamentals for film"
+      }
     ],
     tags: ["typography", "titles", "motion-graphics"]
   },
@@ -1556,7 +1596,12 @@ export const studentLessons: Lesson[] = [
       "Enhance archival footage"
     ],
     videos: [
-      
+      {
+        title: "Documentary Filmmaking for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=fkn28qjSgLU",
+        durationMinutes: 18,
+        description: "Documentary storytelling techniques"
+      }
     ],
     tags: ["documentary", "research", "archival"]
   },
@@ -1572,7 +1617,12 @@ export const studentLessons: Lesson[] = [
       "Use AI for content optimization"
     ],
     videos: [
-      
+      {
+        title: "Creating Content for Social Media",
+        youtubeUrl: "https://www.youtube.com/watch?v=bfAzi6D5FpM",
+        durationMinutes: 14,
+        description: "Short-form video creation"
+      }
     ],
     tags: ["social-media", "short-form", "content"]
   },
@@ -1588,7 +1638,12 @@ export const studentLessons: Lesson[] = [
       "Sync video to music"
     ],
     videos: [
-      
+      {
+        title: "How to Make a Music Video",
+        youtubeUrl: "https://www.youtube.com/watch?v=NRfsbmqg4lM",
+        durationMinutes: 15,
+        description: "Music video production basics"
+      }
     ],
     tags: ["music-video", "visualizers", "audio-visual"]
   },
@@ -1604,7 +1659,12 @@ export const studentLessons: Lesson[] = [
       "Understand game art requirements"
     ],
     videos: [
-      
+      {
+        title: "Game Art Design for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=S6WDaLb3AeE",
+        durationMinutes: 16,
+        description: "Creating game art assets"
+      }
     ],
     tags: ["game-art", "assets", "game-dev"]
   },
@@ -1620,7 +1680,12 @@ export const studentLessons: Lesson[] = [
       "Master blending techniques"
     ],
     videos: [
-      
+      {
+        title: "Photo Compositing Tutorial",
+        youtubeUrl: "https://www.youtube.com/watch?v=0yHF-PH1N4Y",
+        durationMinutes: 18,
+        description: "Combining images creatively"
+      }
     ],
     tags: ["photo-editing", "compositing", "manipulation"]
   },
@@ -1636,7 +1701,12 @@ export const studentLessons: Lesson[] = [
       "Visualize 3D concepts"
     ],
     videos: [
-      
+      {
+        title: "3D Design for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=TPrnSACiTJ4",
+        durationMinutes: 20,
+        description: "Introduction to 3D visualization"
+      }
     ],
     tags: ["3d", "visualization", "modeling"]
   },
@@ -1652,7 +1722,12 @@ export const studentLessons: Lesson[] = [
       "Create marketing materials"
     ],
     videos: [
-      
+      {
+        title: "Poster Design Tutorial",
+        youtubeUrl: "https://www.youtube.com/watch?v=LMtF-LXCE_g",
+        durationMinutes: 14,
+        description: "Creating compelling posters"
+      }
     ],
     tags: ["poster-design", "marketing", "covers"]
   },
@@ -1668,7 +1743,12 @@ export const studentLessons: Lesson[] = [
       "Create costume references"
     ],
     videos: [
-      
+      {
+        title: "Costume Design Fundamentals",
+        youtubeUrl: "https://www.youtube.com/watch?v=I6N7W2DdWPk",
+        durationMinutes: 15,
+        description: "Designing costumes for film"
+      }
     ],
     tags: ["fashion", "costume-design", "character"]
   },
@@ -1684,7 +1764,12 @@ export const studentLessons: Lesson[] = [
       "Get feedback on your progress"
     ],
     videos: [
-      
+      {
+        title: "Building a Creative Portfolio",
+        youtubeUrl: "https://www.youtube.com/watch?v=1Z6VFi26g-c",
+        durationMinutes: 12,
+        description: "Portfolio best practices"
+      }
     ],
     tags: ["portfolio", "review", "presentation"]
   },
@@ -1700,7 +1785,12 @@ export const studentLessons: Lesson[] = [
       "Achieve consistent results"
     ],
     videos: [
-      
+      {
+        title: "Advanced Prompt Engineering",
+        youtubeUrl: "https://www.youtube.com/watch?v=T9aRN5JkmL8",
+        durationMinutes: 18,
+        description: "Master AI art prompts"
+      }
     ],
     tags: ["advanced-prompts", "techniques", "control"]
   },
@@ -1716,7 +1806,12 @@ export const studentLessons: Lesson[] = [
       "Transform images creatively"
     ],
     videos: [
-      
+      {
+        title: "AI Photo Enhancement Tutorial",
+        youtubeUrl: "https://www.youtube.com/watch?v=d4EgbgTm0Bg",
+        durationMinutes: 14,
+        description: "Enhance photos with AI"
+      }
     ],
     tags: ["photography", "enhancement", "restoration"]
   },
@@ -1732,7 +1827,12 @@ export const studentLessons: Lesson[] = [
       "Manage creative workflows"
     ],
     videos: [
-      
+      {
+        title: "Creative Collaboration Tips",
+        youtubeUrl: "https://www.youtube.com/watch?v=GJyLwwNR8bo",
+        durationMinutes: 12,
+        description: "Working with creative teams"
+      }
     ],
     tags: ["collaboration", "workflow", "teamwork"]
   },
@@ -1748,7 +1848,12 @@ export const studentLessons: Lesson[] = [
       "Develop unique artistic styles"
     ],
     videos: [
-      
+      {
+        title: "Abstract Art for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=7bNheU2TaPM",
+        durationMinutes: 12,
+        description: "Creating abstract artwork"
+      }
     ],
     tags: ["experimental", "abstract", "style"]
   },
@@ -1764,7 +1869,12 @@ export const studentLessons: Lesson[] = [
       "Tell visual stories"
     ],
     videos: [
-      
+      {
+        title: "Comic Art Tutorial for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=bnMCHx6xFTE",
+        durationMinutes: 16,
+        description: "Creating comic book art"
+      }
     ],
     tags: ["comics", "graphic-novel", "sequential-art"]
   },
@@ -1780,7 +1890,12 @@ export const studentLessons: Lesson[] = [
       "Design performance experiences"
     ],
     videos: [
-      
+      {
+        title: "Live Visuals for Events",
+        youtubeUrl: "https://www.youtube.com/watch?v=2Z7XMwYrb7Y",
+        durationMinutes: 14,
+        description: "Creating live visual performances"
+      }
     ],
     tags: ["live-performance", "events", "real-time"]
   },
@@ -1796,7 +1911,12 @@ export const studentLessons: Lesson[] = [
       "Meet client requirements"
     ],
     videos: [
-      
+      {
+        title: "Commercial Art and Branding",
+        youtubeUrl: "https://www.youtube.com/watch?v=pXpqMvmPWQo",
+        durationMinutes: 15,
+        description: "Creating commercial artwork"
+      }
     ],
     tags: ["commercial", "product", "branding"]
   },
@@ -1812,7 +1932,12 @@ export const studentLessons: Lesson[] = [
       "Present spatial concepts"
     ],
     videos: [
-      
+      {
+        title: "Architectural Visualization Basics",
+        youtubeUrl: "https://www.youtube.com/watch?v=qRH_h6rYwm4",
+        durationMinutes: 18,
+        description: "Visualizing spaces and interiors"
+      }
     ],
     tags: ["architecture", "interior", "visualization"]
   },
@@ -1828,7 +1953,12 @@ export const studentLessons: Lesson[] = [
       "Build genre-specific aesthetics"
     ],
     videos: [
-      
+      {
+        title: "Fantasy Art Creation Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=9pTN1g1VLxA",
+        durationMinutes: 20,
+        description: "Creating sci-fi and fantasy artwork"
+      }
     ],
     tags: ["sci-fi", "fantasy", "genre-art"]
   },
@@ -1844,7 +1974,12 @@ export const studentLessons: Lesson[] = [
       "Build tension through imagery"
     ],
     videos: [
-      
+      {
+        title: "Creating Dark and Moody Art",
+        youtubeUrl: "https://www.youtube.com/watch?v=IiQEsL2fYfI",
+        durationMinutes: 15,
+        description: "Atmospheric horror art techniques"
+      }
     ],
     tags: ["horror", "dark-art", "atmosphere"]
   },
@@ -1860,7 +1995,12 @@ export const studentLessons: Lesson[] = [
       "Illustrate children's stories"
     ],
     videos: [
-      
+      {
+        title: "Children's Book Illustration Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=h3Tx-7bh2YI",
+        durationMinutes: 16,
+        description: "Illustrating for young audiences"
+      }
     ],
     tags: ["childrens-books", "illustration", "storytelling"]
   },
@@ -1876,7 +2016,12 @@ export const studentLessons: Lesson[] = [
       "Work with text and image"
     ],
     videos: [
-      
+      {
+        title: "Editorial Illustration Basics",
+        youtubeUrl: "https://www.youtube.com/watch?v=VfK4MCfCjOM",
+        durationMinutes: 14,
+        description: "Creating editorial artwork"
+      }
     ],
     tags: ["editorial", "publication", "magazine"]
   },
@@ -1892,7 +2037,12 @@ export const studentLessons: Lesson[] = [
       "Navigate copyright concerns"
     ],
     videos: [
-      
+      {
+        title: "Ethics of AI Art - What You Need to Know",
+        youtubeUrl: "https://www.youtube.com/watch?v=aXdU7AYj2cI",
+        durationMinutes: 18,
+        description: "Understanding AI art ethics"
+      }
     ],
     tags: ["ethics", "copyright", "attribution"]
   },
@@ -1908,7 +2058,12 @@ export const studentLessons: Lesson[] = [
       "Build a sustainable practice"
     ],
     videos: [
-      
+      {
+        title: "Starting a Creative Business",
+        youtubeUrl: "https://www.youtube.com/watch?v=vBGPlGz9H8s",
+        durationMinutes: 16,
+        description: "Monetizing creative skills"
+      }
     ],
     tags: ["business", "career", "monetization"]
   },
@@ -1924,7 +2079,12 @@ export const studentLessons: Lesson[] = [
       "Plan your production"
     ],
     videos: [
-      
+      {
+        title: "Pre-Production Basics for Filmmakers",
+        youtubeUrl: "https://www.youtube.com/watch?v=9s7fIFMYjD8",
+        durationMinutes: 15,
+        description: "Planning your film project"
+      }
     ],
     tags: ["short-film", "pre-production", "planning"]
   },
@@ -1940,7 +2100,12 @@ export const studentLessons: Lesson[] = [
       "Solve production challenges"
     ],
     videos: [
-      
+      {
+        title: "Film Production Tips for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=9UbvJKu3MR4",
+        durationMinutes: 14,
+        description: "On-set filmmaking basics"
+      }
     ],
     tags: ["production", "filming", "execution"]
   },
@@ -1956,7 +2121,12 @@ export const studentLessons: Lesson[] = [
       "Polish your final product"
     ],
     videos: [
-      
+      {
+        title: "Post-Production Workflow Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=CnoC0ZJl3Ko",
+        durationMinutes: 18,
+        description: "Finishing your film"
+      }
     ],
     tags: ["post-production", "editing", "finishing"]
   },
@@ -1972,7 +2142,12 @@ export const studentLessons: Lesson[] = [
       "Market your film"
     ],
     videos: [
-      
+      {
+        title: "Film Festival Submission Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=E8aYCrQlhOU",
+        durationMinutes: 12,
+        description: "Getting into film festivals"
+      }
     ],
     tags: ["festivals", "submission", "marketing"]
   },
@@ -1988,7 +2163,12 @@ export const studentLessons: Lesson[] = [
       "Build viewership"
     ],
     videos: [
-      
+      {
+        title: "Distributing Your Film Online",
+        youtubeUrl: "https://www.youtube.com/watch?v=K0mT3I9Bhpk",
+        durationMinutes: 14,
+        description: "Online distribution strategies"
+      }
     ],
     tags: ["distribution", "online", "audience"]
   },
@@ -2004,7 +2184,12 @@ export const studentLessons: Lesson[] = [
       "Improve through critique"
     ],
     videos: [
-      
+      {
+        title: "How to Give and Receive Creative Feedback",
+        youtubeUrl: "https://www.youtube.com/watch?v=FhGsn0mKvlE",
+        durationMinutes: 10,
+        description: "Constructive criticism techniques"
+      }
     ],
     tags: ["critique", "feedback", "improvement"]
   },
@@ -2020,7 +2205,12 @@ export const studentLessons: Lesson[] = [
       "Stay ahead of the curve"
     ],
     videos: [
-      
+      {
+        title: "The Future of AI Art",
+        youtubeUrl: "https://www.youtube.com/watch?v=SVcsDDABEkM",
+        durationMinutes: 16,
+        description: "Emerging trends in AI creativity"
+      }
     ],
     tags: ["trends", "future", "innovation"]
   },
@@ -2036,7 +2226,12 @@ export const studentLessons: Lesson[] = [
       "Prepare for opportunities"
     ],
     videos: [
-      
+      {
+        title: "Building a Professional Art Portfolio",
+        youtubeUrl: "https://www.youtube.com/watch?v=G2ekOvnvmzI",
+        durationMinutes: 18,
+        description: "Creating a standout portfolio"
+      }
     ],
     tags: ["portfolio", "professional", "career"]
   },
@@ -2052,7 +2247,12 @@ export const studentLessons: Lesson[] = [
       "Set realistic goals"
     ],
     videos: [
-      
+      {
+        title: "Planning Your Creative Project",
+        youtubeUrl: "https://www.youtube.com/watch?v=ArxlGGRBYT8",
+        durationMinutes: 12,
+        description: "Project planning essentials"
+      }
     ],
     tags: ["capstone", "planning", "project"]
   },
@@ -2068,7 +2268,12 @@ export const studentLessons: Lesson[] = [
       "Complete your project"
     ],
     videos: [
-      
+      {
+        title: "Completing Your Creative Project",
+        youtubeUrl: "https://www.youtube.com/watch?v=PQd8_CMa9rM",
+        durationMinutes: 14,
+        description: "Executing your vision"
+      }
     ],
     tags: ["capstone", "execution", "completion"]
   },
@@ -2084,7 +2289,12 @@ export const studentLessons: Lesson[] = [
       "Celebrate your achievement"
     ],
     videos: [
-      
+      {
+        title: "How to Present Creative Work",
+        youtubeUrl: "https://www.youtube.com/watch?v=Iwpi1Lm6dFo",
+        durationMinutes: 15,
+        description: "Presenting your portfolio"
+      }
     ],
     tags: ["presentation", "capstone", "showcase"]
   },
@@ -2100,7 +2310,12 @@ export const studentLessons: Lesson[] = [
       "Set future creative goals"
     ],
     videos: [
-      
+      {
+        title: "Building Your Creative Career",
+        youtubeUrl: "https://www.youtube.com/watch?v=bA7Sx3WEBIo",
+        durationMinutes: 18,
+        description: "Planning your creative future"
+      }
     ],
     tags: ["reflection", "future", "career"]
   }
