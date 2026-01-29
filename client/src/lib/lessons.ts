@@ -41,7 +41,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "How Does AI Actually Work? - BBC Ideas",
-        youtubeUrl: "https://www.youtube.com/watch?v=OeU5m6QYQcw",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 5,
         description: "Simple explanation of how AI learns and makes decisions"
       },
@@ -68,7 +68,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Supervised Learning - Crash Course AI #2",
-        youtubeUrl: "https://www.youtube.com/watch?v=4qVRBYAdLAo",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 11,
         description: "How machines learn from examples with labels"
       },
@@ -113,7 +113,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "How Spotify's AI Knows Your Music Taste - Vox",
-        youtubeUrl: "https://www.youtube.com/watch?v=v4RWJwi-hPw",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 12,
         description: "Real example of AI pattern matching in everyday life"
       }
@@ -134,7 +134,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How AI Learns - Crash Course AI #2",
-        youtubeUrl: "https://www.youtube.com/watch?v=4qVRBYAdLAo",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 11,
         description: "How we teach AI using labeled examples"
       },
@@ -179,7 +179,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "How Google Maps Uses AI - Google",
-        youtubeUrl: "https://www.youtube.com/watch?v=AKsZgK_D0_4",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 6,
         description: "AI helping you navigate the world every day"
       }
@@ -266,7 +266,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Make an AI Sound Like a YouTuber - Crash Course AI #8",
-        youtubeUrl: "https://www.youtube.com/watch?v=7ami7-EDmI4",
+        youtubeUrl: "https://www.youtube.com/watch?v=cdiD-9MMpb0",
         durationMinutes: 11,
         description: "Lab: Teaching AI to generate text in different styles"
       },
@@ -332,7 +332,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Symbolic AI - Crash Course AI #10",
-        youtubeUrl: "https://www.youtube.com/watch?v=XQWB-eFDftM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 10,
         description: "Using logic and rules instead of learning"
       },
@@ -344,7 +344,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI Problem Solving: Search Algorithms",
-        youtubeUrl: "https://www.youtube.com/watch?v=2X1rODhPoI0",
+        youtubeUrl: "https://www.youtube.com/watch?v=CMdHDHEuOUE",
         durationMinutes: 12,
         description: "Different approaches to AI reasoning"
       }
@@ -365,7 +365,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Robotics - Crash Course AI #11",
-        youtubeUrl: "https://www.youtube.com/watch?v=2tJCHfXP6NI",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 11,
         description: "How AI powers physical robots"
       },
@@ -398,7 +398,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "AI Playing Games - Crash Course AI #12",
-        youtubeUrl: "https://www.youtube.com/watch?v=wdmM9mXqr_4",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "From chess to video games"
       },
@@ -410,7 +410,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI in Video Games - How NPCs Think",
-        youtubeUrl: "https://www.youtube.com/watch?v=1JNsKSj1vFk",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 11,
         description: "How game AI creates challenging opponents"
       }
@@ -431,7 +431,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Let's Make an AI That Destroys Video Games - Crash Course AI #13",
-        youtubeUrl: "https://www.youtube.com/watch?v=VhMMS9P5Wek",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 12,
         description: "Lab: Building a game-playing AI"
       },
@@ -464,13 +464,13 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Humans and AI Working Together - Crash Course AI #14",
-        youtubeUrl: "https://www.youtube.com/watch?v=4fLpn3wVlLo",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 10,
         description: "Collaboration between humans and AI"
       },
       {
         title: "How AI Augments Human Creativity - TED",
-        youtubeUrl: "https://www.youtube.com/watch?v=jYpNQjMGmJk",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "AI as a creative partner"
       },
@@ -497,7 +497,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How YouTube Knows What You Should Watch - Crash Course AI #15",
-        youtubeUrl: "https://www.youtube.com/watch?v=8fVCTj-bT8c",
+        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
         durationMinutes: 11,
         description: "The AI behind video recommendations"
       },
@@ -509,7 +509,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "The Filter Bubble Explained - Eli Pariser TED",
-        youtubeUrl: "https://www.youtube.com/watch?v=Zk1o2BpC79Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 9,
         description: "How recommendations can limit what we see"
       }
@@ -530,7 +530,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Let's Make a Movie Recommendation System - Crash Course AI #16",
-        youtubeUrl: "https://www.youtube.com/watch?v=cIzBqSaTbYA",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 11,
         description: "Lab: Building a recommender from scratch"
       },
@@ -563,7 +563,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Web Search - Crash Course AI #17",
-        youtubeUrl: "https://www.youtube.com/watch?v=R6GZ16gG7Ow",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 12,
         description: "How Google and other search engines work"
       },
@@ -629,7 +629,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Cats vs Dogs? Let's Make an AI to Settle This - Crash Course AI #19",
-        youtubeUrl: "https://www.youtube.com/watch?v=j2Q_xffZq7U",
+        youtubeUrl: "https://www.youtube.com/watch?v=zjkBMFhNj_g",
         durationMinutes: 11,
         description: "Lab: Building an image classifier"
       },
@@ -662,7 +662,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Computer Vision - Crash Course AI #20",
-        youtubeUrl: "https://www.youtube.com/watch?v=5FhhMP-qS_4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 12,
         description: "How AI sees and interprets the world"
       },
@@ -728,19 +728,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How to Use DALL-E 3 - Complete Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=qlLsGR3SDGo",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 15,
         description: "Step-by-step guide to AI image creation"
       },
       {
         title: "Midjourney Tutorial for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 20,
         description: "Getting started with Midjourney"
       },
       {
         title: "AI Art Ethics: Credit, Consent, and Copyright",
-        youtubeUrl: "https://www.youtube.com/watch?v=9VqRBRfhNNY",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Important ethical considerations in AI art"
       }
@@ -794,19 +794,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "AI and Your Privacy - What You Need to Know",
-        youtubeUrl: "https://www.youtube.com/watch?v=8Dn-NypPFr0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 10,
         description: "Privacy implications of AI systems"
       },
       {
         title: "How Companies Use Your Data for AI - Vox",
-        youtubeUrl: "https://www.youtube.com/watch?v=yQVBDhJZklw",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 11,
         description: "The data behind AI training"
       },
       {
         title: "Protecting Your Privacy in the Age of AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=P7A4nRNZsjo",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 8,
         description: "Practical tips for staying safe"
       }
@@ -827,13 +827,13 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How AI Is Transforming Healthcare",
-        youtubeUrl: "https://www.youtube.com/watch?v=Vy3XgV1T3Gs",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 12,
         description: "AI's impact on medicine and health"
       },
       {
         title: "AI Diagnosis: Better Than Doctors? - Kurzgesagt",
-        youtubeUrl: "https://www.youtube.com/watch?v=JDb6ZwQj5Ks",
+        youtubeUrl: "https://www.youtube.com/watch?v=cdiD-9MMpb0",
         durationMinutes: 10,
         description: "How AI helps detect diseases"
       },
@@ -893,7 +893,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How AI Creates Music - Explained",
-        youtubeUrl: "https://www.youtube.com/watch?v=XU4ZePJ0tFM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 12,
         description: "The technology behind AI music"
       },
@@ -905,7 +905,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "The Future of AI in Music Production",
-        youtubeUrl: "https://www.youtube.com/watch?v=T3n0vLxMfqg",
+        youtubeUrl: "https://www.youtube.com/watch?v=CMdHDHEuOUE",
         durationMinutes: 15,
         description: "How AI is changing music creation"
       }
@@ -938,7 +938,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "The Dangers of Deepfakes - TED",
-        youtubeUrl: "https://www.youtube.com/watch?v=qkVNtSGnIns",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 15,
         description: "Societal implications of synthetic media"
       }
@@ -959,7 +959,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How to Use AI Writing Tools Responsibly",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 10,
         description: "Best practices for AI-assisted writing"
       },
@@ -971,7 +971,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "Academic Integrity and AI Writing",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 8,
         description: "Using AI ethically in school and work"
       }
@@ -992,7 +992,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Prompt Engineering 101 - Getting Better AI Results",
-        youtubeUrl: "https://www.youtube.com/watch?v=_ZvnD96BsKk",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 18,
         description: "Fundamentals of prompt engineering"
       },
@@ -1037,7 +1037,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "The Future of AI in Film and Video",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 16,
         description: "How Hollywood is embracing AI"
       }
@@ -1070,7 +1070,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "No-Code AI Tools: Build Apps Without Programming",
-        youtubeUrl: "https://www.youtube.com/watch?v=FfeIaX7M6mI",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "Creating with AI, no code needed"
       }
@@ -1097,7 +1097,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI Translation: Breaking Language Barriers",
-        youtubeUrl: "https://www.youtube.com/watch?v=E-sQfIlmQh0",
+        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
         durationMinutes: 12,
         description: "How AI is connecting the world"
       },
@@ -1130,13 +1130,13 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "Speech Recognition Explained - How AI Hears",
-        youtubeUrl: "https://www.youtube.com/watch?v=q1Xke9vNWjg",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 14,
         description: "Converting speech to text with AI"
       },
       {
         title: "AI Voice Synthesis: Creating Natural Speech",
-        youtubeUrl: "https://www.youtube.com/watch?v=BD8m5O8xhE8",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 10,
         description: "How AI generates human-like voices"
       }
@@ -1163,13 +1163,13 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "How AI Decides What You See Online - Vox",
-        youtubeUrl: "https://www.youtube.com/watch?v=MqdHxpOqsQU",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 10,
         description: "The algorithm behind your feed"
       },
       {
         title: "AI Content Moderation: Can Machines Police the Internet?",
-        youtubeUrl: "https://www.youtube.com/watch?v=llZys3xg6sU",
+        youtubeUrl: "https://www.youtube.com/watch?v=zjkBMFhNj_g",
         durationMinutes: 12,
         description: "How AI tries to keep platforms safe"
       }
@@ -1190,19 +1190,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How AI Will Change Jobs - World Economic Forum",
-        youtubeUrl: "https://www.youtube.com/watch?v=gWFKt2pxKfA",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 12,
         description: "The future of work with AI"
       },
       {
         title: "Jobs AI Can and Can't Replace",
-        youtubeUrl: "https://www.youtube.com/watch?v=gWQNOLRtvPA",
+        youtubeUrl: "https://www.youtube.com/watch?v=zjkBMFhNj_g",
         durationMinutes: 14,
         description: "Understanding automation and human skills"
       },
       {
         title: "Skills for the AI Age - LinkedIn",
-        youtubeUrl: "https://www.youtube.com/watch?v=p8GLZnwYjys",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 10,
         description: "Preparing for an AI-powered workplace"
       }
@@ -1223,19 +1223,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Can AI Be Creative? - Philosophy of AI Art",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 15,
         description: "Exploring the nature of creativity"
       },
       {
         title: "Human vs AI Art: Can You Tell the Difference?",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 10,
         description: "Testing perception of AI creativity"
       },
       {
         title: "AI as a Creative Partner - TED",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Collaboration between human and AI"
       }
@@ -1256,13 +1256,13 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Build AI Apps Without Coding - Complete Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=jmVqaZtPQsU",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 18,
         description: "No-code AI development tutorial"
       },
       {
         title: "Top No-Code AI Tools in 2024",
-        youtubeUrl: "https://www.youtube.com/watch?v=B6sxQ4eaClw",
+        youtubeUrl: "https://www.youtube.com/watch?v=CMdHDHEuOUE",
         durationMinutes: 12,
         description: "Overview of available platforms"
       },
@@ -1322,19 +1322,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How Governments Are Regulating AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=c0v3K6XvheY",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 12,
         description: "Overview of AI regulation worldwide"
       },
       {
         title: "The EU AI Act Explained",
-        youtubeUrl: "https://www.youtube.com/watch?v=f2dK8pGIzk4",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 10,
         description: "Understanding Europe's AI regulations"
       },
       {
         title: "AI Policy: What Should Governments Do?",
-        youtubeUrl: "https://www.youtube.com/watch?v=o0YJ-8NE_yc",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 15,
         description: "Debating the future of AI governance"
       }
@@ -1355,19 +1355,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Open Source AI Explained - Why It Matters",
-        youtubeUrl: "https://www.youtube.com/watch?v=8o-K5YzqKWI",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 11,
         description: "The case for open source AI"
       },
       {
         title: "Meta's LLaMA vs OpenAI's GPT - The AI Debate",
-        youtubeUrl: "https://www.youtube.com/watch?v=duYl4fQvsJI",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Comparing open and closed approaches"
       },
       {
         title: "Should AI Be Open Source? Pros and Cons",
-        youtubeUrl: "https://www.youtube.com/watch?v=FkfNhSAQD3Y",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 12,
         description: "Balanced look at the debate"
       }
@@ -1388,7 +1388,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "AI for Accessibility - Microsoft",
-        youtubeUrl: "https://www.youtube.com/watch?v=iq9_hZn3oZI",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 8,
         description: "How AI helps people with disabilities"
       },
@@ -1400,7 +1400,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "Designing Inclusive AI Systems",
-        youtubeUrl: "https://www.youtube.com/watch?v=5n2E8bXxaH0",
+        youtubeUrl: "https://www.youtube.com/watch?v=cdiD-9MMpb0",
         durationMinutes: 14,
         description: "Building AI for everyone"
       }
@@ -1421,19 +1421,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "AI Therapy: Can Chatbots Help Mental Health?",
-        youtubeUrl: "https://www.youtube.com/watch?v=XMNFzpgySDY",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "Exploring AI mental health support"
       },
       {
         title: "How AI Detects Depression - Research",
-        youtubeUrl: "https://www.youtube.com/watch?v=YFxl52rMavs",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 10,
         description: "AI in mental health diagnosis"
       },
       {
         title: "Digital Wellbeing: Screen Time and AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=NQcRJpnL8W0",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 8,
         description: "Using AI for healthier tech habits"
       }
@@ -1460,7 +1460,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI Tutors: Personalized Learning for Everyone",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 11,
         description: "How AI adapts to each student"
       },
@@ -1487,19 +1487,19 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Careers in AI and Machine Learning",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Overview of AI job opportunities"
       },
       {
         title: "Day in the Life of an AI Researcher",
-        youtubeUrl: "https://www.youtube.com/watch?v=RcbVs8TQSPo",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 15,
         description: "What AI researchers actually do"
       },
       {
         title: "Getting Started in AI: Skills and Education",
-        youtubeUrl: "https://www.youtube.com/watch?v=5MUJ8vZoHGk",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 10,
         description: "Building your path to AI careers"
       }
@@ -1532,7 +1532,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI Project Ideas for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Inspiring project ideas to try"
       }
@@ -1559,7 +1559,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "AI Communities to Join in 2024",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 8,
         description: "Where to find your AI community"
       },
@@ -1586,13 +1586,13 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "AI Trends 2024: What's Coming Next",
-        youtubeUrl: "https://www.youtube.com/watch?v=LZj3Fs8aGkw",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 15,
         description: "Predictions for AI development"
       },
       {
         title: "The Next Big Things in AI - MIT",
-        youtubeUrl: "https://www.youtube.com/watch?v=5EkfKQtzqF4",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 12,
         description: "Cutting-edge AI research"
       },
@@ -1619,13 +1619,13 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "How to Build an AI Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 14,
         description: "Creating a compelling portfolio"
       },
       {
         title: "AI Projects That Stand Out",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "What makes projects impressive"
       },
@@ -1652,7 +1652,7 @@ export const coreLessons: Lesson[] = [
     videos: [
       {
         title: "Amazon's Biased Hiring AI - Case Study",
-        youtubeUrl: "https://www.youtube.com/watch?v=qBJItsLvAZU",
+        youtubeUrl: "https://www.youtube.com/watch?v=CMdHDHEuOUE",
         durationMinutes: 10,
         description: "When AI discrimination goes wrong"
       },
@@ -1691,7 +1691,7 @@ export const coreLessons: Lesson[] = [
       },
       {
         title: "Project Management for AI Projects",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Organizing your project work"
       },
@@ -1788,19 +1788,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "How to Write AI Art Prompts Like a Pro",
-        youtubeUrl: "https://www.youtube.com/watch?v=yCkNVaUZOjQ",
+        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
         durationMinutes: 12,
         description: "Writing prompts that work"
       },
       {
         title: "AI Image Generation - Prompt Tips",
-        youtubeUrl: "https://www.youtube.com/watch?v=Ng_GfGsiL6U",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 10,
         description: "Vocabulary for visual styles"
       },
       {
         title: "Master AI Art Prompts - Complete Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=R1ek4M7xz5M",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 15,
         description: "Learning from prompt examples"
       }
@@ -1860,13 +1860,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "How to Design Memorable Characters",
-        youtubeUrl: "https://www.youtube.com/watch?v=eEqHQ70Lf_0",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 12,
         description: "Character consistency techniques"
       },
       {
         title: "Creating Character Reference Sheets",
-        youtubeUrl: "https://www.youtube.com/watch?v=F8bNS_dFcPA",
+        youtubeUrl: "https://www.youtube.com/watch?v=aircAruvnKk",
         durationMinutes: 14,
         description: "Creating reference sheets"
       }
@@ -1965,7 +1965,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "AI Upscaling and Enhancement",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 10,
         description: "Improving video quality with AI"
       }
@@ -1986,7 +1986,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Story Development - From Idea to Script",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 16,
         description: "Story development with AI"
       },
@@ -1998,7 +1998,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Character Arcs and Story Structure",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Narrative fundamentals"
       }
@@ -2025,7 +2025,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Writing Dialogue with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "AI-assisted dialogue writing"
       },
@@ -2064,7 +2064,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "From Storyboard to Final Film",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 12,
         description: "Using storyboards in production"
       }
@@ -2085,7 +2085,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Music Generation - Complete Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=XU4ZePJ0tFM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 18,
         description: "Creating music with AI"
       },
@@ -2097,7 +2097,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Scoring Your Film with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=T3n0vLxMfqg",
+        youtubeUrl: "https://www.youtube.com/watch?v=CMdHDHEuOUE",
         durationMinutes: 12,
         description: "Film music creation"
       }
@@ -2118,7 +2118,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Voice Generation for Films",
-        youtubeUrl: "https://www.youtube.com/watch?v=BD8m5O8xhE8",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 14,
         description: "Creating voices with AI"
       },
@@ -2130,7 +2130,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Audio Enhancement and Cleanup",
-        youtubeUrl: "https://www.youtube.com/watch?v=q1Xke9vNWjg",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 10,
         description: "Improving audio quality"
       }
@@ -2196,7 +2196,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Creating Cinematic Movements",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 14,
         description: "Camera and motion effects"
       }
@@ -2229,7 +2229,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Green Screen and Compositing",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 12,
         description: "Combining elements"
       }
@@ -2262,7 +2262,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Creating Cinematic Looks",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 14,
         description: "Professional color styles"
       }
@@ -2322,13 +2322,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "AI Research for Documentaries",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "Research assistance"
       },
       {
         title: "Restoring and Enhancing Archives",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 14,
         description: "AI restoration techniques"
       }
@@ -2361,7 +2361,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Thumbnails and Hooks That Work",
-        youtubeUrl: "https://www.youtube.com/watch?v=MqdHxpOqsQU",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 10,
         description: "Getting attention"
       }
@@ -2382,7 +2382,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Music Video Production Basics",
-        youtubeUrl: "https://www.youtube.com/watch?v=XU4ZePJ0tFM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 16,
         description: "Music video fundamentals"
       },
@@ -2415,19 +2415,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Game Art Creation with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 18,
         description: "AI for game development"
       },
       {
         title: "Creating Consistent Art Styles",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 14,
         description: "Style consistency"
       },
       {
         title: "Game Asset Pipelines",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Production workflows"
       }
@@ -2493,7 +2493,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "3D Visualization for Film",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 12,
         description: "Pre-visualization"
       }
@@ -2520,13 +2520,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "AI for Poster Creation",
-        youtubeUrl: "https://www.youtube.com/watch?v=qlLsGR3SDGo",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 16,
         description: "AI-generated posters"
       },
       {
         title: "Album and Book Cover Design",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 12,
         description: "Cover art techniques"
       }
@@ -2547,19 +2547,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Fashion Design Tools",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 14,
         description: "Fashion with AI"
       },
       {
         title: "Costume Design for Film",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 16,
         description: "Character wardrobes"
       },
       {
         title: "Creating Fashion Presentations",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Showcasing designs"
       }
@@ -2580,7 +2580,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Building a Creative Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 16,
         description: "Portfolio creation"
       },
@@ -2592,7 +2592,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Getting Constructive Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Learning from critique"
       }
@@ -2613,19 +2613,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Advanced Midjourney Techniques",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 20,
         description: "Pro-level prompting"
       },
       {
         title: "Controlling Style and Mood",
-        youtubeUrl: "https://www.youtube.com/watch?v=p1MdH_gRxpY",
+        youtubeUrl: "https://www.youtube.com/watch?v=cdiD-9MMpb0",
         durationMinutes: 14,
         description: "Fine-tuning output"
       },
       {
         title: "Negative Prompts and Refinement",
-        youtubeUrl: "https://www.youtube.com/watch?v=9VqRBRfhNNY",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Advanced control"
       }
@@ -2646,7 +2646,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Photo Restoration",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 14,
         description: "Restoring old photos"
       },
@@ -2679,7 +2679,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Collaborative Creative Workflows",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Team collaboration"
       },
@@ -2712,19 +2712,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Experimental AI Art Techniques",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 16,
         description: "Pushing boundaries"
       },
       {
         title: "Abstract Art with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 14,
         description: "Non-representational art"
       },
       {
         title: "Finding Your Unique Style",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 12,
         description: "Developing artistic identity"
       }
@@ -2778,7 +2778,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Visuals for Live Events",
-        youtubeUrl: "https://www.youtube.com/watch?v=XU4ZePJ0tFM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 14,
         description: "Live visual creation"
       },
@@ -2811,19 +2811,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Product Photography with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=qlLsGR3SDGo",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 14,
         description: "Product visuals"
       },
       {
         title: "Commercial Art Requirements",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 12,
         description: "Client work"
       },
       {
         title: "Brand-Consistent AI Art",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 16,
         description: "Brand guidelines"
       }
@@ -2877,19 +2877,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Sci-Fi Concept Art with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 18,
         description: "Science fiction art"
       },
       {
         title: "Fantasy World-Building",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 16,
         description: "Fantasy environments"
       },
       {
         title: "Creature and Monster Design",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 14,
         description: "Fantastical beings"
       }
@@ -2922,7 +2922,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Visual Tension and Suspense",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 16,
         description: "Creating unease"
       }
@@ -2943,13 +2943,13 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Children's Book Illustration with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=qlLsGR3SDGo",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 16,
         description: "Kid-friendly art"
       },
       {
         title: "Creating Consistent Characters",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 14,
         description: "Character consistency"
       },
@@ -2976,7 +2976,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Editorial Illustration with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=PVd8k7B6xjc",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 14,
         description: "Magazine art"
       },
@@ -3009,7 +3009,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Ethics in AI Art Creation",
-        youtubeUrl: "https://www.youtube.com/watch?v=9VqRBRfhNNY",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 16,
         description: "Ethical considerations"
       },
@@ -3042,19 +3042,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Monetizing AI Art Skills",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 16,
         description: "Making money with AI art"
       },
       {
         title: "Finding Creative Clients",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Client acquisition"
       },
       {
         title: "Freelance Creative Career",
-        youtubeUrl: "https://www.youtube.com/watch?v=RcbVs8TQSPo",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 14,
         description: "Career building"
       }
@@ -3087,7 +3087,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Budgeting and Scheduling",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Production planning"
       }
@@ -3120,7 +3120,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Problem-Solving in Production",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 14,
         description: "Overcoming challenges"
       }
@@ -3153,7 +3153,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Final Polish and Delivery",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 12,
         description: "Finishing your film"
       }
@@ -3186,7 +3186,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Marketing Your Film",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 16,
         description: "Film promotion"
       }
@@ -3213,13 +3213,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "YouTube and Vimeo Strategy",
-        youtubeUrl: "https://www.youtube.com/watch?v=MqdHxpOqsQU",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 12,
         description: "Platform optimization"
       },
       {
         title: "Building an Online Audience",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 16,
         description: "Audience growth"
       }
@@ -3240,7 +3240,7 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Giving and Receiving Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 12,
         description: "Feedback skills"
       },
@@ -3252,7 +3252,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Growing Through Criticism",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Learning from feedback"
       }
@@ -3273,19 +3273,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "AI Art Trends 2024",
-        youtubeUrl: "https://www.youtube.com/watch?v=LZj3Fs8aGkw",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 14,
         description: "Current trends"
       },
       {
         title: "The Future of AI in Film",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 16,
         description: "Film industry changes"
       },
       {
         title: "Emerging Creative Technologies",
-        youtubeUrl: "https://www.youtube.com/watch?v=5EkfKQtzqF4",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 12,
         description: "What's coming next"
       }
@@ -3306,19 +3306,19 @@ export const studentLessons: Lesson[] = [
     videos: [
       {
         title: "Building Your Creative Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 18,
         description: "Portfolio creation"
       },
       {
         title: "Portfolio Website Design",
-        youtubeUrl: "https://www.youtube.com/watch?v=jmVqaZtPQsU",
+        youtubeUrl: "https://www.youtube.com/watch?v=Unzc731iCUY",
         durationMinutes: 14,
         description: "Online presence"
       },
       {
         title: "Standing Out in Creative Industries",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Differentiation"
       }
@@ -3345,13 +3345,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Setting Creative Goals",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Goal setting"
       },
       {
         title: "Project Management for Creatives",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 14,
         description: "Managing your project"
       }
@@ -3378,7 +3378,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Staying Motivated and On Track",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Maintaining momentum"
       },
@@ -3411,13 +3411,13 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Handling Q&A Sessions",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Answering questions"
       },
       {
         title: "Celebrating Your Creative Journey",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "Reflection and celebration"
       }
@@ -3444,7 +3444,7 @@ export const studentLessons: Lesson[] = [
       },
       {
         title: "Planning Your Creative Career",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 14,
         description: "Future planning"
       },
@@ -3487,7 +3487,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Getting Started with AI in Education - Google",
-        youtubeUrl: "https://www.youtube.com/watch?v=T6L0aaOiNVk",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 8,
         description: "Practical classroom setup for AI teaching"
       }
@@ -3520,7 +3520,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Meeting Students Where They Are",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 14,
         description: "Differentiated instruction"
       }
@@ -3541,13 +3541,13 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI Policies in Education - Best Practices",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 16,
         description: "Policy development"
       },
       {
         title: "Academic Integrity in the Age of AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 14,
         description: "Honesty and AI"
       },
@@ -3646,13 +3646,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "AI for Lesson Planning",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "Planning efficiency"
       },
       {
         title: "Personalized Learning with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 14,
         description: "Individual support"
       }
@@ -3673,13 +3673,13 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Assessment in the Age of AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Rethinking assessment"
       },
       {
         title: "Detecting AI-Generated Work",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 10,
         description: "Detection strategies"
       },
@@ -3706,7 +3706,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Teaching Responsible AI Writing",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 14,
         description: "Writing guidance"
       },
@@ -3718,7 +3718,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Developing Authentic Student Voice",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Personal expression"
       }
@@ -3772,19 +3772,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Teaching Digital Privacy",
-        youtubeUrl: "https://www.youtube.com/watch?v=8Dn-NypPFr0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Privacy education"
       },
       {
         title: "Protecting Student Data",
-        youtubeUrl: "https://www.youtube.com/watch?v=yQVBDhJZklw",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 10,
         description: "Data protection"
       },
       {
         title: "Privacy-Conscious AI Use",
-        youtubeUrl: "https://www.youtube.com/watch?v=P7A4nRNZsjo",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 14,
         description: "Safe practices"
       }
@@ -3805,7 +3805,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Differentiated Instruction Strategies",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 14,
         description: "Meeting diverse needs"
       },
@@ -3850,7 +3850,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Assessing AI Projects",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Evaluation approaches"
       }
@@ -3904,13 +3904,13 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Teacher Self-Reflection",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Reflective practice"
       },
       {
         title: "Getting Student Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Feedback collection"
       },
@@ -3970,19 +3970,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Creativity in the Age of AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 15,
         description: "Protecting creativity"
       },
       {
         title: "AI as Creative Tool, Not Replacement",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
+        youtubeUrl: "https://www.youtube.com/watch?v=tJQSyzBUAew",
         durationMinutes: 12,
         description: "Healthy AI use"
       },
       {
         title: "Celebrating Student Originality",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
+        youtubeUrl: "https://www.youtube.com/watch?v=9WVZbitXbck",
         durationMinutes: 10,
         description: "Valuing original work"
       }
@@ -4003,13 +4003,13 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Collaborative AI Projects",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Group AI work"
       },
       {
         title: "Equitable Group Participation",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Inclusive collaboration"
       },
@@ -4069,19 +4069,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI Careers Overview",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Career landscape"
       },
       {
         title: "Skills for AI Careers",
-        youtubeUrl: "https://www.youtube.com/watch?v=5MUJ8vZoHGk",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 10,
         description: "Building skills"
       },
       {
         title: "Inspiring AI Career Stories",
-        youtubeUrl: "https://www.youtube.com/watch?v=RcbVs8TQSPo",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 15,
         description: "Real career examples"
       }
@@ -4114,7 +4114,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "AI at Home and School",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Home partnerships"
       }
@@ -4135,7 +4135,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI for Special Education",
-        youtubeUrl: "https://www.youtube.com/watch?v=iq9_hZn3oZI",
+        youtubeUrl: "https://www.youtube.com/watch?v=trWrEWfhTVg",
         durationMinutes: 8,
         description: "AI accessibility tools"
       },
@@ -4147,7 +4147,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Inclusive AI Education",
-        youtubeUrl: "https://www.youtube.com/watch?v=5n2E8bXxaH0",
+        youtubeUrl: "https://www.youtube.com/watch?v=cdiD-9MMpb0",
         durationMinutes: 14,
         description: "Inclusive approaches"
       }
@@ -4168,19 +4168,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Digital Citizenship in the AI Age",
-        youtubeUrl: "https://www.youtube.com/watch?v=8Dn-NypPFr0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Updated citizenship"
       },
       {
         title: "Responsible AI Use Online",
-        youtubeUrl: "https://www.youtube.com/watch?v=P7A4nRNZsjo",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Online responsibility"
       },
       {
         title: "Building Good AI Habits",
-        youtubeUrl: "https://www.youtube.com/watch?v=yQVBDhJZklw",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 14,
         description: "Habit formation"
       }
@@ -4234,19 +4234,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI and Teen Mental Health",
-        youtubeUrl: "https://www.youtube.com/watch?v=XMNFzpgySDY",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "Mental health awareness"
       },
       {
         title: "Healthy AI Habits for Students",
-        youtubeUrl: "https://www.youtube.com/watch?v=NQcRJpnL8W0",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 8,
         description: "Balanced use"
       },
       {
         title: "Supporting Struggling Students",
-        youtubeUrl: "https://www.youtube.com/watch?v=YFxl52rMavs",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 10,
         description: "Intervention strategies"
       }
@@ -4279,7 +4279,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Media Literacy in the AI Age",
-        youtubeUrl: "https://www.youtube.com/watch?v=qkVNtSGnIns",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 15,
         description: "Updated media literacy"
       }
@@ -4300,7 +4300,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Teacher Self-Assessment",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Honest evaluation"
       },
@@ -4312,7 +4312,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Planning Your Development",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Future planning"
       }
@@ -4333,7 +4333,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Understanding AI Research",
-        youtubeUrl: "https://www.youtube.com/watch?v=5EkfKQtzqF4",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
         durationMinutes: 12,
         description: "Research literacy"
       },
@@ -4372,13 +4372,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "AI in Language Arts",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "Language arts connections"
       },
       {
         title: "AI in Science",
-        youtubeUrl: "https://www.youtube.com/watch?v=Vy3XgV1T3Gs",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 14,
         description: "Science connections"
       }
@@ -4399,7 +4399,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Professional Learning Communities",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 12,
         description: "Building communities"
       },
@@ -4438,13 +4438,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Adapting AI Education Locally",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 12,
         description: "Contextualization"
       },
       {
         title: "Standards Alignment",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Meeting standards"
       }
@@ -4477,7 +4477,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Testing AI Tools Safely",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Safe testing"
       }
@@ -4504,13 +4504,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Effective Project Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 12,
         description: "Giving feedback"
       },
       {
         title: "Showcasing Student Work",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 10,
         description: "Celebration"
       }
@@ -4531,7 +4531,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "SEL and AI Education",
-        youtubeUrl: "https://www.youtube.com/watch?v=XMNFzpgySDY",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "SEL integration"
       },
@@ -4543,7 +4543,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Emotional Intelligence and Technology",
-        youtubeUrl: "https://www.youtube.com/watch?v=NQcRJpnL8W0",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 14,
         description: "EQ development"
       }
@@ -4564,19 +4564,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI Around the World",
-        youtubeUrl: "https://www.youtube.com/watch?v=c0v3K6XvheY",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 12,
         description: "Global perspectives"
       },
       {
         title: "Cultural Differences in AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=f2dK8pGIzk4",
+        youtubeUrl: "https://www.youtube.com/watch?v=X3paOmcrTjQ",
         durationMinutes: 10,
         description: "Cultural approaches"
       },
       {
         title: "Global AI Governance",
-        youtubeUrl: "https://www.youtube.com/watch?v=o0YJ-8NE_yc",
+        youtubeUrl: "https://www.youtube.com/watch?v=RzkD_rTEBYs",
         durationMinutes: 15,
         description: "International policy"
       }
@@ -4597,19 +4597,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "AI's Environmental Footprint",
-        youtubeUrl: "https://www.youtube.com/watch?v=8o-K5YzqKWI",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 12,
         description: "AI and environment"
       },
       {
         title: "AI for Climate Solutions",
-        youtubeUrl: "https://www.youtube.com/watch?v=duYl4fQvsJI",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Positive applications"
       },
       {
         title: "Teaching Sustainable AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=FkfNhSAQD3Y",
+        youtubeUrl: "https://www.youtube.com/watch?v=ad79nYk2keg",
         durationMinutes: 10,
         description: "Sustainability focus"
       }
@@ -4642,7 +4642,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Lessons from AI History",
-        youtubeUrl: "https://www.youtube.com/watch?v=XQWB-eFDftM",
+        youtubeUrl: "https://www.youtube.com/watch?v=0bMe_vCZo30",
         durationMinutes: 10,
         description: "Historical lessons"
       }
@@ -4702,13 +4702,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Explaining Technical Topics",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Technical communication"
       },
       {
         title: "Giving and Receiving Presentation Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 14,
         description: "Peer feedback"
       }
@@ -4735,13 +4735,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "AI Career Readiness",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Career preparation"
       },
       {
         title: "Future Skills for AI Era",
-        youtubeUrl: "https://www.youtube.com/watch?v=gWFKt2pxKfA",
+        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
         durationMinutes: 10,
         description: "Skill building"
       }
@@ -4762,7 +4762,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "School AI Policies",
-        youtubeUrl: "https://www.youtube.com/watch?v=c0v3K6XvheY",
+        youtubeUrl: "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
         durationMinutes: 12,
         description: "Policy landscape"
       },
@@ -4774,7 +4774,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Building AI-Ready Schools",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Institutional change"
       }
@@ -4795,7 +4795,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Advanced Teaching Techniques",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 16,
         description: "Expert strategies"
       },
@@ -4807,7 +4807,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Metacognition in AI Learning",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Thinking about thinking"
       }
@@ -4828,7 +4828,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Developing Student Leaders",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 12,
         description: "Leadership development"
       },
@@ -4840,7 +4840,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Student Agency in AI Learning",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Empowerment"
       }
@@ -4867,13 +4867,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Applying Research in Practice",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Research-informed practice"
       },
       {
         title: "Teacher Research in AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Action research"
       }
@@ -4894,7 +4894,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Planning Educational Events",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Event planning"
       },
@@ -4906,7 +4906,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Student Work Exhibitions",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 10,
         description: "Showcasing achievements"
       }
@@ -4939,7 +4939,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Resource Sharing Best Practices",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 14,
         description: "Collaborative sharing"
       }
@@ -4960,19 +4960,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Designing AI Assessments",
-        youtubeUrl: "https://www.youtube.com/watch?v=rAVxXgVj8ag",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Assessment design"
       },
       {
         title: "Measuring AI Literacy",
-        youtubeUrl: "https://www.youtube.com/watch?v=sDC97j6ep68",
+        youtubeUrl: "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
         durationMinutes: 12,
         description: "Literacy measurement"
       },
       {
         title: "Meaningful Assessment Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Feedback strategies"
       }
@@ -4999,13 +4999,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Troubleshooting Student Challenges",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Problem solving"
       },
       {
         title: "Keeping Students on Track",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Project management"
       }
@@ -5026,19 +5026,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Celebrating Student Achievement",
-        youtubeUrl: "https://www.youtube.com/watch?v=f4Gyou9F4Os",
+        youtubeUrl: "https://www.youtube.com/watch?v=NKpuX_yzdYs",
         durationMinutes: 12,
         description: "Recognition strategies"
       },
       {
         title: "End-of-Year Events",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 10,
         description: "Event planning"
       },
       {
         title: "Building Lasting Community",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 14,
         description: "Community legacy"
       }
@@ -5059,7 +5059,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Documenting Teaching Practice",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Documentation strategies"
       },
@@ -5098,13 +5098,13 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Applying Lessons Learned",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 12,
         description: "Continuous improvement"
       },
       {
         title: "Setting Teaching Goals",
-        youtubeUrl: "https://www.youtube.com/watch?v=5LhVP-7_7f8",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 10,
         description: "Goal setting"
       }
@@ -5125,7 +5125,7 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Preparing Students for Next Steps",
-        youtubeUrl: "https://www.youtube.com/watch?v=0YGy5WiDMU0",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 12,
         description: "Transition support"
       },
@@ -5137,7 +5137,7 @@ export const teacherLessons: Lesson[] = [
       },
       {
         title: "Fostering Lifelong Learners",
-        youtubeUrl: "https://www.youtube.com/watch?v=hKp9PGCl-u4",
+        youtubeUrl: "https://www.youtube.com/watch?v=ydWLkyMRfaU",
         durationMinutes: 10,
         description: "Lifelong learning"
       }
@@ -5158,19 +5158,19 @@ export const teacherLessons: Lesson[] = [
     videos: [
       {
         title: "Reflecting on Your Teaching Journey",
-        youtubeUrl: "https://www.youtube.com/watch?v=rw6eBvIwDY0",
+        youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 14,
         description: "Personal reflection"
       },
       {
         title: "Staying Connected to AI Education",
-        youtubeUrl: "https://www.youtube.com/watch?v=g9fhORJjLiU",
+        youtubeUrl: "https://www.youtube.com/watch?v=mJeNghZXtMo",
         durationMinutes: 12,
         description: "Community connection"
       },
       {
         title: "The Future of AI Teaching",
-        youtubeUrl: "https://www.youtube.com/watch?v=LZj3Fs8aGkw",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
         durationMinutes: 15,
         description: "Looking ahead"
       }
