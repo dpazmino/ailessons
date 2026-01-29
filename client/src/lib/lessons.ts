@@ -1285,12 +1285,6 @@ export const studentLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=yCBEumeXY4A",
         durationMinutes: 15,
         description: "Introduction to AI art creation"
-      },
-      {
-        title: "AI Art Tutorial for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=nZ-VjUKAsao",
-        durationMinutes: 20,
-        description: "Create your first AI image"
       }
     ],
     tags: ["ai-art", "introduction", "tools"]
