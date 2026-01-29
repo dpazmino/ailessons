@@ -190,34 +190,34 @@ export const coreLessons: Lesson[] = [
     id: "core-6",
     week: 6,
     audience: "core",
-    title: "Week 6: Unsupervised Learning",
-    summary: "Discover how AI can find patterns in data without being told what to look for.",
+    title: "Week 6: How AI Finds Patterns",
+    summary: "See how AI discovers patterns on its own - like sorting your photos or recommending music you'll love.",
     learningGoals: [
-      "Understand unsupervised learning",
-      "Learn about clustering and pattern discovery",
-      "See when unsupervised learning is useful"
+      "Understand how AI groups similar things together",
+      "See real examples like music recommendations and photo organization",
+      "Learn why pattern-finding AI is everywhere"
     ],
     videos: [
       {
-        title: "Unsupervised Learning - Crash Course AI #6",
-        youtubeUrl: "https://www.youtube.com/watch?v=rHeaoaiBM6Y",
-        durationMinutes: 11,
-        description: "Learning without labels - discovering hidden patterns"
+        title: "How Spotify's AI Knows What You Want to Hear",
+        youtubeUrl: "https://www.youtube.com/watch?v=2ePf9rue1Ao",
+        durationMinutes: 10,
+        description: "How music apps learn your taste"
       },
       {
-        title: "K-means Clustering - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=4b5d3muPQmA",
+        title: "How Netflix Recommends Movies For You",
+        youtubeUrl: "https://www.youtube.com/watch?v=5MgBikgcWnY",
+        durationMinutes: 8,
+        description: "The AI behind your favorite recommendations"
+      },
+      {
+        title: "How Your Phone Organizes Photos Automatically",
+        youtubeUrl: "https://www.youtube.com/watch?v=uawLjkSI7Mo",
         durationMinutes: 9,
-        description: "Simple explanation of clustering algorithms"
-      },
-      {
-        title: "Principal Component Analysis (PCA) - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=FgakZw6K1QQ",
-        durationMinutes: 20,
-        description: "Finding the most important patterns in data"
+        description: "AI that groups your memories"
       }
     ],
-    tags: ["unsupervised-learning", "clustering", "patterns"]
+    tags: ["patterns", "recommendations", "everyday-ai"]
   },
   {
     id: "core-7",
