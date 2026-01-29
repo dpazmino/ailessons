@@ -1182,12 +1182,6 @@ export const coreLessons: Lesson[] = [
         description: "Step-by-step guide to beginning"
       },
       {
-        title: "Free AI Tools for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=TRjq7t2Ms5I",
-        durationMinutes: 12,
-        description: "Resources to get started for free"
-      },
-      {
         title: "AI Project Ideas for Beginners",
         youtubeUrl: "https://www.youtube.com/watch?v=0e0z28wAWfg",
         durationMinutes: 10,
