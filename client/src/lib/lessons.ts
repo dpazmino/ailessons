@@ -259,12 +259,6 @@ export const coreLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "Robotics - Crash Course AI #11",
-        youtubeUrl: "https://www.youtube.com/watch?v=cNxadbrN_aI",
-        durationMinutes: 11,
-        description: "How AI powers physical robots"
-      },
-      {
         title: "How Robots Learn - Boston Dynamics",
         youtubeUrl: "https://www.youtube.com/watch?v=fn3KWM1kuAw",
         durationMinutes: 4,
