@@ -263,12 +263,6 @@ export const coreLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=fn3KWM1kuAw",
         durationMinutes: 4,
         description: "Behind the scenes of robot training"
-      },
-      {
-        title: "Self-Driving Cars Explained - How Tesla Autopilot Works",
-        youtubeUrl: "https://www.youtube.com/watch?v=aaOB-ErYq6Y",
-        durationMinutes: 14,
-        description: "How AI helps cars see and drive"
       }
     ],
     tags: ["robotics", "automation", "self-driving"]
