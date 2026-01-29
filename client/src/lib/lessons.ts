@@ -397,34 +397,7 @@ export const coreLessons: Lesson[] = [
     id: "core-13",
     week: 13,
     audience: "core",
-    title: "Week 13: Hands-On: Build a Recommender",
-    summary: "See how to build a simple movie recommendation system step by step.",
-    learningGoals: [
-      "Understand how recommenders are built",
-      "Learn about user preferences and similarities",
-      "See the math behind suggestions"
-    ],
-    videos: [
-      {
-        title: "Let's Make a Movie Recommendation System - Crash Course AI #16",
-        youtubeUrl: "https://www.youtube.com/watch?v=Y2F8yisiS6E",
-        durationMinutes: 11,
-        description: "Lab: Building a recommender from scratch"
-      },
-      {
-        title: "Content-Based vs Collaborative Filtering",
-        youtubeUrl: "https://www.youtube.com/watch?v=v90un9ALRzw",
-        durationMinutes: 10,
-        description: "Two approaches to recommendations"
-      }
-    ],
-    tags: ["hands-on", "recommendations", "collaborative-filtering"]
-  },
-  {
-    id: "core-14",
-    week: 14,
-    audience: "core",
-    title: "Week 14: How Search Engines Work",
+    title: "Week 13: How Search Engines Work",
     summary: "Learn how AI helps search engines find exactly what you're looking for.",
     learningGoals: [
       "Understand web search basics",
@@ -454,10 +427,10 @@ export const coreLessons: Lesson[] = [
     tags: ["search", "google", "web"]
   },
   {
-    id: "core-15",
-    week: 15,
+    id: "core-14",
+    week: 14,
     audience: "core",
-    title: "Week 15: AI Bias & Fairness",
+    title: "Week 14: AI Bias & Fairness",
     summary: "Explore how AI can be unfair and what we can do about it.",
     learningGoals: [
       "Recognize bias in AI systems",
@@ -487,10 +460,10 @@ export const coreLessons: Lesson[] = [
     tags: ["ethics", "bias", "fairness"]
   },
   {
-    id: "core-16",
-    week: 16,
+    id: "core-15",
+    week: 15,
     audience: "core",
-    title: "Week 16: Hands-On: Image Classification",
+    title: "Week 15: Hands-On: Image Classification",
     summary: "See how AI learns to tell cats from dogs and other image recognition tasks.",
     learningGoals: [
       "Understand image classification",
@@ -520,10 +493,10 @@ export const coreLessons: Lesson[] = [
     tags: ["hands-on", "image-classification", "computer-vision"]
   },
   {
-    id: "core-17",
-    week: 17,
+    id: "core-16",
+    week: 16,
     audience: "core",
-    title: "Week 17: AI for Seeing & Understanding Images",
+    title: "Week 16: AI for Seeing & Understanding Images",
     summary: "Dive deep into computer vision and how AI interprets visual information.",
     learningGoals: [
       "Understand computer vision fundamentals",
@@ -553,10 +526,10 @@ export const coreLessons: Lesson[] = [
     tags: ["computer-vision", "object-detection", "images"]
   },
   {
-    id: "core-18",
-    week: 18,
+    id: "core-17",
+    week: 17,
     audience: "core",
-    title: "Week 18: AI That Creates Art",
+    title: "Week 17: AI That Creates Art",
     summary: "Explore how AI creates images, art, and visual content from text prompts.",
     learningGoals: [
       "Understand generative AI for images",
@@ -586,10 +559,10 @@ export const coreLessons: Lesson[] = [
     tags: ["generative-ai", "art", "creativity"]
   },
   {
-    id: "core-19",
-    week: 19,
+    id: "core-18",
+    week: 18,
     audience: "core",
-    title: "Week 19: Hands-On: Creating with AI Art Tools",
+    title: "Week 18: Hands-On: Creating with AI Art Tools",
     summary: "Learn to use AI art tools to create your own images and understand their capabilities.",
     learningGoals: [
       "Use AI image generation tools effectively",
@@ -619,10 +592,10 @@ export const coreLessons: Lesson[] = [
     tags: ["hands-on", "ai-art", "tools"]
   },
   {
-    id: "core-20",
-    week: 20,
+    id: "core-19",
+    week: 19,
     audience: "core",
-    title: "Week 20: ChatGPT & Large Language Models",
+    title: "Week 19: ChatGPT & Large Language Models",
     summary: "Understand how ChatGPT and similar AI chatbots work and why they're transformative.",
     learningGoals: [
       "Understand how ChatGPT works",
@@ -652,10 +625,10 @@ export const coreLessons: Lesson[] = [
     tags: ["chatgpt", "llm", "transformers"]
   },
   {
-    id: "core-21",
-    week: 21,
+    id: "core-20",
+    week: 20,
     audience: "core",
-    title: "Week 21: AI Privacy & Security",
+    title: "Week 20: AI Privacy & Security",
     summary: "Learn about privacy concerns with AI and how to protect your data.",
     learningGoals: [
       "Understand AI privacy risks",
@@ -685,10 +658,10 @@ export const coreLessons: Lesson[] = [
     tags: ["privacy", "security", "data"]
   },
   {
-    id: "core-22",
-    week: 22,
+    id: "core-21",
+    week: 21,
     audience: "core",
-    title: "Week 22: AI in Healthcare",
+    title: "Week 21: AI in Healthcare",
     summary: "See how AI is helping doctors, improving diagnosis, and advancing medicine.",
     learningGoals: [
       "Understand AI applications in healthcare",
@@ -712,10 +685,10 @@ export const coreLessons: Lesson[] = [
     tags: ["healthcare", "medicine", "diagnosis"]
   },
   {
-    id: "core-23",
-    week: 23,
+    id: "core-22",
+    week: 22,
     audience: "core",
-    title: "Week 23: Midpoint Review: AI Fundamentals",
+    title: "Week 22: Midpoint Review: AI Fundamentals",
     summary: "Review everything we've learned in the first half of the course and consolidate knowledge.",
     learningGoals: [
       "Solidify understanding of core AI concepts",
@@ -745,10 +718,10 @@ export const coreLessons: Lesson[] = [
     tags: ["review", "fundamentals", "recap"]
   },
   {
-    id: "core-24",
-    week: 24,
+    id: "core-23",
+    week: 23,
     audience: "core",
-    title: "Week 24: AI in Music & Audio",
+    title: "Week 23: AI in Music & Audio",
     summary: "Explore how AI creates music, enhances audio, and transforms sound.",
     learningGoals: [
       "Understand AI music generation",
@@ -778,10 +751,10 @@ export const coreLessons: Lesson[] = [
     tags: ["music", "audio", "creativity"]
   },
   {
-    id: "core-25",
-    week: 25,
+    id: "core-24",
+    week: 24,
     audience: "core",
-    title: "Week 25: Deepfakes & Synthetic Media",
+    title: "Week 24: Deepfakes & Synthetic Media",
     summary: "Understand deepfakes, synthetic media, and how to spot AI-generated content.",
     learningGoals: [
       "Understand how deepfakes work",
@@ -804,10 +777,10 @@ export const coreLessons: Lesson[] = [
     tags: ["deepfakes", "synthetic-media", "misinformation"]
   },
   {
-    id: "core-26",
-    week: 26,
+    id: "core-25",
+    week: 25,
     audience: "core",
-    title: "Week 26: AI Writing Assistants",
+    title: "Week 25: AI Writing Assistants",
     summary: "Learn how to use AI writing tools effectively and responsibly.",
     learningGoals: [
       "Use AI writing tools effectively",
@@ -837,10 +810,10 @@ export const coreLessons: Lesson[] = [
     tags: ["writing", "tools", "productivity"]
   },
   {
-    id: "core-27",
-    week: 27,
+    id: "core-26",
+    week: 26,
     audience: "core",
-    title: "Week 27: Prompt Engineering Basics",
+    title: "Week 26: Prompt Engineering Basics",
     summary: "Master the art of writing better prompts to get better results from AI.",
     learningGoals: [
       "Write effective AI prompts",
@@ -864,10 +837,10 @@ export const coreLessons: Lesson[] = [
     tags: ["prompts", "skills", "techniques"]
   },
   {
-    id: "core-28",
-    week: 28,
+    id: "core-27",
+    week: 27,
     audience: "core",
-    title: "Week 28: AI for Video Creation",
+    title: "Week 27: AI for Video Creation",
     summary: "Explore how AI is revolutionizing video creation, editing, and enhancement.",
     learningGoals: [
       "Understand AI video generation tools",
@@ -897,10 +870,10 @@ export const coreLessons: Lesson[] = [
     tags: ["video", "creative-ai", "production"]
   },
   {
-    id: "core-29",
-    week: 29,
+    id: "core-28",
+    week: 28,
     audience: "core",
-    title: "Week 29: AI Coding Assistants",
+    title: "Week 28: AI Coding Assistants",
     summary: "See how AI helps people write code, even if they're not programmers.",
     learningGoals: [
       "Understand AI coding tools",
@@ -930,10 +903,10 @@ export const coreLessons: Lesson[] = [
     tags: ["coding", "productivity", "tools"]
   },
   {
-    id: "core-30",
-    week: 30,
+    id: "core-29",
+    week: 29,
     audience: "core",
-    title: "Week 30: AI Translation & Languages",
+    title: "Week 29: AI Translation & Languages",
     summary: "Learn how AI breaks language barriers through translation and interpretation.",
     learningGoals: [
       "Understand AI translation technology",
@@ -963,10 +936,10 @@ export const coreLessons: Lesson[] = [
     tags: ["language", "translation", "communication"]
   },
   {
-    id: "core-31",
-    week: 31,
+    id: "core-30",
+    week: 30,
     audience: "core",
-    title: "Week 31: Voice Assistants & Speech AI",
+    title: "Week 30: Voice Assistants & Speech AI",
     summary: "Explore how AI understands and generates speech for voice assistants.",
     learningGoals: [
       "Understand speech recognition",
@@ -996,10 +969,10 @@ export const coreLessons: Lesson[] = [
     tags: ["voice", "speech", "assistants"]
   },
   {
-    id: "core-32",
-    week: 32,
+    id: "core-31",
+    week: 31,
     audience: "core",
-    title: "Week 32: AI in Social Media",
+    title: "Week 31: AI in Social Media",
     summary: "Understand how AI powers social media feeds, content moderation, and trends.",
     learningGoals: [
       "Understand social media algorithms",
@@ -1029,10 +1002,10 @@ export const coreLessons: Lesson[] = [
     tags: ["social-media", "algorithms", "moderation"]
   },
   {
-    id: "core-33",
-    week: 33,
+    id: "core-32",
+    week: 32,
     audience: "core",
-    title: "Week 33: AI and Jobs: What's Changing",
+    title: "Week 32: AI and Jobs: What's Changing",
     summary: "Explore how AI is reshaping work and what skills matter for the future.",
     learningGoals: [
       "Understand AI's impact on work",
@@ -1056,10 +1029,10 @@ export const coreLessons: Lesson[] = [
     tags: ["careers", "future-of-work", "skills"]
   },
   {
-    id: "core-34",
-    week: 34,
+    id: "core-33",
+    week: 33,
     audience: "core",
-    title: "Week 34: AI Creativity vs Human Creativity",
+    title: "Week 33: AI Creativity vs Human Creativity",
     summary: "Debate and explore the relationship between AI and human creative expression.",
     learningGoals: [
       "Compare AI and human creativity",
@@ -1082,10 +1055,10 @@ export const coreLessons: Lesson[] = [
     tags: ["creativity", "art", "philosophy"]
   },
   {
-    id: "core-35",
-    week: 35,
+    id: "core-34",
+    week: 34,
     audience: "core",
-    title: "Week 35: Building with AI: No-Code Tools",
+    title: "Week 34: Building with AI: No-Code Tools",
     summary: "Learn to build applications and solutions using AI-powered no-code platforms.",
     learningGoals: [
       "Use no-code AI platforms",
@@ -1115,10 +1088,10 @@ export const coreLessons: Lesson[] = [
     tags: ["no-code", "tools", "building"]
   },
   {
-    id: "core-36",
-    week: 36,
+    id: "core-35",
+    week: 35,
     audience: "core",
-    title: "Week 36: AI Safety & Alignment",
+    title: "Week 35: AI Safety & Alignment",
     summary: "Understand the challenges of making AI systems safe and aligned with human values.",
     learningGoals: [
       "Understand AI safety concerns",
@@ -1148,10 +1121,10 @@ export const coreLessons: Lesson[] = [
     tags: ["safety", "alignment", "research"]
   },
   {
-    id: "core-37",
-    week: 37,
+    id: "core-36",
+    week: 36,
     audience: "core",
-    title: "Week 37: AI Regulation & Policy",
+    title: "Week 36: AI Regulation & Policy",
     summary: "Explore how governments are regulating AI and what policies are emerging.",
     learningGoals: [
       "Understand AI regulation landscape",
@@ -1169,10 +1142,10 @@ export const coreLessons: Lesson[] = [
     tags: ["policy", "regulation", "law"]
   },
   {
-    id: "core-38",
-    week: 38,
+    id: "core-37",
+    week: 37,
     audience: "core",
-    title: "Week 38: Open Source vs Closed AI",
+    title: "Week 37: Open Source vs Closed AI",
     summary: "Understand the debate between open source and proprietary AI systems.",
     learningGoals: [
       "Compare open and closed AI models",
@@ -1189,10 +1162,10 @@ export const coreLessons: Lesson[] = [
     tags: ["open-source", "access", "debate"]
   },
   {
-    id: "core-39",
-    week: 39,
+    id: "core-38",
+    week: 38,
     audience: "core",
-    title: "Week 39: AI Accessibility & Inclusion",
+    title: "Week 38: AI Accessibility & Inclusion",
     summary: "See how AI can help people with disabilities and promote inclusion.",
     learningGoals: [
       "Understand AI accessibility tools",
@@ -1209,10 +1182,10 @@ export const coreLessons: Lesson[] = [
     tags: ["accessibility", "inclusion", "assistive"]
   },
   {
-    id: "core-40",
-    week: 40,
+    id: "core-39",
+    week: 39,
     audience: "core",
-    title: "Week 40: AI and Mental Health",
+    title: "Week 39: AI and Mental Health",
     summary: "Explore AI applications in mental health support and digital wellbeing.",
     learningGoals: [
       "Understand AI mental health tools",
@@ -1225,10 +1198,10 @@ export const coreLessons: Lesson[] = [
     tags: ["mental-health", "wellbeing", "health"]
   },
   {
-    id: "core-41",
-    week: 41,
+    id: "core-40",
+    week: 40,
     audience: "core",
-    title: "Week 41: AI in Education",
+    title: "Week 40: AI in Education",
     summary: "See how AI is transforming learning, tutoring, and education.",
     learningGoals: [
       "Understand AI in education",
@@ -1251,10 +1224,10 @@ export const coreLessons: Lesson[] = [
     tags: ["education", "learning", "tutoring"]
   },
   {
-    id: "core-42",
-    week: 42,
+    id: "core-41",
+    week: 41,
     audience: "core",
-    title: "Week 42: AI Research Careers",
+    title: "Week 41: AI Research Careers",
     summary: "Explore career paths in AI research, development, and related fields.",
     learningGoals: [
       "Learn about AI career paths",
@@ -1267,10 +1240,10 @@ export const coreLessons: Lesson[] = [
     tags: ["careers", "research", "skills"]
   },
   {
-    id: "core-43",
-    week: 43,
+    id: "core-42",
+    week: 42,
     audience: "core",
-    title: "Week 43: Starting Your AI Projects",
+    title: "Week 42: Starting Your AI Projects",
     summary: "Learn how to start your own AI projects with available tools and resources.",
     learningGoals: [
       "Plan an AI project",
@@ -1300,10 +1273,10 @@ export const coreLessons: Lesson[] = [
     tags: ["projects", "hands-on", "getting-started"]
   },
   {
-    id: "core-44",
-    week: 44,
+    id: "core-43",
+    week: 43,
     audience: "core",
-    title: "Week 44: AI Communities & Resources",
+    title: "Week 43: AI Communities & Resources",
     summary: "Discover communities, resources, and ways to keep learning about AI.",
     learningGoals: [
       "Find AI learning communities",
@@ -1327,10 +1300,10 @@ export const coreLessons: Lesson[] = [
     tags: ["community", "resources", "learning"]
   },
   {
-    id: "core-45",
-    week: 45,
+    id: "core-44",
+    week: 44,
     audience: "core",
-    title: "Week 45: AI Trends: What's Next",
+    title: "Week 44: AI Trends: What's Next",
     summary: "Look at current AI trends and what's coming in the near future.",
     learningGoals: [
       "Understand current AI trends",
@@ -1354,10 +1327,10 @@ export const coreLessons: Lesson[] = [
     tags: ["trends", "future", "emerging"]
   },
   {
-    id: "core-46",
-    week: 46,
+    id: "core-45",
+    week: 45,
     audience: "core",
-    title: "Week 46: Building Your AI Portfolio",
+    title: "Week 45: Building Your AI Portfolio",
     summary: "Learn how to showcase your AI skills and projects effectively.",
     learningGoals: [
       "Create an AI portfolio",
@@ -1374,10 +1347,10 @@ export const coreLessons: Lesson[] = [
     tags: ["portfolio", "careers", "presentation"]
   },
   {
-    id: "core-47",
-    week: 47,
+    id: "core-46",
+    week: 46,
     audience: "core",
-    title: "Week 47: AI Ethics Case Studies",
+    title: "Week 46: AI Ethics Case Studies",
     summary: "Analyze real-world AI ethics cases and learn from past mistakes.",
     learningGoals: [
       "Analyze AI ethics cases",
@@ -1394,10 +1367,10 @@ export const coreLessons: Lesson[] = [
     tags: ["ethics", "case-studies", "lessons"]
   },
   {
-    id: "core-48",
-    week: 48,
+    id: "core-47",
+    week: 47,
     audience: "core",
-    title: "Week 48: Final Project Planning",
+    title: "Week 47: Final Project Planning",
     summary: "Plan your capstone project that demonstrates everything you've learned.",
     learningGoals: [
       "Plan a comprehensive AI project",
@@ -1410,10 +1383,10 @@ export const coreLessons: Lesson[] = [
     tags: ["projects", "capstone", "planning"]
   },
   {
-    id: "core-49",
-    week: 49,
+    id: "core-48",
+    week: 48,
     audience: "core",
-    title: "Week 49: Year in Review & Next Steps",
+    title: "Week 48: Year in Review & Next Steps",
     summary: "Celebrate your learning journey and plan your continued growth in AI.",
     learningGoals: [
       "Review the year's learning",
@@ -1729,9 +1702,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-17",
-    week: 14,
+    week: 13,
     audience: "student",
-    title: "Week 14: Typography and Title Design",
+    title: "Week 13: Typography and Title Design",
     summary: "Create compelling titles and text graphics with AI assistance.",
     learningGoals: [
       "Design effective titles",
@@ -1745,9 +1718,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-18",
-    week: 15,
+    week: 14,
     audience: "student",
-    title: "Week 15: Documentary Storytelling with AI",
+    title: "Week 14: Documentary Storytelling with AI",
     summary: "Use AI tools to enhance documentary filmmaking.",
     learningGoals: [
       "Plan documentary structure",
@@ -1761,9 +1734,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-19",
-    week: 16,
+    week: 15,
     audience: "student",
-    title: "Week 16: Social Media Content Creation",
+    title: "Week 15: Social Media Content Creation",
     summary: "Create engaging short-form content for social platforms using AI.",
     learningGoals: [
       "Understand platform requirements",
@@ -1777,9 +1750,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-20",
-    week: 17,
+    week: 16,
     audience: "student",
-    title: "Week 17: Music Videos and Visualizers",
+    title: "Week 16: Music Videos and Visualizers",
     summary: "Create compelling music videos and audio visualizations.",
     learningGoals: [
       "Plan music video concepts",
@@ -1793,9 +1766,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-21",
-    week: 18,
+    week: 17,
     audience: "student",
-    title: "Week 18: Game Art and Asset Creation",
+    title: "Week 17: Game Art and Asset Creation",
     summary: "Create game-ready art and assets using AI tools.",
     learningGoals: [
       "Design game assets with AI",
@@ -1809,9 +1782,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-22",
-    week: 19,
+    week: 18,
     audience: "student",
-    title: "Week 19: Photo Manipulation and Compositing",
+    title: "Week 18: Photo Manipulation and Compositing",
     summary: "Master advanced photo editing techniques with AI assistance.",
     learningGoals: [
       "Create convincing composites",
@@ -1825,9 +1798,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-23",
-    week: 20,
+    week: 19,
     audience: "student",
-    title: "Week 20: 3D Visualization with AI",
+    title: "Week 19: 3D Visualization with AI",
     summary: "Explore AI tools for 3D modeling and visualization.",
     learningGoals: [
       "Understand AI 3D tools",
@@ -1841,9 +1814,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-24",
-    week: 21,
+    week: 20,
     audience: "student",
-    title: "Week 21: Poster and Cover Design",
+    title: "Week 20: Poster and Cover Design",
     summary: "Create compelling posters and cover art for your projects.",
     learningGoals: [
       "Design effective posters",
@@ -1857,9 +1830,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-25",
-    week: 22,
+    week: 21,
     audience: "student",
-    title: "Week 22: Fashion and Costume Design",
+    title: "Week 21: Fashion and Costume Design",
     summary: "Use AI to design costumes and fashion for productions.",
     learningGoals: [
       "Design costumes with AI",
@@ -1873,9 +1846,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-26",
-    week: 23,
+    week: 22,
     audience: "student",
-    title: "Week 23: Midpoint Portfolio Review",
+    title: "Week 22: Midpoint Portfolio Review",
     summary: "Review your creative work and build your portfolio.",
     learningGoals: [
       "Curate your best work",
@@ -1889,9 +1862,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-27",
-    week: 24,
+    week: 23,
     audience: "student",
-    title: "Week 24: Advanced Prompt Engineering for Art",
+    title: "Week 23: Advanced Prompt Engineering for Art",
     summary: "Master advanced techniques for controlling AI art output.",
     learningGoals: [
       "Use advanced prompt techniques",
@@ -1905,9 +1878,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-28",
-    week: 25,
+    week: 24,
     audience: "student",
-    title: "Week 25: AI Photography Enhancement",
+    title: "Week 24: AI Photography Enhancement",
     summary: "Enhance and transform photographs using AI tools.",
     learningGoals: [
       "Restore old photographs",
@@ -1921,9 +1894,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-29",
-    week: 26,
+    week: 25,
     audience: "student",
-    title: "Week 26: Collaborative AI Workflows",
+    title: "Week 25: Collaborative AI Workflows",
     summary: "Learn to work with others using AI creative tools.",
     learningGoals: [
       "Share AI assets effectively",
@@ -1937,9 +1910,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-30",
-    week: 27,
+    week: 26,
     audience: "student",
-    title: "Week 27: Experimental and Abstract Art",
+    title: "Week 26: Experimental and Abstract Art",
     summary: "Push boundaries with experimental AI art techniques.",
     learningGoals: [
       "Create abstract AI art",
@@ -1953,9 +1926,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-31",
-    week: 28,
+    week: 27,
     audience: "student",
-    title: "Week 28: Comic and Graphic Novel Creation",
+    title: "Week 27: Comic and Graphic Novel Creation",
     summary: "Create comics and graphic novels using AI assistance.",
     learningGoals: [
       "Design comic layouts",
@@ -1969,9 +1942,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-32",
-    week: 29,
+    week: 28,
     audience: "student",
-    title: "Week 29: AI for Live Performance",
+    title: "Week 28: AI for Live Performance",
     summary: "Use AI visuals for live events and performances.",
     learningGoals: [
       "Create live visual content",
@@ -1985,9 +1958,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-33",
-    week: 30,
+    week: 29,
     audience: "student",
-    title: "Week 30: Product and Commercial Art",
+    title: "Week 29: Product and Commercial Art",
     summary: "Create commercial artwork and product visuals with AI.",
     learningGoals: [
       "Create product mockups",
@@ -2001,9 +1974,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-34",
-    week: 31,
+    week: 30,
     audience: "student",
-    title: "Week 31: Architecture and Interior Visualization",
+    title: "Week 30: Architecture and Interior Visualization",
     summary: "Visualize spaces and architecture using AI tools.",
     learningGoals: [
       "Create architectural visualizations",
@@ -2017,9 +1990,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-35",
-    week: 32,
+    week: 31,
     audience: "student",
-    title: "Week 32: Sci-Fi and Fantasy Art",
+    title: "Week 31: Sci-Fi and Fantasy Art",
     summary: "Create stunning science fiction and fantasy artwork.",
     learningGoals: [
       "Design sci-fi concepts",
@@ -2033,9 +2006,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-36",
-    week: 33,
+    week: 32,
     audience: "student",
-    title: "Week 33: Horror and Dark Art",
+    title: "Week 32: Horror and Dark Art",
     summary: "Explore AI tools for creating horror and atmospheric dark art.",
     learningGoals: [
       "Create atmospheric horror art",
@@ -2049,9 +2022,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-37",
-    week: 34,
+    week: 33,
     audience: "student",
-    title: "Week 34: Children's Book Illustration",
+    title: "Week 33: Children's Book Illustration",
     summary: "Create charming illustrations for children's content.",
     learningGoals: [
       "Design for young audiences",
@@ -2065,9 +2038,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-38",
-    week: 35,
+    week: 34,
     audience: "student",
-    title: "Week 35: Editorial and Publication Design",
+    title: "Week 34: Editorial and Publication Design",
     summary: "Create artwork for magazines, books, and publications.",
     learningGoals: [
       "Design editorial illustrations",
@@ -2081,9 +2054,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-39",
-    week: 36,
+    week: 35,
     audience: "student",
-    title: "Week 36: AI Art Ethics and Attribution",
+    title: "Week 35: AI Art Ethics and Attribution",
     summary: "Navigate the ethical landscape of AI art creation.",
     learningGoals: [
       "Understand AI art ethics",
@@ -2097,9 +2070,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-40",
-    week: 37,
+    week: 36,
     audience: "student",
-    title: "Week 37: Building a Creative Business",
+    title: "Week 36: Building a Creative Business",
     summary: "Learn to monetize your AI art skills and build a creative career.",
     learningGoals: [
       "Monetize creative skills",
@@ -2113,9 +2086,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-41",
-    week: 38,
+    week: 37,
     audience: "student",
-    title: "Week 38: Short Film Pre-Production",
+    title: "Week 37: Short Film Pre-Production",
     summary: "Plan and prepare for your short film project.",
     learningGoals: [
       "Develop a short film concept",
@@ -2129,9 +2102,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-42",
-    week: 39,
+    week: 38,
     audience: "student",
-    title: "Week 39: Production and Filming",
+    title: "Week 38: Production and Filming",
     summary: "Execute your film production with AI assistance.",
     learningGoals: [
       "Manage film production",
@@ -2145,9 +2118,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-43",
-    week: 40,
+    week: 39,
     audience: "student",
-    title: "Week 40: Post-Production Workflow",
+    title: "Week 39: Post-Production Workflow",
     summary: "Complete your film in post-production with AI tools.",
     learningGoals: [
       "Edit your film effectively",
@@ -2161,9 +2134,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-44",
-    week: 41,
+    week: 40,
     audience: "student",
-    title: "Week 41: Film Festival Submission",
+    title: "Week 40: Film Festival Submission",
     summary: "Prepare and submit your work to film festivals.",
     learningGoals: [
       "Understand festival landscape",
@@ -2177,9 +2150,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-45",
-    week: 42,
+    week: 41,
     audience: "student",
-    title: "Week 42: Online Distribution and Platforms",
+    title: "Week 41: Online Distribution and Platforms",
     summary: "Share your work online and build an audience.",
     learningGoals: [
       "Choose distribution platforms",
@@ -2193,9 +2166,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-46",
-    week: 43,
+    week: 42,
     audience: "student",
-    title: "Week 43: Critique and Feedback",
+    title: "Week 42: Critique and Feedback",
     summary: "Learn to give and receive constructive creative feedback.",
     learningGoals: [
       "Give constructive criticism",
@@ -2209,9 +2182,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-47",
-    week: 44,
+    week: 43,
     audience: "student",
-    title: "Week 44: Trends in AI Art and Film",
+    title: "Week 43: Trends in AI Art and Film",
     summary: "Stay current with emerging trends in AI creative tools.",
     learningGoals: [
       "Track AI art trends",
@@ -2225,9 +2198,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-48",
-    week: 45,
+    week: 44,
     audience: "student",
-    title: "Week 45: Professional Portfolio Development",
+    title: "Week 44: Professional Portfolio Development",
     summary: "Build a professional portfolio that showcases your best work.",
     learningGoals: [
       "Create a professional portfolio",
@@ -2241,9 +2214,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-49",
-    week: 46,
+    week: 45,
     audience: "student",
-    title: "Week 46: Capstone Project Planning",
+    title: "Week 45: Capstone Project Planning",
     summary: "Plan your final capstone creative project.",
     learningGoals: [
       "Define your capstone vision",
@@ -2257,9 +2230,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-50",
-    week: 47,
+    week: 46,
     audience: "student",
-    title: "Week 47: Capstone Project Execution",
+    title: "Week 46: Capstone Project Execution",
     summary: "Execute and complete your capstone project.",
     learningGoals: [
       "Execute your vision",
@@ -2273,9 +2246,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-51",
-    week: 48,
+    week: 47,
     audience: "student",
-    title: "Week 48: Capstone Presentation",
+    title: "Week 47: Capstone Presentation",
     summary: "Present your capstone project and receive feedback.",
     learningGoals: [
       "Present your work effectively",
@@ -2289,9 +2262,9 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-52",
-    week: 49,
+    week: 48,
     audience: "student",
-    title: "Week 49: Your Creative Future",
+    title: "Week 48: Your Creative Future",
     summary: "Reflect on your journey and plan your creative future.",
     learningGoals: [
       "Reflect on your growth",
@@ -2570,9 +2543,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-17",
-    week: 14,
+    week: 13,
     audience: "teacher",
-    title: "Week 14: Managing AI in Group Work",
+    title: "Week 13: Managing AI in Group Work",
     summary: "Guide collaborative projects involving AI tools.",
     learningGoals: [
       "Manage AI in group work",
@@ -2586,9 +2559,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-18",
-    week: 15,
+    week: 14,
     audience: "teacher",
-    title: "Week 15: Teaching AI Safety",
+    title: "Week 14: Teaching AI Safety",
     summary: "Educate students about AI safety and responsible development.",
     learningGoals: [
       "Explain AI safety concepts",
@@ -2602,9 +2575,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-19",
-    week: 16,
+    week: 15,
     audience: "teacher",
-    title: "Week 16: AI Career Guidance",
+    title: "Week 15: AI Career Guidance",
     summary: "Help students explore AI-related career opportunities.",
     learningGoals: [
       "Present AI career paths",
@@ -2618,9 +2591,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-20",
-    week: 17,
+    week: 16,
     audience: "teacher",
-    title: "Week 17: Parent Communication About AI",
+    title: "Week 16: Parent Communication About AI",
     summary: "Communicate effectively with parents about AI in education.",
     learningGoals: [
       "Explain AI to parents",
@@ -2634,9 +2607,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-21",
-    week: 18,
+    week: 17,
     audience: "teacher",
-    title: "Week 18: AI and Special Education",
+    title: "Week 17: AI and Special Education",
     summary: "Leverage AI tools to support students with special needs.",
     learningGoals: [
       "Use AI for special education",
@@ -2650,9 +2623,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-22",
-    week: 19,
+    week: 18,
     audience: "teacher",
-    title: "Week 19: Digital Citizenship and AI",
+    title: "Week 18: Digital Citizenship and AI",
     summary: "Integrate AI responsibility into digital citizenship education.",
     learningGoals: [
       "Connect AI to digital citizenship",
@@ -2666,9 +2639,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-23",
-    week: 20,
+    week: 19,
     audience: "teacher",
-    title: "Week 20: AI Discussion Facilitation",
+    title: "Week 19: AI Discussion Facilitation",
     summary: "Facilitate productive classroom discussions about AI topics.",
     learningGoals: [
       "Lead AI discussions",
@@ -2682,9 +2655,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-24",
-    week: 21,
+    week: 20,
     audience: "teacher",
-    title: "Week 21: AI and Student Mental Health",
+    title: "Week 20: AI and Student Mental Health",
     summary: "Understand and address AI's impact on student wellbeing.",
     learningGoals: [
       "Recognize AI wellbeing impacts",
@@ -2698,9 +2671,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-25",
-    week: 22,
+    week: 21,
     audience: "teacher",
-    title: "Week 22: AI Misinformation Education",
+    title: "Week 21: AI Misinformation Education",
     summary: "Teach students to recognize and combat AI-generated misinformation.",
     learningGoals: [
       "Identify AI misinformation",
@@ -2714,9 +2687,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-26",
-    week: 23,
+    week: 22,
     audience: "teacher",
-    title: "Week 23: Midpoint: Refining Your Practice",
+    title: "Week 22: Midpoint: Refining Your Practice",
     summary: "Take stock of your AI teaching journey and refine your approach.",
     learningGoals: [
       "Evaluate your progress",
@@ -2730,9 +2703,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-27",
-    week: 24,
+    week: 23,
     audience: "teacher",
-    title: "Week 24: AI Research Literacy",
+    title: "Week 23: AI Research Literacy",
     summary: "Help students understand and evaluate AI research.",
     learningGoals: [
       "Read AI research simply",
@@ -2746,9 +2719,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-28",
-    week: 25,
+    week: 24,
     audience: "teacher",
-    title: "Week 25: AI and Academic Subjects",
+    title: "Week 24: AI and Academic Subjects",
     summary: "Apply AI concepts specifically to core academic subjects.",
     learningGoals: [
       "Connect AI to academics",
@@ -2762,9 +2735,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-29",
-    week: 26,
+    week: 25,
     audience: "teacher",
-    title: "Week 26: Building AI Learning Communities",
+    title: "Week 25: Building AI Learning Communities",
     summary: "Create collaborative learning communities around AI education.",
     learningGoals: [
       "Build learning communities",
@@ -2778,9 +2751,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-30",
-    week: 27,
+    week: 26,
     audience: "teacher",
-    title: "Week 27: AI Curriculum Development",
+    title: "Week 26: AI Curriculum Development",
     summary: "Develop and refine AI curriculum for your context.",
     learningGoals: [
       "Design AI curriculum",
@@ -2794,9 +2767,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-31",
-    week: 28,
+    week: 27,
     audience: "teacher",
-    title: "Week 28: AI Tools Evaluation",
+    title: "Week 27: AI Tools Evaluation",
     summary: "Systematically evaluate AI tools for classroom use.",
     learningGoals: [
       "Evaluate AI tools",
@@ -2810,9 +2783,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-32",
-    week: 29,
+    week: 28,
     audience: "teacher",
-    title: "Week 29: Student AI Projects",
+    title: "Week 28: Student AI Projects",
     summary: "Guide students through substantial AI projects.",
     learningGoals: [
       "Support student projects",
@@ -2826,9 +2799,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-33",
-    week: 30,
+    week: 29,
     audience: "teacher",
-    title: "Week 30: AI and Social-Emotional Learning",
+    title: "Week 29: AI and Social-Emotional Learning",
     summary: "Connect AI education with social-emotional learning.",
     learningGoals: [
       "Integrate SEL with AI",
@@ -2842,9 +2815,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-34",
-    week: 31,
+    week: 30,
     audience: "teacher",
-    title: "Week 31: Global Perspectives on AI",
+    title: "Week 30: Global Perspectives on AI",
     summary: "Incorporate global perspectives on AI development and use.",
     learningGoals: [
       "Present global AI views",
@@ -2858,9 +2831,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-35",
-    week: 32,
+    week: 31,
     audience: "teacher",
-    title: "Week 32: AI and Environmental Education",
+    title: "Week 31: AI and Environmental Education",
     summary: "Connect AI education with environmental awareness.",
     learningGoals: [
       "Discuss AI environmental impact",
@@ -2874,9 +2847,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-36",
-    week: 33,
+    week: 32,
     audience: "teacher",
-    title: "Week 33: AI History for Students",
+    title: "Week 32: AI History for Students",
     summary: "Teach the history and evolution of artificial intelligence.",
     learningGoals: [
       "Present AI history engagingly",
@@ -2890,9 +2863,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-37",
-    week: 34,
+    week: 33,
     audience: "teacher",
-    title: "Week 34: AI Debates and Discussions",
+    title: "Week 33: AI Debates and Discussions",
     summary: "Organize structured debates about AI topics.",
     learningGoals: [
       "Structure AI debates",
@@ -2906,9 +2879,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-38",
-    week: 35,
+    week: 34,
     audience: "teacher",
-    title: "Week 35: Student Presentations on AI",
+    title: "Week 34: Student Presentations on AI",
     summary: "Guide students in creating and delivering AI presentations.",
     learningGoals: [
       "Develop presentation skills",
@@ -2922,9 +2895,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-39",
-    week: 36,
+    week: 35,
     audience: "teacher",
-    title: "Week 36: AI and College/Career Readiness",
+    title: "Week 35: AI and College/Career Readiness",
     summary: "Prepare students for AI in higher education and careers.",
     learningGoals: [
       "Connect AI to future paths",
@@ -2938,9 +2911,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-40",
-    week: 37,
+    week: 36,
     audience: "teacher",
-    title: "Week 37: AI Policy in Schools",
+    title: "Week 36: AI Policy in Schools",
     summary: "Navigate and influence AI policy at the school level.",
     learningGoals: [
       "Understand school AI policy",
@@ -2954,9 +2927,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-41",
-    week: 38,
+    week: 37,
     audience: "teacher",
-    title: "Week 38: Advanced Teaching Strategies",
+    title: "Week 37: Advanced Teaching Strategies",
     summary: "Refine your AI teaching with advanced pedagogical approaches.",
     learningGoals: [
       "Apply advanced strategies",
@@ -2970,9 +2943,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-42",
-    week: 39,
+    week: 38,
     audience: "teacher",
-    title: "Week 39: Student Leadership in AI",
+    title: "Week 38: Student Leadership in AI",
     summary: "Develop student leaders who can teach peers about AI.",
     learningGoals: [
       "Cultivate student leaders",
@@ -2986,9 +2959,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-43",
-    week: 40,
+    week: 39,
     audience: "teacher",
-    title: "Week 40: AI Education Research",
+    title: "Week 39: AI Education Research",
     summary: "Stay current with AI education research and best practices.",
     learningGoals: [
       "Find AI education research",
@@ -3002,9 +2975,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-44",
-    week: 41,
+    week: 40,
     audience: "teacher",
-    title: "Week 41: Community AI Events",
+    title: "Week 40: Community AI Events",
     summary: "Organize community events to showcase AI learning.",
     learningGoals: [
       "Plan AI events",
@@ -3018,9 +2991,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-45",
-    week: 42,
+    week: 41,
     audience: "teacher",
-    title: "Week 42: AI Teaching Resources",
+    title: "Week 41: AI Teaching Resources",
     summary: "Discover and organize AI teaching resources.",
     learningGoals: [
       "Find quality resources",
@@ -3034,9 +3007,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-46",
-    week: 43,
+    week: 42,
     audience: "teacher",
-    title: "Week 43: Final Assessment Design",
+    title: "Week 42: Final Assessment Design",
     summary: "Design comprehensive assessments for AI learning.",
     learningGoals: [
       "Create meaningful assessments",
@@ -3050,9 +3023,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-47",
-    week: 44,
+    week: 43,
     audience: "teacher",
-    title: "Week 44: Student Capstone Support",
+    title: "Week 43: Student Capstone Support",
     summary: "Support students through their final AI projects.",
     learningGoals: [
       "Guide capstone projects",
@@ -3066,9 +3039,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-48",
-    week: 45,
+    week: 44,
     audience: "teacher",
-    title: "Week 45: Year-End Celebration Planning",
+    title: "Week 44: Year-End Celebration Planning",
     summary: "Plan celebrations of student AI learning achievements.",
     learningGoals: [
       "Plan meaningful celebrations",
@@ -3082,9 +3055,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-49",
-    week: 46,
+    week: 45,
     audience: "teacher",
-    title: "Week 46: Documenting Your Practice",
+    title: "Week 45: Documenting Your Practice",
     summary: "Document your AI teaching practice for reflection and sharing.",
     learningGoals: [
       "Document teaching practice",
@@ -3098,9 +3071,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-50",
-    week: 47,
+    week: 46,
     audience: "teacher",
-    title: "Week 47: Planning Next Year",
+    title: "Week 46: Planning Next Year",
     summary: "Apply lessons learned to plan next year's AI curriculum.",
     learningGoals: [
       "Apply lessons learned",
@@ -3114,9 +3087,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-51",
-    week: 48,
+    week: 47,
     audience: "teacher",
-    title: "Week 48: Student Transitions",
+    title: "Week 47: Student Transitions",
     summary: "Prepare students for continued AI learning beyond your class.",
     learningGoals: [
       "Support student transitions",
@@ -3130,9 +3103,9 @@ export const teacherLessons: Lesson[] = [
   },
   {
     id: "teacher-52",
-    week: 49,
+    week: 48,
     audience: "teacher",
-    title: "Week 49: Your AI Teaching Journey",
+    title: "Week 48: Your AI Teaching Journey",
     summary: "Reflect on your growth as an AI educator and plan ahead.",
     learningGoals: [
       "Celebrate your growth",
