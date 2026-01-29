@@ -1787,22 +1787,22 @@ export const studentLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "How to Write Better AI Art Prompts",
-        youtubeUrl: "https://www.youtube.com/watch?v=T-ffA5EFsVE",
-        durationMinutes: 15,
+        title: "How to Write AI Art Prompts Like a Pro",
+        youtubeUrl: "https://www.youtube.com/watch?v=yCkNVaUZOjQ",
+        durationMinutes: 12,
         description: "Writing prompts that work"
       },
       {
-        title: "Style Keywords for AI Art",
-        youtubeUrl: "https://www.youtube.com/watch?v=p1MdH_gRxpY",
-        durationMinutes: 12,
+        title: "AI Image Generation - Prompt Tips",
+        youtubeUrl: "https://www.youtube.com/watch?v=Ng_GfGsiL6U",
+        durationMinutes: 10,
         description: "Vocabulary for visual styles"
       },
       {
-        title: "Common Prompt Mistakes to Avoid",
-        youtubeUrl: "https://www.youtube.com/watch?v=9VqRBRfhNNY",
-        durationMinutes: 10,
-        description: "Learning from prompt failures"
+        title: "Master AI Art Prompts - Complete Guide",
+        youtubeUrl: "https://www.youtube.com/watch?v=R1ek4M7xz5M",
+        durationMinutes: 15,
+        description: "Learning from prompt examples"
       }
     ],
     tags: ["prompts", "techniques", "art"]
