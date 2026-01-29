@@ -1243,9 +1243,7 @@ export const coreLessons: Lesson[] = [
       "Apply course knowledge",
       "Create something meaningful"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["projects", "capstone", "planning"]
   },
   {
@@ -1259,9 +1257,7 @@ export const coreLessons: Lesson[] = [
       "Celebrate achievements",
       "Plan continued learning"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["review", "next-steps", "celebration"]
   }
 ];
@@ -1352,27 +1348,6 @@ export const studentLessons: Lesson[] = [
   },
   {
     id: "student-5",
-    week: 4,
-    audience: "student",
-    title: "Week 6: AI Video Editing Basics",
-    summary: "Learn to use AI tools for faster, more creative video editing.",
-    learningGoals: [
-      "Use AI editing assistants",
-      "Automate repetitive editing tasks",
-      "Enhance footage with AI"
-    ],
-    videos: [
-      {
-        title: "Video Editing for Beginners - Complete Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=w0Of5xjRWjI",
-        durationMinutes: 20,
-        description: "Learn video editing fundamentals"
-      }
-    ],
-    tags: ["video-editing", "ai-tools", "production"]
-  },
-  {
-    id: "student-6",
     week: 5,
     audience: "student",
     title: "Week 7: Storytelling and AI",
@@ -1392,8 +1367,8 @@ export const studentLessons: Lesson[] = [
     tags: ["storytelling", "writing", "narrative"]
   },
   {
-    id: "student-7",
-    week: 5,
+    id: "student-6",
+    week: 6,
     audience: "student",
     title: "Week 7: Screenwriting with AI Assistance",
     summary: "Learn to write screenplays with AI as your creative collaborator.",
@@ -1418,8 +1393,8 @@ export const studentLessons: Lesson[] = [
     tags: ["screenwriting", "dialogue", "film"]
   },
   {
-    id: "student-8",
-    week: 5,
+    id: "student-7",
+    week: 7,
     audience: "student",
     title: "Week 7: Storyboarding with AI",
     summary: "Create visual storyboards using AI image generation.",
@@ -1439,8 +1414,8 @@ export const studentLessons: Lesson[] = [
     tags: ["storyboarding", "pre-production", "visual-planning"]
   },
   {
-    id: "student-9",
-    week: 6,
+    id: "student-8",
+    week: 8,
     audience: "student",
     title: "Week 8: AI Music and Sound Design",
     summary: "Explore AI tools for creating music and sound effects.",
@@ -1460,8 +1435,8 @@ export const studentLessons: Lesson[] = [
     tags: ["music", "sound-design", "audio"]
   },
   {
-    id: "student-10",
-    week: 7,
+    id: "student-9",
+    week: 9,
     audience: "student",
     title: "Week 9: Voice and Dialogue with AI",
     summary: "Use AI for voice generation, dubbing, and dialogue enhancement.",
@@ -1481,8 +1456,8 @@ export const studentLessons: Lesson[] = [
     tags: ["voice", "dialogue", "audio"]
   },
   {
-    id: "student-11",
-    week: 8,
+    id: "student-10",
+    week: 10,
     audience: "student",
     title: "Week 10: Animation Fundamentals with AI",
     summary: "Learn animation basics and how AI can assist the process.",
@@ -1501,29 +1476,8 @@ export const studentLessons: Lesson[] = [
     tags: ["animation", "fundamentals", "motion"]
   },
   {
-    id: "student-12",
-    week: 9,
-    audience: "student",
-    title: "Week 11: Image-to-Video Techniques",
-    summary: "Transform static images into dynamic video content with AI.",
-    learningGoals: [
-      "Animate still images",
-      "Create motion from static art",
-      "Build video sequences from images"
-    ],
-    videos: [
-      {
-        title: "Animate Your Art with AI",
-        youtubeUrl: "https://www.youtube.com/watch?v=8NfZsHzF-9c",
-        durationMinutes: 14,
-        description: "Turn images into video"
-      }
-    ],
-    tags: ["image-to-video", "animation", "motion"]
-  },
-  {
-    id: "student-13",
-    week: 10,
+    id: "student-11",
+    week: 11,
     audience: "student",
     title: "Week 12: VFX and Visual Effects with AI",
     summary: "Learn to create visual effects using AI-powered tools.",
@@ -1543,29 +1497,8 @@ export const studentLessons: Lesson[] = [
     tags: ["vfx", "effects", "compositing"]
   },
   {
-    id: "student-14",
-    week: 11,
-    audience: "student",
-    title: "Week 13: Color Grading and Look Development",
-    summary: "Create stunning visual styles with AI-assisted color grading.",
-    learningGoals: [
-      "Understand color theory",
-      "Use AI color tools",
-      "Develop consistent visual styles"
-    ],
-    videos: [
-      {
-        title: "Color Grading for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=mCV0n4jYfOI",
-        durationMinutes: 15,
-        description: "Understand color grading basics"
-      }
-    ],
-    tags: ["color-grading", "visual-style", "post-production"]
-  },
-  {
-    id: "student-15",
-    week: 11,
+    id: "student-12",
+    week: 12,
     audience: "student",
     title: "Week 13: Typography and Title Design",
     summary: "Create compelling titles and text graphics with AI assistance.",
@@ -1585,28 +1518,7 @@ export const studentLessons: Lesson[] = [
     tags: ["typography", "titles", "motion-graphics"]
   },
   {
-    id: "student-16",
-    week: 12,
-    audience: "student",
-    title: "Week 14: Documentary Storytelling with AI",
-    summary: "Use AI tools to enhance documentary filmmaking.",
-    learningGoals: [
-      "Plan documentary structure",
-      "Use AI for research and organization",
-      "Enhance archival footage"
-    ],
-    videos: [
-      {
-        title: "Documentary Filmmaking for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=fkn28qjSgLU",
-        durationMinutes: 18,
-        description: "Documentary storytelling techniques"
-      }
-    ],
-    tags: ["documentary", "research", "archival"]
-  },
-  {
-    id: "student-17",
+    id: "student-13",
     week: 13,
     audience: "student",
     title: "Week 15: Social Media Content Creation",
@@ -1627,71 +1539,8 @@ export const studentLessons: Lesson[] = [
     tags: ["social-media", "short-form", "content"]
   },
   {
-    id: "student-18",
+    id: "student-14",
     week: 14,
-    audience: "student",
-    title: "Week 16: Music Videos and Visualizers",
-    summary: "Create compelling music videos and audio visualizations.",
-    learningGoals: [
-      "Plan music video concepts",
-      "Create audio-reactive visuals",
-      "Sync video to music"
-    ],
-    videos: [
-      {
-        title: "How to Make a Music Video",
-        youtubeUrl: "https://www.youtube.com/watch?v=NRfsbmqg4lM",
-        durationMinutes: 15,
-        description: "Music video production basics"
-      }
-    ],
-    tags: ["music-video", "visualizers", "audio-visual"]
-  },
-  {
-    id: "student-19",
-    week: 15,
-    audience: "student",
-    title: "Week 17: Game Art and Asset Creation",
-    summary: "Create game-ready art and assets using AI tools.",
-    learningGoals: [
-      "Design game assets with AI",
-      "Create consistent game art",
-      "Understand game art requirements"
-    ],
-    videos: [
-      {
-        title: "Game Art Design for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=S6WDaLb3AeE",
-        durationMinutes: 16,
-        description: "Creating game art assets"
-      }
-    ],
-    tags: ["game-art", "assets", "game-dev"]
-  },
-  {
-    id: "student-20",
-    week: 16,
-    audience: "student",
-    title: "Week 18: Photo Manipulation and Compositing",
-    summary: "Master advanced photo editing techniques with AI assistance.",
-    learningGoals: [
-      "Create convincing composites",
-      "Use AI for photo editing",
-      "Master blending techniques"
-    ],
-    videos: [
-      {
-        title: "Photo Compositing Tutorial",
-        youtubeUrl: "https://www.youtube.com/watch?v=0yHF-PH1N4Y",
-        durationMinutes: 18,
-        description: "Combining images creatively"
-      }
-    ],
-    tags: ["photo-editing", "compositing", "manipulation"]
-  },
-  {
-    id: "student-21",
-    week: 17,
     audience: "student",
     title: "Week 19: 3D Visualization with AI",
     summary: "Explore AI tools for 3D modeling and visualization.",
@@ -1711,71 +1560,8 @@ export const studentLessons: Lesson[] = [
     tags: ["3d", "visualization", "modeling"]
   },
   {
-    id: "student-22",
-    week: 18,
-    audience: "student",
-    title: "Week 20: Poster and Cover Design",
-    summary: "Create compelling posters and cover art for your projects.",
-    learningGoals: [
-      "Design effective posters",
-      "Use AI for layout and composition",
-      "Create marketing materials"
-    ],
-    videos: [
-      {
-        title: "Poster Design Tutorial",
-        youtubeUrl: "https://www.youtube.com/watch?v=LMtF-LXCE_g",
-        durationMinutes: 14,
-        description: "Creating compelling posters"
-      }
-    ],
-    tags: ["poster-design", "marketing", "covers"]
-  },
-  {
-    id: "student-23",
-    week: 19,
-    audience: "student",
-    title: "Week 21: Fashion and Costume Design",
-    summary: "Use AI to design costumes and fashion for productions.",
-    learningGoals: [
-      "Design costumes with AI",
-      "Visualize fashion concepts",
-      "Create costume references"
-    ],
-    videos: [
-      {
-        title: "Costume Design Fundamentals",
-        youtubeUrl: "https://www.youtube.com/watch?v=I6N7W2DdWPk",
-        durationMinutes: 15,
-        description: "Designing costumes for film"
-      }
-    ],
-    tags: ["fashion", "costume-design", "character"]
-  },
-  {
-    id: "student-24",
-    week: 19,
-    audience: "student",
-    title: "Week 21: Midpoint Portfolio Review",
-    summary: "Review your creative work and build your portfolio.",
-    learningGoals: [
-      "Curate your best work",
-      "Present your projects effectively",
-      "Get feedback on your progress"
-    ],
-    videos: [
-      {
-        title: "Building a Creative Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=1Z6VFi26g-c",
-        durationMinutes: 12,
-        description: "Portfolio best practices"
-      }
-    ],
-    tags: ["portfolio", "review", "presentation"]
-  },
-  {
-    id: "student-25",
-    week: 20,
+    id: "student-15",
+    week: 15,
     audience: "student",
     title: "Week 22: Advanced Prompt Engineering for Art",
     summary: "Master advanced techniques for controlling AI art output.",
@@ -1795,8 +1581,8 @@ export const studentLessons: Lesson[] = [
     tags: ["advanced-prompts", "techniques", "control"]
   },
   {
-    id: "student-26",
-    week: 21,
+    id: "student-16",
+    week: 16,
     audience: "student",
     title: "Week 23: AI Photography Enhancement",
     summary: "Enhance and transform photographs using AI tools.",
@@ -1816,386 +1602,8 @@ export const studentLessons: Lesson[] = [
     tags: ["photography", "enhancement", "restoration"]
   },
   {
-    id: "student-27",
-    week: 22,
-    audience: "student",
-    title: "Week 24: Collaborative AI Workflows",
-    summary: "Learn to work with others using AI creative tools.",
-    learningGoals: [
-      "Share AI assets effectively",
-      "Collaborate on AI projects",
-      "Manage creative workflows"
-    ],
-    videos: [
-      {
-        title: "Creative Collaboration Tips",
-        youtubeUrl: "https://www.youtube.com/watch?v=GJyLwwNR8bo",
-        durationMinutes: 12,
-        description: "Working with creative teams"
-      }
-    ],
-    tags: ["collaboration", "workflow", "teamwork"]
-  },
-  {
-    id: "student-28",
-    week: 23,
-    audience: "student",
-    title: "Week 25: Experimental and Abstract Art",
-    summary: "Push boundaries with experimental AI art techniques.",
-    learningGoals: [
-      "Create abstract AI art",
-      "Experiment with unconventional techniques",
-      "Develop unique artistic styles"
-    ],
-    videos: [
-      {
-        title: "Abstract Art for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=7bNheU2TaPM",
-        durationMinutes: 12,
-        description: "Creating abstract artwork"
-      }
-    ],
-    tags: ["experimental", "abstract", "style"]
-  },
-  {
-    id: "student-29",
-    week: 24,
-    audience: "student",
-    title: "Week 26: Comic and Graphic Novel Creation",
-    summary: "Create comics and graphic novels using AI assistance.",
-    learningGoals: [
-      "Design comic layouts",
-      "Create consistent comic art",
-      "Tell visual stories"
-    ],
-    videos: [
-      {
-        title: "Comic Art Tutorial for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=bnMCHx6xFTE",
-        durationMinutes: 16,
-        description: "Creating comic book art"
-      }
-    ],
-    tags: ["comics", "graphic-novel", "sequential-art"]
-  },
-  {
-    id: "student-30",
-    week: 25,
-    audience: "student",
-    title: "Week 27: AI for Live Performance",
-    summary: "Use AI visuals for live events and performances.",
-    learningGoals: [
-      "Create live visual content",
-      "Use AI for real-time visuals",
-      "Design performance experiences"
-    ],
-    videos: [
-      {
-        title: "Live Visuals for Events",
-        youtubeUrl: "https://www.youtube.com/watch?v=2Z7XMwYrb7Y",
-        durationMinutes: 14,
-        description: "Creating live visual performances"
-      }
-    ],
-    tags: ["live-performance", "events", "real-time"]
-  },
-  {
-    id: "student-31",
-    week: 26,
-    audience: "student",
-    title: "Week 28: Product and Commercial Art",
-    summary: "Create commercial artwork and product visuals with AI.",
-    learningGoals: [
-      "Create product mockups",
-      "Design commercial artwork",
-      "Meet client requirements"
-    ],
-    videos: [
-      {
-        title: "Commercial Art and Branding",
-        youtubeUrl: "https://www.youtube.com/watch?v=pXpqMvmPWQo",
-        durationMinutes: 15,
-        description: "Creating commercial artwork"
-      }
-    ],
-    tags: ["commercial", "product", "branding"]
-  },
-  {
-    id: "student-32",
-    week: 27,
-    audience: "student",
-    title: "Week 29: Architecture and Interior Visualization",
-    summary: "Visualize spaces and architecture using AI tools.",
-    learningGoals: [
-      "Create architectural visualizations",
-      "Design interior spaces",
-      "Present spatial concepts"
-    ],
-    videos: [
-      {
-        title: "Architectural Visualization Basics",
-        youtubeUrl: "https://www.youtube.com/watch?v=qRH_h6rYwm4",
-        durationMinutes: 18,
-        description: "Visualizing spaces and interiors"
-      }
-    ],
-    tags: ["architecture", "interior", "visualization"]
-  },
-  {
-    id: "student-33",
-    week: 28,
-    audience: "student",
-    title: "Week 30: Sci-Fi and Fantasy Art",
-    summary: "Create stunning science fiction and fantasy artwork.",
-    learningGoals: [
-      "Design sci-fi concepts",
-      "Create fantasy worlds",
-      "Build genre-specific aesthetics"
-    ],
-    videos: [
-      {
-        title: "Fantasy Art Creation Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=9pTN1g1VLxA",
-        durationMinutes: 20,
-        description: "Creating sci-fi and fantasy artwork"
-      }
-    ],
-    tags: ["sci-fi", "fantasy", "genre-art"]
-  },
-  {
-    id: "student-34",
-    week: 29,
-    audience: "student",
-    title: "Week 31: Horror and Dark Art",
-    summary: "Explore AI tools for creating horror and atmospheric dark art.",
-    learningGoals: [
-      "Create atmospheric horror art",
-      "Design dark and moody visuals",
-      "Build tension through imagery"
-    ],
-    videos: [
-      {
-        title: "Creating Dark and Moody Art",
-        youtubeUrl: "https://www.youtube.com/watch?v=IiQEsL2fYfI",
-        durationMinutes: 15,
-        description: "Atmospheric horror art techniques"
-      }
-    ],
-    tags: ["horror", "dark-art", "atmosphere"]
-  },
-  {
-    id: "student-35",
-    week: 30,
-    audience: "student",
-    title: "Week 32: Children's Book Illustration",
-    summary: "Create charming illustrations for children's content.",
-    learningGoals: [
-      "Design for young audiences",
-      "Create consistent character styles",
-      "Illustrate children's stories"
-    ],
-    videos: [
-      {
-        title: "Children's Book Illustration Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=h3Tx-7bh2YI",
-        durationMinutes: 16,
-        description: "Illustrating for young audiences"
-      }
-    ],
-    tags: ["childrens-books", "illustration", "storytelling"]
-  },
-  {
-    id: "student-36",
-    week: 31,
-    audience: "student",
-    title: "Week 33: Editorial and Publication Design",
-    summary: "Create artwork for magazines, books, and publications.",
-    learningGoals: [
-      "Design editorial illustrations",
-      "Create publication-ready artwork",
-      "Work with text and image"
-    ],
-    videos: [
-      {
-        title: "Editorial Illustration Basics",
-        youtubeUrl: "https://www.youtube.com/watch?v=VfK4MCfCjOM",
-        durationMinutes: 14,
-        description: "Creating editorial artwork"
-      }
-    ],
-    tags: ["editorial", "publication", "magazine"]
-  },
-  {
-    id: "student-37",
-    week: 32,
-    audience: "student",
-    title: "Week 34: AI Art Ethics and Attribution",
-    summary: "Navigate the ethical landscape of AI art creation.",
-    learningGoals: [
-      "Understand AI art ethics",
-      "Properly attribute AI work",
-      "Navigate copyright concerns"
-    ],
-    videos: [
-      {
-        title: "Ethics of AI Art - What You Need to Know",
-        youtubeUrl: "https://www.youtube.com/watch?v=aXdU7AYj2cI",
-        durationMinutes: 18,
-        description: "Understanding AI art ethics"
-      }
-    ],
-    tags: ["ethics", "copyright", "attribution"]
-  },
-  {
-    id: "student-38",
-    week: 33,
-    audience: "student",
-    title: "Week 35: Building a Creative Business",
-    summary: "Learn to monetize your AI art skills and build a creative career.",
-    learningGoals: [
-      "Monetize creative skills",
-      "Find clients and opportunities",
-      "Build a sustainable practice"
-    ],
-    videos: [
-      {
-        title: "Starting a Creative Business",
-        youtubeUrl: "https://www.youtube.com/watch?v=vBGPlGz9H8s",
-        durationMinutes: 16,
-        description: "Monetizing creative skills"
-      }
-    ],
-    tags: ["business", "career", "monetization"]
-  },
-  {
-    id: "student-39",
-    week: 34,
-    audience: "student",
-    title: "Week 36: Short Film Pre-Production",
-    summary: "Plan and prepare for your short film project.",
-    learningGoals: [
-      "Develop a short film concept",
-      "Create pre-production materials",
-      "Plan your production"
-    ],
-    videos: [
-      {
-        title: "Pre-Production Basics for Filmmakers",
-        youtubeUrl: "https://www.youtube.com/watch?v=9s7fIFMYjD8",
-        durationMinutes: 15,
-        description: "Planning your film project"
-      }
-    ],
-    tags: ["short-film", "pre-production", "planning"]
-  },
-  {
-    id: "student-40",
-    week: 35,
-    audience: "student",
-    title: "Week 37: Production and Filming",
-    summary: "Execute your film production with AI assistance.",
-    learningGoals: [
-      "Manage film production",
-      "Use AI during production",
-      "Solve production challenges"
-    ],
-    videos: [
-      {
-        title: "Film Production Tips for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=9UbvJKu3MR4",
-        durationMinutes: 14,
-        description: "On-set filmmaking basics"
-      }
-    ],
-    tags: ["production", "filming", "execution"]
-  },
-  {
-    id: "student-41",
-    week: 36,
-    audience: "student",
-    title: "Week 38: Post-Production Workflow",
-    summary: "Complete your film in post-production with AI tools.",
-    learningGoals: [
-      "Edit your film effectively",
-      "Add post-production effects",
-      "Polish your final product"
-    ],
-    videos: [
-      {
-        title: "Post-Production Workflow Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=CnoC0ZJl3Ko",
-        durationMinutes: 18,
-        description: "Finishing your film"
-      }
-    ],
-    tags: ["post-production", "editing", "finishing"]
-  },
-  {
-    id: "student-42",
-    week: 36,
-    audience: "student",
-    title: "Week 38: Film Festival Submission",
-    summary: "Prepare and submit your work to film festivals.",
-    learningGoals: [
-      "Understand festival landscape",
-      "Prepare submission materials",
-      "Market your film"
-    ],
-    videos: [
-      {
-        title: "Film Festival Submission Guide",
-        youtubeUrl: "https://www.youtube.com/watch?v=E8aYCrQlhOU",
-        durationMinutes: 12,
-        description: "Getting into film festivals"
-      }
-    ],
-    tags: ["festivals", "submission", "marketing"]
-  },
-  {
-    id: "student-43",
-    week: 37,
-    audience: "student",
-    title: "Week 39: Online Distribution and Platforms",
-    summary: "Share your work online and build an audience.",
-    learningGoals: [
-      "Choose distribution platforms",
-      "Optimize for online audiences",
-      "Build viewership"
-    ],
-    videos: [
-      {
-        title: "Distributing Your Film Online",
-        youtubeUrl: "https://www.youtube.com/watch?v=K0mT3I9Bhpk",
-        durationMinutes: 14,
-        description: "Online distribution strategies"
-      }
-    ],
-    tags: ["distribution", "online", "audience"]
-  },
-  {
-    id: "student-44",
-    week: 37,
-    audience: "student",
-    title: "Week 39: Critique and Feedback",
-    summary: "Learn to give and receive constructive creative feedback.",
-    learningGoals: [
-      "Give constructive criticism",
-      "Receive feedback gracefully",
-      "Improve through critique"
-    ],
-    videos: [
-      {
-        title: "How to Give and Receive Creative Feedback",
-        youtubeUrl: "https://www.youtube.com/watch?v=FhGsn0mKvlE",
-        durationMinutes: 10,
-        description: "Constructive criticism techniques"
-      }
-    ],
-    tags: ["critique", "feedback", "improvement"]
-  },
-  {
-    id: "student-45",
-    week: 38,
+    id: "student-17",
+    week: 17,
     audience: "student",
     title: "Week 40: Trends in AI Art and Film",
     summary: "Stay current with emerging trends in AI creative tools.",
@@ -2215,71 +1623,8 @@ export const studentLessons: Lesson[] = [
     tags: ["trends", "future", "innovation"]
   },
   {
-    id: "student-46",
-    week: 39,
-    audience: "student",
-    title: "Week 41: Professional Portfolio Development",
-    summary: "Build a professional portfolio that showcases your best work.",
-    learningGoals: [
-      "Create a professional portfolio",
-      "Present work effectively",
-      "Prepare for opportunities"
-    ],
-    videos: [
-      {
-        title: "Building a Professional Art Portfolio",
-        youtubeUrl: "https://www.youtube.com/watch?v=G2ekOvnvmzI",
-        durationMinutes: 18,
-        description: "Creating a standout portfolio"
-      }
-    ],
-    tags: ["portfolio", "professional", "career"]
-  },
-  {
-    id: "student-47",
-    week: 40,
-    audience: "student",
-    title: "Week 42: Capstone Project Planning",
-    summary: "Plan your final capstone creative project.",
-    learningGoals: [
-      "Define your capstone vision",
-      "Create a project plan",
-      "Set realistic goals"
-    ],
-    videos: [
-      {
-        title: "Planning Your Creative Project",
-        youtubeUrl: "https://www.youtube.com/watch?v=ArxlGGRBYT8",
-        durationMinutes: 12,
-        description: "Project planning essentials"
-      }
-    ],
-    tags: ["capstone", "planning", "project"]
-  },
-  {
-    id: "student-48",
-    week: 40,
-    audience: "student",
-    title: "Week 42: Capstone Project Execution",
-    summary: "Execute and complete your capstone project.",
-    learningGoals: [
-      "Execute your vision",
-      "Overcome obstacles",
-      "Complete your project"
-    ],
-    videos: [
-      {
-        title: "Completing Your Creative Project",
-        youtubeUrl: "https://www.youtube.com/watch?v=PQd8_CMa9rM",
-        durationMinutes: 14,
-        description: "Executing your vision"
-      }
-    ],
-    tags: ["capstone", "execution", "completion"]
-  },
-  {
-    id: "student-49",
-    week: 40,
+    id: "student-18",
+    week: 18,
     audience: "student",
     title: "Week 42: Capstone Presentation",
     summary: "Present your capstone project and receive feedback.",
@@ -2297,27 +1642,6 @@ export const studentLessons: Lesson[] = [
       }
     ],
     tags: ["presentation", "capstone", "showcase"]
-  },
-  {
-    id: "student-50",
-    week: 41,
-    audience: "student",
-    title: "Week 43: Your Creative Future",
-    summary: "Reflect on your journey and plan your creative future.",
-    learningGoals: [
-      "Reflect on your growth",
-      "Plan continued development",
-      "Set future creative goals"
-    ],
-    videos: [
-      {
-        title: "Building Your Creative Career",
-        youtubeUrl: "https://www.youtube.com/watch?v=bA7Sx3WEBIo",
-        durationMinutes: 18,
-        description: "Planning your creative future"
-      }
-    ],
-    tags: ["reflection", "future", "career"]
   }
 ];
 
@@ -2334,9 +1658,7 @@ export const teacherLessons: Lesson[] = [
       "Identify key teaching challenges",
       "Set course expectations"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["introduction", "pedagogy", "setup"]
   },
   {
@@ -2350,9 +1672,7 @@ export const teacherLessons: Lesson[] = [
       "Identify misconceptions",
       "Build on existing understanding"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["assessment", "misconceptions", "differentiation"]
   },
   {
@@ -2366,9 +1686,7 @@ export const teacherLessons: Lesson[] = [
       "Address academic integrity",
       "Balance restriction and exploration"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["policy", "integrity", "guidelines"]
   },
   {
@@ -2382,9 +1700,7 @@ export const teacherLessons: Lesson[] = [
       "Facilitate ethical discussions",
       "Build critical thinking"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["ethics", "discussion", "critical-thinking"]
   },
   {
@@ -2419,9 +1735,7 @@ export const teacherLessons: Lesson[] = [
       "Automate administrative tasks",
       "Personalize student support"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["tools", "efficiency", "personalization"]
   },
   {
@@ -2435,9 +1749,7 @@ export const teacherLessons: Lesson[] = [
       "Evaluate authentic learning",
       "Update grading approaches"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["assessment", "grading", "evaluation"]
   },
   {
@@ -2451,9 +1763,7 @@ export const teacherLessons: Lesson[] = [
       "Set clear boundaries",
       "Develop student voice"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["writing", "voice", "boundaries"]
   },
   {
@@ -2467,9 +1777,7 @@ export const teacherLessons: Lesson[] = [
       "Demonstrate bias examples",
       "Empower critical evaluation"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["bias", "fairness", "critical-thinking"]
   },
   {
@@ -2483,9 +1791,7 @@ export const teacherLessons: Lesson[] = [
       "Protect student data",
       "Build privacy awareness"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["privacy", "data", "safety"]
   },
   {
@@ -2499,9 +1805,7 @@ export const teacherLessons: Lesson[] = [
       "Support varied learners",
       "Create inclusive lessons"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["differentiation", "inclusion", "support"]
   },
   {
@@ -2515,9 +1819,7 @@ export const teacherLessons: Lesson[] = [
       "Guide student inquiry",
       "Assess project work"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["pbl", "projects", "inquiry"]
   },
   {
@@ -2531,9 +1833,7 @@ export const teacherLessons: Lesson[] = [
       "Create cross-curricular lessons",
       "Show AI relevance everywhere"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["cross-curricular", "integration", "relevance"]
   },
   {
@@ -2547,9 +1847,7 @@ export const teacherLessons: Lesson[] = [
       "Gather student feedback",
       "Adjust approaches"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["reflection", "feedback", "improvement"]
   },
   {
@@ -2563,9 +1861,7 @@ export const teacherLessons: Lesson[] = [
       "Evaluate AI claims",
       "Question AI assumptions"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["literacy", "critical-thinking", "evaluation"]
   },
   {
@@ -2579,9 +1875,7 @@ export const teacherLessons: Lesson[] = [
       "Prevent creative dependency",
       "Celebrate original thinking"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["creativity", "originality", "balance"]
   },
   {
@@ -2595,9 +1889,7 @@ export const teacherLessons: Lesson[] = [
       "Ensure equitable participation",
       "Assess collaborative AI use"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["collaboration", "group-work", "equity"]
   },
   {
@@ -2611,9 +1903,7 @@ export const teacherLessons: Lesson[] = [
       "Discuss responsible development",
       "Build safety awareness"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["safety", "responsibility", "awareness"]
   },
   {
@@ -2627,9 +1917,7 @@ export const teacherLessons: Lesson[] = [
       "Connect skills to opportunities",
       "Inspire future possibilities"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["careers", "guidance", "futures"]
   },
   {
@@ -2643,9 +1931,7 @@ export const teacherLessons: Lesson[] = [
       "Address parent concerns",
       "Build home-school partnership"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["parents", "communication", "partnership"]
   },
   {
@@ -2659,9 +1945,7 @@ export const teacherLessons: Lesson[] = [
       "Adapt AI for accessibility",
       "Support diverse learners"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["special-education", "accessibility", "inclusion"]
   },
   {
@@ -2675,9 +1959,7 @@ export const teacherLessons: Lesson[] = [
       "Build responsible tech habits",
       "Develop AI citizens"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["citizenship", "responsibility", "habits"]
   },
   {
@@ -2691,9 +1973,7 @@ export const teacherLessons: Lesson[] = [
       "Handle controversial topics",
       "Encourage diverse perspectives"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["discussion", "facilitation", "perspectives"]
   },
   {
@@ -2707,9 +1987,7 @@ export const teacherLessons: Lesson[] = [
       "Support student mental health",
       "Promote healthy AI relationships"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["wellbeing", "mental-health", "support"]
   },
   {
@@ -2723,9 +2001,7 @@ export const teacherLessons: Lesson[] = [
       "Teach verification skills",
       "Build media literacy"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["misinformation", "verification", "literacy"]
   },
   {
@@ -2739,9 +2015,7 @@ export const teacherLessons: Lesson[] = [
       "Identify growth areas",
       "Plan improvements"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["reflection", "improvement", "planning"]
   },
   {
@@ -2755,9 +2029,7 @@ export const teacherLessons: Lesson[] = [
       "Evaluate research claims",
       "Understand research process"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["research", "literacy", "evaluation"]
   },
   {
@@ -2771,9 +2043,7 @@ export const teacherLessons: Lesson[] = [
       "Enhance subject learning",
       "Show real-world relevance"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["academics", "subjects", "integration"]
   },
   {
@@ -2787,9 +2057,7 @@ export const teacherLessons: Lesson[] = [
       "Connect with other educators",
       "Share resources and ideas"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["community", "collaboration", "networking"]
   },
   {
@@ -2803,9 +2071,7 @@ export const teacherLessons: Lesson[] = [
       "Adapt to local needs",
       "Align with standards"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["curriculum", "design", "standards"]
   },
   {
@@ -2819,9 +2085,7 @@ export const teacherLessons: Lesson[] = [
       "Assess educational value",
       "Make informed choices"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["tools", "evaluation", "selection"]
   },
   {
@@ -2835,9 +2099,7 @@ export const teacherLessons: Lesson[] = [
       "Provide effective feedback",
       "Celebrate achievements"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["projects", "feedback", "showcase"]
   },
   {
@@ -2851,9 +2113,7 @@ export const teacherLessons: Lesson[] = [
       "Build empathy around AI",
       "Develop emotional intelligence"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["sel", "empathy", "emotional-intelligence"]
   },
   {
@@ -2867,9 +2127,7 @@ export const teacherLessons: Lesson[] = [
       "Compare cultural approaches",
       "Build global awareness"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["global", "culture", "perspectives"]
   },
   {
@@ -2883,9 +2141,7 @@ export const teacherLessons: Lesson[] = [
       "Explore AI for sustainability",
       "Build environmental awareness"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["environment", "sustainability", "climate"]
   },
   {
@@ -2899,9 +2155,7 @@ export const teacherLessons: Lesson[] = [
       "Connect past to present",
       "Learn from AI's evolution"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["history", "evolution", "pioneers"]
   },
   {
@@ -2915,9 +2169,7 @@ export const teacherLessons: Lesson[] = [
       "Develop argumentation skills",
       "Explore multiple viewpoints"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["debate", "discussion", "argumentation"]
   },
   {
@@ -2931,9 +2183,7 @@ export const teacherLessons: Lesson[] = [
       "Communicate AI concepts",
       "Build confidence"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["presentations", "communication", "skills"]
   },
   {
@@ -2947,9 +2197,7 @@ export const teacherLessons: Lesson[] = [
       "Prepare for AI in college",
       "Build career awareness"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["college", "career", "readiness"]
   },
   {
@@ -2963,9 +2211,7 @@ export const teacherLessons: Lesson[] = [
       "Advocate for good policy",
       "Influence change"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["policy", "advocacy", "schools"]
   },
   {
@@ -2979,9 +2225,7 @@ export const teacherLessons: Lesson[] = [
       "Deepen student learning",
       "Master facilitation"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["advanced", "strategies", "mastery"]
   },
   {
@@ -2995,9 +2239,7 @@ export const teacherLessons: Lesson[] = [
       "Enable peer teaching",
       "Build student agency"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["leadership", "peer-teaching", "agency"]
   },
   {
@@ -3011,9 +2253,7 @@ export const teacherLessons: Lesson[] = [
       "Apply research findings",
       "Contribute to the field"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["research", "evidence", "practice"]
   },
   {
@@ -3027,9 +2267,7 @@ export const teacherLessons: Lesson[] = [
       "Engage community",
       "Showcase student work"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["events", "community", "showcase"]
   },
   {
@@ -3043,9 +2281,7 @@ export const teacherLessons: Lesson[] = [
       "Organize materials",
       "Share with colleagues"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["resources", "organization", "sharing"]
   },
   {
@@ -3059,9 +2295,7 @@ export const teacherLessons: Lesson[] = [
       "Measure AI understanding",
       "Provide useful feedback"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["assessment", "measurement", "feedback"]
   },
   {
@@ -3075,9 +2309,7 @@ export const teacherLessons: Lesson[] = [
       "Provide timely support",
       "Ensure completion"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["capstone", "support", "completion"]
   },
   {
@@ -3091,9 +2323,7 @@ export const teacherLessons: Lesson[] = [
       "Recognize achievements",
       "Build community"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["celebration", "recognition", "community"]
   },
   {
@@ -3107,9 +2337,7 @@ export const teacherLessons: Lesson[] = [
       "Create shareable resources",
       "Reflect on growth"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["documentation", "reflection", "sharing"]
   },
   {
@@ -3123,9 +2351,7 @@ export const teacherLessons: Lesson[] = [
       "Plan improvements",
       "Set new goals"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["planning", "goals", "improvement"]
   },
   {
@@ -3139,9 +2365,7 @@ export const teacherLessons: Lesson[] = [
       "Provide future resources",
       "Encourage lifelong learning"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["transitions", "future", "lifelong-learning"]
   },
   {
@@ -3155,9 +2379,7 @@ export const teacherLessons: Lesson[] = [
       "Connect with community",
       "Plan continued development"
     ],
-    videos: [
-      
-    ],
+    videos: [],
     tags: ["reflection", "growth", "future"]
   }
 ];
