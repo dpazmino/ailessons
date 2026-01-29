@@ -209,12 +209,6 @@ export const coreLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=LPZh9BOjkQs",
         durationMinutes: 8,
         description: "Quick intro to how ChatGPT-style AI works"
-      },
-      {
-        title: "Word Embeddings and Word2Vec - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=viZrOnJclY0",
-        durationMinutes: 21,
-        description: "How AI represents words as numbers"
       }
     ],
     tags: ["nlp", "language", "text"]
