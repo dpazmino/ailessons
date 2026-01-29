@@ -1180,12 +1180,6 @@ export const coreLessons: Lesson[] = [
         youtubeUrl: "https://www.youtube.com/watch?v=IMMDPzECrf0",
         durationMinutes: 14,
         description: "Step-by-step guide to beginning"
-      },
-      {
-        title: "AI Project Ideas for Beginners",
-        youtubeUrl: "https://www.youtube.com/watch?v=0e0z28wAWfg",
-        durationMinutes: 10,
-        description: "Inspiring project ideas to try"
       }
     ],
     tags: ["projects", "hands-on", "getting-started"]
