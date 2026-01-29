@@ -134,11 +134,11 @@ export async function registerRoutes(
     }
   });
   
-  // Get all students (for teacher view)
+  // Get all students with their progress (for teacher view and external API)
   app.get("/api/students", async (req, res) => {
     try {
-      // For now, return a placeholder - could be expanded to list all students
-      res.json({ message: "Use /api/students/:id/progress to get individual student progress" });
+      const students = await storage.getAllStudents();
+      res.json(students);
     } catch (error) {
       console.error("Error fetching students:", error);
       res.status(500).json({ error: "Internal server error" });

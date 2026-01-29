@@ -18,6 +18,7 @@ export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  getAllStudents(): Promise<StudentProgress[]>;
   
   getProgress(userId: string, lessonId: string): Promise<LessonProgress | undefined>;
   getUserProgress(userId: string): Promise<LessonProgress[]>;
@@ -44,6 +45,20 @@ export class DatabaseStorage implements IStorage {
   async createUser(insertUser: InsertUser): Promise<User> {
     const [user] = await db.insert(users).values(insertUser).returning();
     return user;
+  }
+
+  async getAllStudents(): Promise<StudentProgress[]> {
+    const allStudents = await db.select().from(users).where(eq(users.role, "student"));
+    const results: StudentProgress[] = [];
+    
+    for (const user of allStudents) {
+      const progress = await this.getStudentProgress(user.id);
+      if (progress) {
+        results.push(progress);
+      }
+    }
+    
+    return results.sort((a, b) => b.user.totalXp - a.user.totalXp);
   }
 
   async getProgress(userId: string, lessonId: string): Promise<LessonProgress | undefined> {
