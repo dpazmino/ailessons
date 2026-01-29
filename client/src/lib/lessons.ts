@@ -981,12 +981,6 @@ export const coreLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "Jobs AI Can and Can't Replace",
-        youtubeUrl: "https://www.youtube.com/watch?v=0xVqLJe9_CY",
-        durationMinutes: 14,
-        description: "Understanding automation and human skills"
-      },
-      {
         title: "Skills for the AI Age - LinkedIn",
         youtubeUrl: "https://www.youtube.com/watch?v=Ok5sKLXqynQ",
         durationMinutes: 10,
