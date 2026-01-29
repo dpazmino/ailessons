@@ -418,12 +418,6 @@ export const coreLessons: Lesson[] = [
         description: "Lab: Building a recommender from scratch"
       },
       {
-        title: "Collaborative Filtering Explained - StatQuest",
-        youtubeUrl: "https://www.youtube.com/watch?v=h9gpufJFF-0",
-        durationMinutes: 15,
-        description: "The core algorithm behind recommendations"
-      },
-      {
         title: "Content-Based vs Collaborative Filtering",
         youtubeUrl: "https://www.youtube.com/watch?v=v90un9ALRzw",
         durationMinutes: 10,
