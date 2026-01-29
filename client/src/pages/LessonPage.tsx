@@ -107,6 +107,7 @@ export default function LessonPage() {
   }, [lessonKey]);
 
   const lessons = useMemo(() => getLessonsForAudience(audience), [audience]);
+  const maxWeek = useMemo(() => Math.max(...lessons.map(l => l.week)), [lessons]);
   const lesson = useMemo<Lesson | undefined>(() => {
     // First try to find audience-specific lesson (teacher or student)
     const specificLesson = lessons.find(l => l.week === week && l.audience === audience);
@@ -116,7 +117,7 @@ export default function LessonPage() {
   }, [lessons, week, audience]);
 
   const prevWeek = Math.max(1, week - 1);
-  const nextWeek = Math.min(52, week + 1);
+  const nextWeek = Math.min(maxWeek, week + 1);
 
   const totalDuration = useMemo(() => {
     if (!lesson) return 0;
@@ -407,7 +408,7 @@ export default function LessonPage() {
           <div className="lg:hidden glass-card rounded-2xl p-4 relative z-10">
             <div className="text-sm font-semibold text-foreground mb-3">Jump to Week</div>
             <div className="grid grid-cols-6 sm:grid-cols-8 gap-2" data-testid="grid-week-picker-mobile">
-              {Array.from({ length: 52 }, (_, i) => i + 1).map(w => (
+              {Array.from({ length: maxWeek }, (_, i) => i + 1).map(w => (
                 <button
                   key={w}
                   type="button"
@@ -431,7 +432,7 @@ export default function LessonPage() {
           <div className="glass-card rounded-2xl p-6 relative z-10">
             <div className="text-sm font-semibold text-foreground mb-3" data-testid="text-week-picker-title">Jump to week</div>
             <div className="grid grid-cols-4 gap-2" data-testid="grid-week-picker">
-              {Array.from({ length: 52 }, (_, i) => i + 1).map(w => (
+              {Array.from({ length: maxWeek }, (_, i) => i + 1).map(w => (
                 <button
                   key={w}
                   type="button"
