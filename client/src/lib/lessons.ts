@@ -1826,9 +1826,9 @@ export const studentLessons: Lesson[] = [
         description: "Creating concept art with AI"
       },
       {
-        title: "Combining AI Art with Traditional Drawing",
-        youtubeUrl: "https://www.youtube.com/watch?v=1FWxdmT2NEc",
-        durationMinutes: 14,
+        title: "Digital Art Fundamentals for Beginners",
+        youtubeUrl: "https://www.youtube.com/watch?v=iwRa5qTnr8o",
+        durationMinutes: 15,
         description: "Hybrid art techniques"
       },
       {
@@ -1853,21 +1853,21 @@ export const studentLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "AI Character Design - From Concept to Final",
-        youtubeUrl: "https://www.youtube.com/watch?v=dLRLYGLsMvY",
-        durationMinutes: 18,
+        title: "Character Design Basics Explained",
+        youtubeUrl: "https://www.youtube.com/watch?v=gI62rHNtg2w",
+        durationMinutes: 15,
         description: "Complete character design process"
       },
       {
-        title: "Keeping Characters Consistent in AI Art",
-        youtubeUrl: "https://www.youtube.com/watch?v=sALQB7cQN2g",
-        durationMinutes: 15,
+        title: "How to Design Memorable Characters",
+        youtubeUrl: "https://www.youtube.com/watch?v=eEqHQ70Lf_0",
+        durationMinutes: 12,
         description: "Character consistency techniques"
       },
       {
-        title: "Character Turnarounds and Sheets",
-        youtubeUrl: "https://www.youtube.com/watch?v=K9L9ZL7kM6I",
-        durationMinutes: 12,
+        title: "Creating Character Reference Sheets",
+        youtubeUrl: "https://www.youtube.com/watch?v=F8bNS_dFcPA",
+        durationMinutes: 14,
         description: "Creating reference sheets"
       }
     ],
@@ -1931,9 +1931,9 @@ export const studentLessons: Lesson[] = [
         description: "Hands-on with Runway"
       },
       {
-        title: "Text-to-Video: First Steps",
-        youtubeUrl: "https://www.youtube.com/watch?v=s5NyynP-A_Q",
-        durationMinutes: 12,
+        title: "AI Video Generation Explained",
+        youtubeUrl: "https://www.youtube.com/watch?v=HK6y8DAPN_0",
+        durationMinutes: 10,
         description: "Creating video from text"
       }
     ],
