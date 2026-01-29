@@ -703,12 +703,6 @@ export const coreLessons: Lesson[] = [
     ],
     videos: [
       {
-        title: "How AI Creates Music - Explained",
-        youtubeUrl: "https://www.youtube.com/watch?v=rTawFwUvnLE",
-        durationMinutes: 12,
-        description: "The technology behind AI music"
-      },
-      {
         title: "AI Voice Cloning: How It Works",
         youtubeUrl: "https://www.youtube.com/watch?v=0sR1rU3gLzQ",
         durationMinutes: 10,
