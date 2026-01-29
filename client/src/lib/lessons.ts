@@ -286,12 +286,6 @@ export const coreLessons: Lesson[] = [
         description: "From chess to video games"
       },
       {
-        title: "How AlphaGo Mastered Go - DeepMind",
-        youtubeUrl: "https://www.youtube.com/watch?v=WXuK6gekU1Y",
-        durationMinutes: 9,
-        description: "The story of AI beating the world champion"
-      },
-      {
         title: "AI in Video Games - How NPCs Think",
         youtubeUrl: "https://www.youtube.com/watch?v=UwsrzCVZAb8",
         durationMinutes: 11,
